@@ -1,0 +1,239 @@
+[
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IkTMe.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Exclusive",
+    "price": 74900,
+    "year": 2018,
+    "mileage": 229000,
+    "power_hp": 194,
+    "score": 40,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak informacji o pełnej fakturze VAT 23%",
+      "Błędne daty w opisie (przegląd w 2026 r., opony z 2025 r.)"
+    ],
+    "summary": "Dobrze wyposażony egzemplarz w wersji Exclusive z deklarowaną bezwypadkowością i historią serwisową ASO. Warto zweryfikować formę sprzedaży pod kątem podatkowym oraz wyjaśnić błędy w datach serwisowych.",
+    "added_at": "2026-11-28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-v-ID6IkUaT.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa V",
+    "price": 99900,
+    "year": 2023,
+    "mileage": 445000,
+    "power_hp": 190,
+    "score": 40,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Ekstremalnie wysoki przebieg (445 000 km) jak na rocznik 2023",
+      "Prawdopodobnie cena w ogłoszeniu to kwota netto (dopisane 'Ne tto' w opisie)"
+    ],
+    "summary": "Pojazd z rocznika 2023 w bardzo niskiej cenie, co bezpośrednio wynika z gigantycznego przebiegu 445 tys. km po intensywnej eksploatacji komercyjnej. Konieczna jest weryfikacja faktycznego stanu zużycia podzespołów oraz potwierdzenie, czy podana cena zawiera podatek VAT.",
+    "added_at": "2026-11-28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IkTKy.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 50 TDI mHEV Quattro Sport Tiptronic",
+    "price": 80000,
+    "year": 2019,
+    "mileage": 233891,
+    "power_hp": 286,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena jak na Audi A6 C8 z 2019 roku (możliwe oszustwo lub nieujawniona cesja leasingu)",
+      "Brak faktury VAT 23%"
+    ],
+    "summary": "Bogato wyposażone Audi A6 z polskiego salonu i deklarowaną historią serwisową ASO. Oferowana cena 80 000 zł jest rażąco poniżej wartości rynkowej tego modelu, co wymaga zachowania szczególnej ostrożności przed wpłatą jakichkolwiek zaliczek.",
+    "added_at": "2026-11-28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkT7n.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TFSI quattro S tronic S line Sportpaket",
+    "price": 52800,
+    "year": 2015,
+    "mileage": 202000,
+    "power_hp": 225,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Pojazd sprowadzony, jeszcze niezarejestrowany w Polsce",
+      "Brak sprecyzowanej formy sprzedaży (prawdopodobnie brak pełnej faktury VAT 23%)"
+    ],
+    "summary": "Dobrze wyposażone Audi A4 ze Szwajcarii z deklarowaną historią serwisową ASO i bezwypadkowością. Przy przebiegu ponad 200 tys. km warto jednak dokładnie zweryfikować stan skrzyni S tronic oraz jednostki 2.0 TFSI.",
+    "added_at": "2026-11-28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IkRpg.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TFSI S tronic",
+    "price": 85000,
+    "year": 2015,
+    "mileage": 124800,
+    "power_hp": 252,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Nierealistycznie zaznaczone wyposażenie (np. hamulce ceramiczne, hardtop w kombi)",
+      "Modyfikacje wizualne (oklejenie carbonem i matem mogące maskować stan blacharski)"
+    ],
+    "summary": "Pojazd z dynamicznym silnikiem benzynowym, serwisowany w ASO, jednak z niepokojąco przekłamaną listą wyposażenia. Przed zakupem zaleca się weryfikację historii z Niemiec oraz sprawdzenie stanu nadwozia pod folią.",
+    "added_at": "2026-11-28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkTXL.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI S tronic",
+    "price": 49900,
+    "year": 2016,
+    "mileage": 230000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak numeru VIN bezpośrednio w treści ogłoszenia",
+      "podejrzanie niska cena jak na model A4 B9 190 KM"
+    ],
+    "summary": "Atrakcyjnie wycenione Audi A4 B9 od osoby prywatnej z udokumentowaną wymianą rozrządu i deklarowanym serwisem ASO. Ze względu na cenę poniżej typowej rynkowej warto dokładnie zweryfikować historię sprowadzenia z Niemiec oraz stan skrzyni S tronic.",
+    "added_at": "2026-11-28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IkAO6.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5",
+    "price": 61000,
+    "year": 2017,
+    "mileage": 238000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena znacząco poniżej średniej rynkowej dla generacji G31",
+      "Samochód sprowadzony z zagranicy"
+    ],
+    "summary": "Bardzo atrakcyjna cenowo oferta na BMW G31 od osoby prywatnej, z bogatym wyposażeniem i historią akcji serwisowych. Ze względu na podejrzanie niską kwotę zakupu konieczna jest dokładna weryfikacja zagranicznej historii pojazdu.",
+    "added_at": "2026-11-28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IkU5f.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI mHEV Sport S tronic",
+    "price": 72900,
+    "year": 2019,
+    "mileage": 247800,
+    "power_hp": 204,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (blisko 250 tys. km)",
+      "Pojazd sprowadzony z Francji",
+      "Brak faktury VAT 23% (sprzedaż prywatna)"
+    ],
+    "summary": "Pojazd z rzetelnie udokumentowaną historią serwisową i po kluczowych, kosztownych wymianach eksploatacyjnych (rozrząd, dwumasa). Mimo dużego przebiegu i zagranicznego pochodzenia, oferta prezentuje się atrakcyjnie ze względu na bogate wyposażenie i deklarowaną bezwypadkowość.",
+    "added_at": "2026-11-28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkShK.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 45 TFSI mHEV Quattro S Line S tronic",
+    "price": 98000,
+    "year": 2020,
+    "mileage": 190000,
+    "power_hp": 245,
+    "score": 2,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Pochodzenie z importu (Niemcy)",
+      "Brak faktury VAT 23%",
+      "Stosunkowo wysoki przebieg (190 000 km)"
+    ],
+    "summary": "Bardzo bogato wyposażony egzemplarz 3x S-Line z napędem Quattro i regularnym serwisem eksploatacyjnym. Mimo sporego przebiegu i pochodzenia z importu, oferta prezentuje się atrakcyjnie pod kątem konfiguracji i ceny.",
+    "added_at": "2026-11-28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IkRjD.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI clean diesel Quattro S tronic",
+    "price": 64900,
+    "year": 2015,
+    "mileage": 217000,
+    "power_hp": 190,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "faktura VAT-marża (brak odliczenia pełnego VAT 23%)",
+      "brak podanego numeru VIN w ogłoszeniu",
+      "bardzo nachalny, handlarski język ogłoszenia"
+    ],
+    "summary": "Pojazd sprowadzony z Niemiec po wymianie rozrządu, deklarowany przez sprzedawcę jako bezwypadkowy i z udokumentowanym przebiegiem. Ze względu na typowo handlarski styl opisu i sprzedaż na VAT-marżę, konieczna jest rzetelna weryfikacja VIN oraz przeglądu TUV.",
+    "added_at": "2026-11-28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IkT82.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI S tronic S line",
+    "price": 97999,
+    "year": 2018,
+    "mileage": 184300,
+    "power_hp": 204,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-11-28"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/sprzedam-volvo-v90-d4-cross-country-polecam-CID5-ID1deB61.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 59800,
+    "year": 2017,
+    "mileage": 196000,
+    "power_hp": 188,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-11-28"
+  }
+]
