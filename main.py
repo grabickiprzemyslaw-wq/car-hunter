@@ -6,6 +6,7 @@ from notifier import send_telegram_alert
 from scrapers.otomoto import scrape_otomoto
 from scrapers.autoplac import scrape_autoplac
 from scrapers.olx import scrape_olx
+from scrapers.extra_portals import scrape_extra_portals
 
 
 def main():
@@ -32,6 +33,8 @@ def main():
 
         print("Skanuję OLX...")
         all_new_cars += scrape_olx(page, config.SEARCH_URLS["olx"], database.is_seen)
+
+        all_new_cars += scrape_extra_portals(page, database.is_seen)
 
         browser.close()
 
