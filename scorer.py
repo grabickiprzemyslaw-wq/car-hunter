@@ -39,8 +39,12 @@ Zwróć JSON:
 }}
 """
     try:
+        if not hasattr(client, "_cached_model"):
+            models = [m.name.replace("models/", "") for m in client.models.list() if "flash" in m.name and "audio" not in m.name and "image" not in m.name]
+            client._cached_model = models[0] if models else "gemini-flash-latest"
+            print(f"[AI] Wybrany model: {client._cached_model}")
         response = client.models.generate_content(
-            model="gemini-3.0-flash",
+            model=client._cached_model,
             contents=prompt,
             config=types.GenerateContentConfig(
                 response_mime_type="application/json",
