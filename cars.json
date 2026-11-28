@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IkTMe.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Exclusive",
+    "price": 74900,
+    "year": 2018,
+    "mileage": 229000,
+    "power_hp": 194,
+    "score": 40,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak informacji o pełnej fakturze VAT 23%",
+      "Błędne daty w opisie (przegląd w 2026 r., opony z 2025 r.)"
+    ],
+    "summary": "Dobrze wyposażony egzemplarz w wersji Exclusive z deklarowaną bezwypadkowością i historią serwisową ASO. Warto zweryfikować formę sprzedaży pod kątem podatkowym oraz wyjaśnić błędy w datach serwisowych.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T20:55:57"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkT7n.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TFSI quattro S tronic S line Sportpaket",
+    "price": 52800,
+    "year": 2015,
+    "mileage": 202000,
+    "power_hp": 225,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Pojazd sprowadzony, jeszcze niezarejestrowany w Polsce",
+      "Brak sprecyzowanej formy sprzedaży (prawdopodobnie brak pełnej faktury VAT 23%)"
+    ],
+    "summary": "Dobrze wyposażone Audi A4 ze Szwajcarii z deklarowaną historią serwisową ASO i bezwypadkowością. Przy przebiegu ponad 200 tys. km warto jednak dokładnie zweryfikować stan skrzyni S tronic oraz jednostki 2.0 TFSI.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T20:55:57"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkTXL.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI S tronic",
+    "price": 49900,
+    "year": 2016,
+    "mileage": 230000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak numeru VIN bezpośrednio w treści ogłoszenia",
+      "podejrzanie niska cena jak na model A4 B9 190 KM"
+    ],
+    "summary": "Atrakcyjnie wycenione Audi A4 B9 od osoby prywatnej z udokumentowaną wymianą rozrządu i deklarowanym serwisem ASO. Ze względu na cenę poniżej typowej rynkowej warto dokładnie zweryfikować historię sprowadzenia z Niemiec oraz stan skrzyni S tronic.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T20:55:57"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6I2Ge7.html",
     "source": "otomoto",
     "title": "BMW Seria 5 530e sport",
@@ -323,26 +386,6 @@
     "last_seen": "2026-11-28T19:25:48"
   },
   {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IkTMe.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Exclusive",
-    "price": 74900,
-    "year": 2018,
-    "mileage": 229000,
-    "power_hp": 194,
-    "score": 40,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak informacji o pełnej fakturze VAT 23%",
-      "Błędne daty w opisie (przegląd w 2026 r., opony z 2025 r.)"
-    ],
-    "summary": "Dobrze wyposażony egzemplarz w wersji Exclusive z deklarowaną bezwypadkowością i historią serwisową ASO. Warto zweryfikować formę sprzedaży pod kątem podatkowym oraz wyjaśnić błędy w datach serwisowych.",
-    "added_at": "2026-11-28"
-  },
-  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-v-ID6IkUaT.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa V",
@@ -380,46 +423,6 @@
       "Brak faktury VAT 23%"
     ],
     "summary": "Bogato wyposażone Audi A6 z polskiego salonu i deklarowaną historią serwisową ASO. Oferowana cena 80 000 zł jest rażąco poniżej wartości rynkowej tego modelu, co wymaga zachowania szczególnej ostrożności przed wpłatą jakichkolwiek zaliczek.",
-    "added_at": "2026-11-28"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkT7n.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TFSI quattro S tronic S line Sportpaket",
-    "price": 52800,
-    "year": 2015,
-    "mileage": 202000,
-    "power_hp": 225,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Pojazd sprowadzony, jeszcze niezarejestrowany w Polsce",
-      "Brak sprecyzowanej formy sprzedaży (prawdopodobnie brak pełnej faktury VAT 23%)"
-    ],
-    "summary": "Dobrze wyposażone Audi A4 ze Szwajcarii z deklarowaną historią serwisową ASO i bezwypadkowością. Przy przebiegu ponad 200 tys. km warto jednak dokładnie zweryfikować stan skrzyni S tronic oraz jednostki 2.0 TFSI.",
-    "added_at": "2026-11-28"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkTXL.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI S tronic",
-    "price": 49900,
-    "year": 2016,
-    "mileage": 230000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "brak numeru VIN bezpośrednio w treści ogłoszenia",
-      "podejrzanie niska cena jak na model A4 B9 190 KM"
-    ],
-    "summary": "Atrakcyjnie wycenione Audi A4 B9 od osoby prywatnej z udokumentowaną wymianą rozrządu i deklarowanym serwisem ASO. Ze względu na cenę poniżej typowej rynkowej warto dokładnie zweryfikować historię sprowadzenia z Niemiec oraz stan skrzyni S tronic.",
     "added_at": "2026-11-28"
   },
   {
