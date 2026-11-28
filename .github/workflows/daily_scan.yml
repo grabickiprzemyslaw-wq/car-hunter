@@ -2,9 +2,8 @@ name: Daily Car Hunter
 
 on:
   schedule:
-    # Codziennie o 08:00 czasu polskiego (07:00 UTC zimą / 06:00 UTC latem)
     - cron: '0 7 * * *'
-  workflow_dispatch: # Pozwala odpalić ręcznie przyciskiem "Run workflow"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -33,10 +32,10 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python -u main.py
 
-      - name: Zapisz bazę sprawdzonych ogłoszeń
+      - name: Zapisz bazę sprawdzonych ogłoszeń i cars.json
         run: |
           git config --global user.name "CarHunter Bot"
           git config --global user.email "bot@users.noreply.github.com"
-          git add seen_cars.db
-          git diff --staged --quiet || git commit -m "Update seen_cars.db"
+          git add seen_cars.db cars.json
+          git diff --staged --quiet || git commit -m "Update seen_cars.db and cars.json"
           git push
