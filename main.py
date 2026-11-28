@@ -1,6 +1,6 @@
 import json
 import os
-from datetime import datetime, timezone
+from datetime import datetime
 from playwright.sync_api import sync_playwright
 import config
 import database
@@ -12,39 +12,49 @@ from scrapers.olx import scrape_olx
 from scrapers.extra_portals import scrape_extra_portals
 
 CARS_JSON_PATH = "cars.json"
-NON_KOMBI_WORDS = ("limousine", "sedan", "coupe", "coupé", "cabrio", "hatchback", "liftback", "suv", "sportback")
-KOMBI_WORDS = ("kombi", "avant", "touring", "sportbrake", "estate", "variant", "t-modell", "shooting brake")
+EXCLUDED_BRANDS = ["volkswagen", "vw ", "skoda", "škoda", "ford"]
+EXCLUDED_BODIES = ["limousine", "sedan", "cabrio", "kabriolet", "coupe", "coupé", "roadster"]
 
 
-def is_obviously_not_kombi(title: str) -> bool:
-    t = (title or "").lower()
-    if any(w in t for w in KOMBI_WORDS):
-        return False
-    return any(w in t for w in NON_KOMBI_WORDS)
-
-
-def load_cars_json() -> list[dict]:
+def load_cars_json() -> dict:
     if not os.path.exists(CARS_JSON_PATH):
-        return []
+        return {}
     try:
         with open(CARS_JSON_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            return data.get("cars", []) if isinstance(data, dict) else []
+            items = json.load(f)
+        return {item["url"]: item for item in items if "url" in item}
     except Exception:
-        return []
+        return {}
 
 
-def save_cars_json(cars_list: list[dict]) -> None:
-    payload = {
-        "updated_at": datetime.now(timezone.utc).isoformat(),
-        "cars": cars_list[:500],
-    }
+def save_cars_json(cars_map: dict):
+    items = list(cars_map.values())
+    items.sort(key=lambda x: (x.get("added_at", ""), x.get("score", 0)), reverse=True)
     with open(CARS_JSON_PATH, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
+        json.dump(items[:600], f, ensure_ascii=False, indent=2)
+
+
+def passes_pre_filter(car: dict) -> tuple[bool, str]:
+    title_l = car.get("title", "").lower()
+    if any(b in title_l for b in EXCLUDED_BRANDS):
+        return False, "wykluczona marka"
+    if any(body in title_l for body in EXCLUDED_BODIES):
+        return False, "nadwozie nie-kombi"
+    price = car.get("price", 0) or 0
+    if price > 105000:
+        return False, f"za drogie ({price} zł)"
+    year = car.get("year", 0) or 0
+    if 0 < year < 2014:
+        return False, f"za stare ({year})"
+    power = car.get("power_hp", 0) or 0
+    if 0 < power < 185:
+        return False, f"za słabe ({power} KM)"
+    return True, ""
 
 
 def main():
     database.init_db()
+    cars_map = load_cars_json()
     all_new_cars = []
 
     with sync_playwright() as p:
@@ -72,28 +82,26 @@ def main():
 
         browser.close()
 
-    print(f"Znaleziono {len(all_new_cars)} nowych ogłoszeń do oceny.")
-
-    existing_cars = load_cars_json()
-    cars_by_url = {c["url"]: c for c in existing_cars if c.get("url")}
+    print(f"Znaleziono {len(all_new_cars)} nowych ogłoszeń.")
+    today_str = datetime.now().strftime("%Y-%m-%d")
 
     for car in all_new_cars:
-        if is_obviously_not_kombi(car.get("title", "")):
-            print(f"[ODRZUCENIE PRZED AI] {car['title']} (nie kombi)")
+        ok, reason = passes_pre_filter(car)
+        if not ok:
+            print(f"[ODRZUCONO PRZED AI] {car['title']} ({reason})")
             database.mark_seen(
                 url=car["url"],
                 source=car["source"],
                 title=car["title"],
                 price=car.get("price", 0),
-                score=-1,
+                score=0,
             )
             continue
 
         score, ai_details = score_car(car)
 
-        red_flags = ai_details.get("red_flags", []) or []
-        if "Błąd analizy AI" in red_flags:
-            print(f"[AI 503/BŁĄD - ponowię później] {car['title']}")
+        if "Błąd analizy AI" in ai_details.get("red_flags", []):
+            print(f"[BŁĄD AI - ponowię w kolejnym skanie] {car['title']}")
             continue
 
         database.mark_seen(
@@ -104,39 +112,34 @@ def main():
             score=score,
         )
 
-        if score >= 0:
-            power_hp = ai_details.get("real_power_hp") or car.get("power_hp", 0)
-            cars_by_url[car["url"]] = {
-                "url": car["url"],
-                "source": car.get("source", "Inne"),
-                "title": car.get("title", "Bez tytułu"),
-                "price": car.get("price", 0) or 0,
-                "year": car.get("year", 0) or 0,
-                "mileage": car.get("mileage", 0) or 0,
-                "power_hp": power_hp or 0,
-                "score": score,
-                "fv23": bool(ai_details.get("fv23", False)),
-                "acoustic_glass": bool(ai_details.get("acoustic_glass", False)),
-                "is_accident_free": bool(ai_details.get("is_accident_free", True)),
-                "polish_origin_or_aso": bool(ai_details.get("polish_origin_or_aso", False)),
-                "red_flags": red_flags,
-                "summary": ai_details.get("summary", ""),
-                "added_at": datetime.now(timezone.utc).isoformat(),
-            }
+        final_power = ai_details.get("real_power_hp") or car.get("power_hp", 0) or 0
+        cars_map[car["url"]] = {
+            "url": car["url"],
+            "source": car.get("source", "Inne"),
+            "title": car.get("title", "Brak tytułu"),
+            "price": car.get("price", 0) or 0,
+            "year": car.get("year", 0) or 0,
+            "mileage": car.get("mileage", 0) or 0,
+            "power_hp": final_power,
+            "score": score,
+            "fv23": bool(ai_details.get("fv23", False)),
+            "acoustic_glass": bool(ai_details.get("acoustic_glass", False)),
+            "is_accident_free": bool(ai_details.get("is_accident_free", True)),
+            "polish_origin_or_aso": bool(ai_details.get("polish_origin_or_aso", False)),
+            "red_flags": ai_details.get("red_flags", []),
+            "summary": ai_details.get("summary", ""),
+            "added_at": today_str,
+        }
+        save_cars_json(cars_map)
 
         if score >= config.MIN_SCORE_TO_NOTIFY:
             print(f"[ALERT {score}/100] {car['title']}")
             send_telegram_alert(car, score, ai_details)
         else:
-            print(f"[POMINIĘTO {score}] {car['title']} ({ai_details.get('reason', 'niska ocena')})")
+            print(f"[ZAPISANO NA STRONĘ {score}/100] {car['title']}")
 
-    merged_cars = sorted(
-        cars_by_url.values(),
-        key=lambda x: (x.get("added_at", ""), x.get("score", 0)),
-        reverse=True,
-    )
-    save_cars_json(merged_cars)
-    print(f"Zapisano {len(merged_cars)} ofert w {CARS_JSON_PATH}.")
+    save_cars_json(cars_map)
+    print(f"Zapisano łącznie {len(cars_map)} ofert w {CARS_JSON_PATH}.")
 
 
 if __name__ == "__main__":
