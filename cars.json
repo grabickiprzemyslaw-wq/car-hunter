@@ -1,24 +1,107 @@
 [
   {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IkTMe.html",
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IkCUY.html",
     "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Exclusive",
-    "price": 74900,
-    "year": 2018,
-    "mileage": 229000,
-    "power_hp": 194,
-    "score": 40,
-    "fv23": false,
-    "acoustic_glass": true,
+    "title": "Volvo V90 B5 D AWD Inscription",
+    "price": 99999,
+    "year": 2022,
+    "mileage": 186000,
+    "power_hp": 235,
+    "score": 57,
+    "fv23": true,
+    "acoustic_glass": false,
     "is_accident_free": true,
     "polish_origin_or_aso": true,
     "red_flags": [
-      "Brak informacji o pełnej fakturze VAT 23%",
-      "Błędne daty w opisie (przegląd w 2026 r., opony z 2025 r.)"
+      "Wysoki przebieg jak na rocznik 2022 (186 000 km)"
     ],
-    "summary": "Dobrze wyposażony egzemplarz w wersji Exclusive z deklarowaną bezwypadkowością i historią serwisową ASO. Warto zweryfikować formę sprzedaży pod kątem podatkowym oraz wyjaśnić błędy w datach serwisowych.",
+    "summary": "Pojazd z polskiego salonu od pierwszego właściciela z pełną historią serwisową ASO i pełną fakturą VAT 23%. Oferta jest przejrzysta, a w cenie zawarta jest 12-miesięczna gwarancja mechaniczna kompensująca spory przebieg autostradowy.",
     "added_at": "2026-11-28",
-    "last_seen": "2026-11-28T20:55:57"
+    "last_seen": "2026-11-28T21:52:21"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IgFMx.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d M Sport Edition",
+    "price": 59999,
+    "year": 2018,
+    "mileage": 243823,
+    "power_hp": 190,
+    "score": 40,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena rażąco niska jak na BMW Serii 5 G31 z 2018 roku",
+      "Sprzeczność: pojazd sprowadzony, a oznaczony jako od pierwszego właściciela"
+    ],
+    "summary": "Oferta kusi pełną fakturą VAT 23% i bogatym wyposażeniem, lecz cena jest podejrzanie niska w stosunku do średniej rynkowej dla generacji G31. Wymagana jest wzmożona ostrożność i dokładne sprawdzenie historii pojazdu oraz stanu technicznego przed zakupem.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T21:52:21"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IkNMr.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 300 de 9G-TRONIC",
+    "price": 98000,
+    "year": 2020,
+    "mileage": 148883,
+    "power_hp": 306,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena jak na poliftingowy model z 2020 roku z napędem 4MATIC",
+      "Brak informacji o formie sprzedaży i dokumentacji serwisowej z Niemiec"
+    ],
+    "summary": "Atrakcyjnie wyceniony Mercedes Klasy E w hybrydzie plug-in z napędem 4x4, zarejestrowany w Polsce i deklarowany jako bezwypadkowy. Z uwagi na cenę znacznie poniżej średniej rynkowej zalecana jest dokładna weryfikacja historii szkodowej oraz stanu baterii trakcyjnej.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T21:52:21"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-f11-535d-lift-m-pakiet-xdrive-polski-salon-CID5-ID1cc7wD.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 57000,
+    "year": 2015,
+    "mileage": 257200,
+    "power_hp": 313,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "trzykrotnie wymieniana przednia szyba",
+      "atrakcyjnie niska cena jak na poliftowe 535d z polskiego salonu"
+    ],
+    "summary": "Pojazd pochodzi z polskiego salonu, ma udokumentowane akcje serwisowe i bogate wyposażenie w fabrycznym M-pakiecie. Z uwagi na trzykrotną wymianę przedniej szyby oraz lakierowany zderzak warto dokładnie zweryfikować historię napraw blacharskich.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T21:52:21"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IkTKy.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 50 TDI mHEV Quattro Sport Tiptronic",
+    "price": 80000,
+    "year": 2019,
+    "mileage": 233891,
+    "power_hp": 286,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena jak na Audi A6 C8 z 2019 roku (możliwe oszustwo lub nieujawniona cesja leasingu)",
+      "Brak faktury VAT 23%"
+    ],
+    "summary": "Bogato wyposażone Audi A6 z polskiego salonu i deklarowaną historią serwisową ASO. Oferowana cena 80 000 zł jest rażąco poniżej wartości rynkowej tego modelu, co wymaga zachowania szczególnej ostrożności przed wpłatą jakichkolwiek zaliczek.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T21:52:21"
   },
   {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkT7n.html",
@@ -38,6 +121,131 @@
       "Brak sprecyzowanej formy sprzedaży (prawdopodobnie brak pełnej faktury VAT 23%)"
     ],
     "summary": "Dobrze wyposażone Audi A4 ze Szwajcarii z deklarowaną historią serwisową ASO i bezwypadkowością. Przy przebiegu ponad 200 tys. km warto jednak dokładnie zweryfikować stan skrzyni S tronic oraz jednostki 2.0 TFSI.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T21:52:21"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IkPBm.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 250 4-Matic",
+    "price": 57900,
+    "year": 2018,
+    "mileage": 328100,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Bardzo wysoki przebieg (328 100 km)",
+      "Rozbieżność rocznika (w parametrach 2018, w dowodzie 2017)"
+    ],
+    "summary": "Pojazd pochodzi z polskiego salonu i posiada pełną historię serwisową w ASO od pierwszego właściciela. Niska, okazyjna cena bezpośrednio odzwierciedla znaczny przebieg, co wiąże się z ryzykiem kosztownych napraw eksploatacyjnych.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T21:52:21"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Ik9kW.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D4 Geartronic Momentum",
+    "price": 74950,
+    "year": 2018,
+    "mileage": 142696,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "sprzedaż na fakturę VAT-marża",
+      "pojazd sprowadzony z Niemiec przez komis"
+    ],
+    "summary": "Dobrze wyposażone Volvo V90 z polską rejestracją i deklarowaną historią serwisową w ASO. Przed zakupem warto zweryfikować historię zagraniczną pojazdu pod kątem faktycznego przebiegu i ewentualnych szkód.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T21:52:21"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IkmuJ.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d xDrive Sport Line sport",
+    "price": 65000,
+    "year": 2018,
+    "mileage": 269950,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (blisko 270 tys. km)",
+      "Pochodzenie: import z Niemiec",
+      "Przebyte poważne naprawy układu napędowego (skrzynia biegów i VTG)"
+    ],
+    "summary": "Pojazd z dużym przebiegiem autostradowym, ale ze zrobionymi kluczowymi i kosztownymi naprawami napędu oraz skrzyni biegów. Cena jest atrakcyjna, jednak przed zakupem warto dokładnie zweryfikować dokumentację serwisową z Niemiec i jakość wykonanych napraw.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T21:52:21"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Ikybm.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d Sport Line",
+    "price": 78300,
+    "year": 2018,
+    "mileage": 126975,
+    "power_hp": 190,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Pojazd sprowadzony z Niemiec",
+      "Brak pełnego numeru VIN w treści (podano tylko końcówkę)",
+      "Brak jednoznacznej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Pojazd pochodzi z importu z Niemiec i jest oferowany przez sieć Autohero z deklaracją bezwypadkowości oraz roczną gwarancją. Przed zakupem warto dokładnie zweryfikować zagraniczną historię serwisową oraz formę dokumentu sprzedaży.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T21:52:21"
+  },
+  {
+    "url": "https://vehis.pl/samochody-uzywane/mazda",
+    "source": "Vehis",
+    "title": "Używane samochody osobowe Mazda\n(67)",
+    "price": 94100,
+    "year": 2023,
+    "mileage": 186,
+    "power_hp": 186,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T21:52:21"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IkTMe.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Exclusive",
+    "price": 74900,
+    "year": 2018,
+    "mileage": 229000,
+    "power_hp": 194,
+    "score": 40,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak informacji o pełnej fakturze VAT 23%",
+      "Błędne daty w opisie (przegląd w 2026 r., opony z 2025 r.)"
+    ],
+    "summary": "Dobrze wyposażony egzemplarz w wersji Exclusive z deklarowaną bezwypadkowością i historią serwisową ASO. Warto zweryfikować formę sprzedaży pod kątem podatkowym oraz wyjaśnić błędy w datach serwisowych.",
     "added_at": "2026-11-28",
     "last_seen": "2026-11-28T20:55:57"
   },
@@ -403,26 +611,6 @@
       "Prawdopodobnie cena w ogłoszeniu to kwota netto (dopisane 'Ne tto' w opisie)"
     ],
     "summary": "Pojazd z rocznika 2023 w bardzo niskiej cenie, co bezpośrednio wynika z gigantycznego przebiegu 445 tys. km po intensywnej eksploatacji komercyjnej. Konieczna jest weryfikacja faktycznego stanu zużycia podzespołów oraz potwierdzenie, czy podana cena zawiera podatek VAT.",
-    "added_at": "2026-11-28"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IkTKy.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 50 TDI mHEV Quattro Sport Tiptronic",
-    "price": 80000,
-    "year": 2019,
-    "mileage": 233891,
-    "power_hp": 286,
-    "score": 28,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na Audi A6 C8 z 2019 roku (możliwe oszustwo lub nieujawniona cesja leasingu)",
-      "Brak faktury VAT 23%"
-    ],
-    "summary": "Bogato wyposażone Audi A6 z polskiego salonu i deklarowaną historią serwisową ASO. Oferowana cena 80 000 zł jest rażąco poniżej wartości rynkowej tego modelu, co wymaga zachowania szczególnej ostrożności przed wpłatą jakichkolwiek zaliczek.",
     "added_at": "2026-11-28"
   },
   {
