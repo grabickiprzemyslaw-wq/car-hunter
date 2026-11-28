@@ -40,9 +40,20 @@ Zwróć JSON:
 """
     try:
         if not hasattr(client, "_cached_model"):
-            models = [m.name.replace("models/", "") for m in client.models.list() if "flash" in m.name and "audio" not in m.name and "image" not in m.name]
-            client._cached_model = models[0] if models else "gemini-flash-latest"
-            print(f"[AI] Wybrany model: {client._cached_model}")
+            candidates = [
+                m.name.replace("models/", "")
+                for m in client.models.list()
+                if "flash" in m.name and not any(x in m.name for x in ["2.5", "2.0", "1.5", "audio", "image", "tts"])
+            ]
+            candidates.append("gemini-flash-latest")
+            for cand in candidates:
+                try:
+                    client.models.generate_content(model=cand, contents="ok")
+                    client._cached_model = cand
+                    print(f"[AI] Działający model: {cand}")
+                    break
+                except Exception:
+                    continue
         response = client.models.generate_content(
             model=client._cached_model,
             contents=prompt,
