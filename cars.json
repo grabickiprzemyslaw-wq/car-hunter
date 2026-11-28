@@ -1,5 +1,328 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6I2Ge7.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 530e sport",
+    "price": 96400,
+    "year": 2022,
+    "mileage": 154475,
+    "power_hp": 292,
+    "score": 73,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Samochód jest bezwypadkowy, ma udokumentowany przebieg i pełną historię serwisową z ASO BMW. Oferta zawiera pełną fakturę VAT 23% oraz bogate wyposażenie.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IkAO6.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5",
+    "price": 61000,
+    "year": 2017,
+    "mileage": 238000,
+    "power_hp": 190,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "BMW Seria 5 z 2017 roku oferowane przez osobę prywatną z pełną historią serwisową i bogatym wyposażeniem. Samochód bezwypadkowy, zarejestrowany w Polsce i nie wymagający wkładu finansowego.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IkTds.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d Sport Line sport",
+    "price": 89999,
+    "year": 2018,
+    "mileage": 213000,
+    "power_hp": 190,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "BMW Seria 5 z 2018 roku z silnikiem 2.0d o mocy 190 KM oferuje bogate wyposażenie, udokumentowaną historię i status pojazdu bezwypadkowego od pierwszego właściciela. To atrakcyjna propozycja dla osób szukających przestronnego kombi na długie trasy.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IkRpg.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TFSI S tronic",
+    "price": 85000,
+    "year": 2015,
+    "mileage": 124800,
+    "power_hp": 252,
+    "score": 32,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Modyfikacje wizualne (maska i dach w carbonie)"
+    ],
+    "summary": "Audi A6 Avant z 2015 roku z silnikiem 2.0 TFSI o mocy 252 KM, bogatym wyposażeniem i serwisowane w ASO. Oferta wydaje się interesująca, choć posiada elementy tuningowe w postaci maski i dachu z karbonu.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-allroad-ID6IkSm1.html",
+    "source": "otomoto",
+    "title": "Audi A6 Allroad 3.0 TDI Quattro S tronic",
+    "price": 59900,
+    "year": 2015,
+    "mileage": 250200,
+    "power_hp": 272,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Sprzedaż przez osobę prywatną (brak pełnej faktury VAT 23%)"
+    ],
+    "summary": "Audi A6 Allroad z 2015 roku oferuje bogate wyposażenie, napęd quattro oraz mocny silnik 3.0 TDI. Pojazd ma jednak duży przebieg (ponad 250 tys. km) i jest sprzedawany przez osobę prywatną, co wymaga dokładnej weryfikacji stanu technicznego przed zakupem.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IjVx5.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Quattro S tronic",
+    "price": 82700,
+    "year": 2017,
+    "mileage": 139700,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Audi A6 Avant z 2017 roku z silnikiem 2.0 TDI i napędem Quattro prezentuje się atrakcyjnie dzięki bogatemu wyposażeniu (pakiet S-line, Matrix LED, dach panoramiczny). Pojazd jest zarejestrowany w Polsce i oferowany na fakturę VAT marża.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IkSLc.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro Sport S tronic",
+    "price": 54900,
+    "year": 2015,
+    "mileage": 192500,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Audi Q5 z bogatym wyposażeniem, napędem Quattro i polskim pochodzeniem oferowane przez autoryzowany salon. Pojazd ma jednak wystawianą fakturę VAT marża.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IkIVf.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI quattro S tronic",
+    "price": 82700,
+    "year": 2017,
+    "mileage": 126000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Audi A6 Avant z 2017 roku z silnikiem 2.0 TDI o mocy 190 KM i napędem quattro wyposażone jest w bogaty pakiet dodatków, w tym S-Line i nagłośnienie Audi Sound. Samochód jest zarejestrowany w Polsce, serwisowany w ASO i sprzedawany na podstawie faktury VAT marża.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IjbKm.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d Luxury Line",
+    "price": 68900,
+    "year": 2017,
+    "mileage": 249800,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "BMW Seria 5 z 2017 roku z silnikiem 2.0 diesel 190 KM ma polskie pochodzenie, historię serwisową w ASO oraz deklarowany bezwypadkowy stan. Oferta obejmuje finansowanie, ale sprzedaż odbywa się na zasadzie VAT marża.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IkUen.html",
+    "source": "otomoto",
+    "title": "Audi Q5",
+    "price": 89700,
+    "year": 2017,
+    "mileage": 46000,
+    "power_hp": 252,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Samochód świeżo sprowadzony (brak stałej historii w Polsce)",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi Q5 z 2017 roku prezentuje się atrakcyjnie wizualnie i ma bogate wyposażenie S-Line oraz niski przebieg. Przed zakupem warto jednak dokładnie zweryfikować stan techniczny oraz historię pojazdu za pomocą numeru VIN.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IkNM6.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 300 7G-TRONIC AMG Line",
+    "price": 39000,
+    "year": 2015,
+    "mileage": 56235,
+    "power_hp": 245,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Wyjątkowo niska cena jak na rocznik i przebieg"
+    ],
+    "summary": "Oferta dotyczy atrakcyjnie wyposażonego Mercedesa C 300 AMG Line z niskim przebiegiem i potwierdzoną historią ASO. Niska cena w stosunku do rynkowej wartości wymaga jednak dokładnej weryfikacji stanu technicznego i historii pojazdu.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IkS7s.html",
+    "source": "otomoto",
+    "title": "Audi Q5 3.0 TFSI Quattro Tiptronic",
+    "price": 52999,
+    "year": 2014,
+    "mileage": 139242,
+    "power_hp": 272,
+    "score": 18,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnej faktury VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Pojazd z importu (Niemcy) z rocznikiem produkcji niespójnym w opisie (2013/2014)"
+    ],
+    "summary": "Audi Q5 z mocnym silnikiem 3.0 TFSI i bogatym wyposażeniem, oferowane z gwarancją dealerską oraz serwisowaniem w ASO. Należy jednak zwrócić uwagę na sprzedaż w oparciu o fakturę VAT-marża oraz zweryfikować brakujący w ogłoszeniu numer VIN.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Ik4AA.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI clean diesel Quattro S tronic",
+    "price": 64900,
+    "year": 2014,
+    "mileage": 205000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi Q5 z 2014 roku sprowadzone z Niemiec, oferowane z bogatym wyposażeniem S-line i potwierdzonym przebiegiem. Atrakcyjna propozycja, jednak przed zakupem warto zweryfikować stan techniczny oraz historię pojazdu.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IkTRB.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d Luxury Line",
+    "price": 69999,
+    "year": 2017,
+    "mileage": 222938,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-Marża zamiast pełnego VAT 23%",
+      "Ukryty pełny numer VIN w ogłoszeniu"
+    ],
+    "summary": "BMW Seria 5 z 2017 roku prezentuje się atrakcyjnie dzięki bogatemu wyposażeniu, deklarowanemu bezwypadkowemu stanów i serwisowaniu w ASO. Należy jednak pamiętać o dużym przebiegu (ponad 222 tys. km) oraz sprzedaży na podstawie faktury VAT-marża.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IkumA.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 530d xDrive Sport-Aut Luxury Line",
+    "price": 72900,
+    "year": 2014,
+    "mileage": 268179,
+    "power_hp": 258,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak jasnej informacji o pełnej fakturze VAT 23%",
+      "Pojazd sprowadzony ze Szwajcarii"
+    ],
+    "summary": "BMW 530d z napędem xDrive ma bogate wyposażenie i deklarowany bezwypadkowy stan z zagranicy. Warto dokładnie zweryfikować historię pojazdu oraz stan techniczny przed zakupem.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IkoRf.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d Luxury Line",
+    "price": 56500,
+    "year": 2018,
+    "mileage": 284734,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Wysoki przebieg (ponad 284 tys. km)"
+    ],
+    "summary": "BMW Seria 5 z 2018 roku to dobrze wyposażone, komfortowe kombi z mocnym silnikiem diesla. Należy jednak dokładnie zweryfikować stan techniczny ze względu na wysoki przebieg.",
+    "added_at": "2026-11-28",
+    "last_seen": "2026-11-28T19:25:48"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IkTMe.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Exclusive",
@@ -80,26 +403,6 @@
     "added_at": "2026-11-28"
   },
   {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IkRpg.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TFSI S tronic",
-    "price": 85000,
-    "year": 2015,
-    "mileage": 124800,
-    "power_hp": 252,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Nierealistycznie zaznaczone wyposażenie (np. hamulce ceramiczne, hardtop w kombi)",
-      "Modyfikacje wizualne (oklejenie carbonem i matem mogące maskować stan blacharski)"
-    ],
-    "summary": "Pojazd z dynamicznym silnikiem benzynowym, serwisowany w ASO, jednak z niepokojąco przekłamaną listą wyposażenia. Przed zakupem zaleca się weryfikację historii z Niemiec oraz sprawdzenie stanu nadwozia pod folią.",
-    "added_at": "2026-11-28"
-  },
-  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkTXL.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 2.0 TDI S tronic",
@@ -117,26 +420,6 @@
       "podejrzanie niska cena jak na model A4 B9 190 KM"
     ],
     "summary": "Atrakcyjnie wycenione Audi A4 B9 od osoby prywatnej z udokumentowaną wymianą rozrządu i deklarowanym serwisem ASO. Ze względu na cenę poniżej typowej rynkowej warto dokładnie zweryfikować historię sprowadzenia z Niemiec oraz stan skrzyni S tronic.",
-    "added_at": "2026-11-28"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IkAO6.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5",
-    "price": 61000,
-    "year": 2017,
-    "mileage": 238000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena znacząco poniżej średniej rynkowej dla generacji G31",
-      "Samochód sprowadzony z zagranicy"
-    ],
-    "summary": "Bardzo atrakcyjna cenowo oferta na BMW G31 od osoby prywatnej, z bogatym wyposażeniem i historią akcji serwisowych. Ze względu na podejrzanie niską kwotę zakupu konieczna jest dokładna weryfikacja zagranicznej historii pojazdu.",
     "added_at": "2026-11-28"
   },
   {
