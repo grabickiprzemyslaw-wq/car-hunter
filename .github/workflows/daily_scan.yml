@@ -2,11 +2,15 @@ name: Daily Car Hunter
 
 on:
   schedule:
-    - cron: '0 7 * * *'
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily-car-hunter-scan
+  cancel-in-progress: false
 
 jobs:
   scan:
@@ -32,10 +36,11 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python -u main.py
 
-      - name: Zapisz bazę sprawdzonych ogłoszeń i cars.json
+      - name: Zapisz bazę i dane dla strony
         run: |
           git config --global user.name "CarHunter Bot"
           git config --global user.email "bot@users.noreply.github.com"
+          git pull --rebase --autostash origin main || true
           git add seen_cars.db cars.json
-          git diff --staged --quiet || git commit -m "Update seen_cars.db and cars.json"
+          git diff --staged --quiet || git commit -m "Update cars.json and seen_cars.db"
           git push
