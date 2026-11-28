@@ -1,6 +1,6 @@
 import json
 import os
-from datetime import datetime
+from datetime import datetime, timedelta
 from playwright.sync_api import sync_playwright
 import config
 import database
@@ -12,6 +12,7 @@ from scrapers.olx import scrape_olx
 from scrapers.extra_portals import scrape_extra_portals
 
 CARS_JSON_PATH = "cars.json"
+MAX_STALE_HOURS = 24
 EXCLUDED_BRANDS = ["volkswagen", "vw ", "skoda", "škoda", "ford"]
 EXCLUDED_BODIES = ["limousine", "sedan", "cabrio", "kabriolet", "coupe", "coupé", "roadster"]
 
@@ -27,9 +28,31 @@ def load_cars_json() -> dict:
         return {}
 
 
+def prune_stale_cars(cars_map: dict, max_age_hours: int = MAX_STALE_HOURS) -> dict:
+    cutoff = datetime.now() - timedelta(hours=max_age_hours)
+    fresh = {}
+    for url, item in cars_map.items():
+        stamp = item.get("last_seen") or item.get("added_at")
+        if not stamp:
+            continue
+        try:
+            dt = datetime.fromisoformat(stamp)
+            if len(stamp) == 10:
+                dt = datetime.strptime(stamp, "%Y-%m-%d")
+            if dt >= cutoff:
+                fresh[url] = item
+        except Exception:
+            fresh[url] = item
+    return fresh
+
+
 def save_cars_json(cars_map: dict):
-    items = list(cars_map.values())
-    items.sort(key=lambda x: (x.get("added_at", ""), x.get("score", 0)), reverse=True)
+    cleaned = prune_stale_cars(cars_map)
+    items = list(cleaned.values())
+    items.sort(
+        key=lambda x: (x.get("last_seen", ""), x.get("added_at", ""), x.get("score", 0)),
+        reverse=True,
+    )
     with open(CARS_JSON_PATH, "w", encoding="utf-8") as f:
         json.dump(items[:600], f, ensure_ascii=False, indent=2)
 
@@ -83,7 +106,13 @@ def main():
         browser.close()
 
     print(f"Znaleziono {len(all_new_cars)} nowych ogłoszeń.")
+    now_iso = datetime.now().isoformat(timespec="seconds")
     today_str = datetime.now().strftime("%Y-%m-%d")
+
+    seen_urls_in_scan = {c.get("url") for c in all_new_cars if c.get("url")}
+    for url in seen_urls_in_scan:
+        if url in cars_map:
+            cars_map[url]["last_seen"] = now_iso
 
     for car in all_new_cars:
         ok, reason = passes_pre_filter(car)
@@ -113,6 +142,7 @@ def main():
         )
 
         final_power = ai_details.get("real_power_hp") or car.get("power_hp", 0) or 0
+        existing = cars_map.get(car["url"], {})
         cars_map[car["url"]] = {
             "url": car["url"],
             "source": car.get("source", "Inne"),
@@ -128,7 +158,8 @@ def main():
             "polish_origin_or_aso": bool(ai_details.get("polish_origin_or_aso", False)),
             "red_flags": ai_details.get("red_flags", []),
             "summary": ai_details.get("summary", ""),
-            "added_at": today_str,
+            "added_at": existing.get("added_at", today_str),
+            "last_seen": now_iso,
         }
         save_cars_json(cars_map)
 
