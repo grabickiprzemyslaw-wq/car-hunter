@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Hunter — Wyszukiwarka Kombi AI</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-light: #273549;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --red: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo span { color: var(--accent); }
+    .header-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .layout {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+    .sidebar {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .filter-group h3 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .range-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    input[type="text"], input[type="number"], select {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    input:focus, select:focus { border-color: var(--accent); }
+    .checkbox-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .checkbox-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 10px;
+    }
+    .chk-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      user-select: none;
+    }
+    .chk-item input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    .range-slider {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    .btn {
+      background: var(--panel-light);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.15s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .btn:hover { background: var(--border); }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-sm { padding: 6px 10px; font-size: 0.82rem; }
+    .toolbar {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      min-width: 220px;
+    }
+    .toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .toolbar-right select { width: auto; min-width: 240px; }
+    .cars-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      display: grid;
+      grid-template-columns: 1fr 200px;
+      gap: 16px;
+      transition: border-color 0.15s;
+    }
+    .card:hover { border-color: #475569; }
+    .card.is-hidden { opacity: 0.5; }
+    @media (max-width: 700px) {
+      .card { grid-template-columns: 1fr; }
+    }
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .score-badge {
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .score-high { background: rgba(16, 185, 129, 0.18); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.4); }
+    .score-mid { background: rgba(245, 158, 11, 0.18); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.4); }
+    .score-low { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.3); }
+    .card-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .card-title:hover { color: var(--accent); }
+    .specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.92rem;
+      color: #cbd5e1;
+      margin-bottom: 10px;
+    }
+    .specs span strong { color: #fff; }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .tag {
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--panel-light);
+      color: #cbd5e1;
+      border: 1px solid var(--border);
+    }
+    .tag-green { background: rgba(16, 185, 129, 0.14); color: #34d399; border-color: rgba(16, 185, 129, 0.35); }
+    .tag-blue { background: rgba(59, 130, 246, 0.14); color: #60a5fa; border-color: rgba(59, 130, 246, 0.35); }
+    .tag-red { background: rgba(239, 68, 68, 0.15); color: #f87171; border-color: rgba(239, 68, 68, 0.4); }
+    .summary {
+      font-size: 0.88rem;
+      color: var(--muted);
+      background: rgba(15, 23, 42, 0.55);
+      padding: 10px 12px;
+      border-radius: 8px;
+      border-left: 3px solid var(--accent);
+    }
+    .card-right {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-end;
+      text-align: right;
+      gap: 12px;
+    }
+    .price {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #fff;
+    }
+    .source-date {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .card-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      width: 100%;
+    }
+    .card-actions-row {
+      display: flex;
+      gap: 6px;
+    }
+    .card-actions-row .btn { flex: 1; }
+    .fav-active {
+      background: rgba(245, 158, 11, 0.2);
+      border-color: var(--amber);
+      color: #fbbf24;
+    }
+    .empty-state {
+      background: var(--panel);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      padding: 48px 24px;
+      text-align: center;
+      color: var(--muted);
+    }
+    .empty-state h2 { color: var(--text); margin-bottom: 8px; font-size: 1.15rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🚗 Car<span>Hunter</span></div>
+    <div class="header-meta">
+      <span id="statsCount">Ładowanie ofert...</span>
+      <span id="lastUpdated"></span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="filter-group">
+        <h3>Opcje i wyposażenie (AI)</h3>
+        <div class="checkbox-list">
+          <label class="chk-item"><input type="checkbox" id="chkFv23"> Tylko faktura VAT 23%</label>
+          <label class="chk-item"><input type="checkbox" id="chkAcoustic"> Szyby akustyczne / podwójne</label>
+          <label class="chk-item"><input type="checkbox" id="chkAccidentFree"> Tylko bezwypadkowe</label>
+          <label class="chk-item"><input type="checkbox" id="chkPolish"> Polski salon / ASO</label>
+          <label class="chk-item"><input type="checkbox" id="chkNoRedFlags"> Ukryj z „Red Flags”</label>
+          <label class="chk-item"><input type="checkbox" id="chkFavOnly"> ⭐ Tylko ulubione</label>
+          <label class="chk-item"><input type="checkbox" id="chkShowHidden"> Pokaż odrzucone / ukryte</label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h3>Minimalna ocena AI: <strong id="scoreMinVal" style="color:#fff">0</strong>/100</h3>
+        <input type="range" id="scoreMin" class="range-slider" min="0" max="100" step="5" value="0" />
+      </div>
+
+      <div class="filter-group">
+        <h3>Cena (zł)</h3>
+        <div class="range-row">
+          <input type="number" id="priceMin" placeholder="Od" step="5000" />
+          <input type="number" id="priceMax" placeholder="Do" step="5000" />
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h3>Przebieg (km)</h3>
+        <div class="range-row">
+          <input type="number" id="mileageMin" placeholder="Od" step="10000" />
+          <input type="number" id="mileageMax" placeholder="Do" step="10000" />
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h3>Rok produkcji</h3>
+        <div class="range-row">
+          <input type="number" id="yearMin" placeholder="Od (np. 2016)" />
+          <input type="number" id="yearMax" placeholder="Do (np. 2024)" />
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h3>Moc silnika (KM)</h3>
+        <div class="range-row">
+          <input type="number" id="powerMin" placeholder="Od (np. 190)" />
+          <input type="number" id="powerMax" placeholder="Do" />
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h3>Marka</h3>
+        <div class="checkbox-grid" id="brandFilters"></div>
+      </div>
+
+      <div class="filter-group">
+        <h3>Portal</h3>
+        <div class="checkbox-list" id="portalFilters"></div>
+      </div>
+
+      <button class="btn" id="resetBtn">Wyczyść wszystkie filtry</button>
+    </aside>
+
+    <main>
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <input type="text" id="searchInput" placeholder="Szukaj po modelu, wersji, opisie (np. Audi A6, Quattro, V90)..." />
+        </div>
+        <div class="toolbar-right">
+          <select id="sortSelect">
+            <option value="score_desc">Sortuj: Ocena AI (najwyższa)</option>
+            <option value="score_asc">Sortuj: Ocena AI (najniższa)</option>
+            <option value="price_asc">Sortuj: Cena (od najniższej)</option>
+            <option value="price_desc">Sortuj: Cena (od najwyższej)</option>
+            <option value="mileage_asc">Sortuj: Przebieg (od najniższego)</option>
+            <option value="mileage_desc">Sortuj: Przebieg (od najwyższego)</option>
+            <option value="year_desc">Sortuj: Rocznik (od najnowszego)</option>
+            <option value="year_asc">Sortuj: Rocznik (od najstarszego)</option>
+            <option value="power_desc">Sortuj: Moc (od najwyższej)</option>
+            <option value="power_asc">Sortuj: Moc (od najniższej)</option>
+            <option value="date_desc">Sortuj: Najnowsze w bazie</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="cars-grid" id="carsList"></div>
+    </main>
+  </div>
+
+  <script>
+    const KNOWN_BRANDS = ["Audi", "BMW", "Mercedes", "Volvo", "Jaguar", "Alfa Romeo", "Lexus", "Mazda", "Opel", "Peugeot", "Renault", "Hyundai", "Kia", "Toyota"];
+    let allCars = [];
+    let favorites = new Set(JSON.parse(localStorage.getItem("ch_favs") || "[]"));
+    let hiddenUrls = new Set(JSON.parse(localStorage.getItem("ch_hidden") || "[]"));
+
+    function esc(str) {
+      return String(str || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+    }
+
+    function fmtNum(n, suffix = "") {
+      if (!n || n <= 0) return "—";
+      return Number(n).toLocaleString("pl-PL") + (suffix ? " " + suffix : "");
+    }
+
+    function detectBrand(title) {
+      const t = (title || "").toLowerCase();
+      for (const b of KNOWN_BRANDS) {
+        if (t.includes(b.toLowerCase())) return b;
+      }
+      return "Inne";
+    }
+
+    function buildDynamicFilters() {
+      const portals = [...new Set(allCars.map(c => c.source || "Inne"))].sort();
+      const brands = [...new Set(allCars.map(c => detectBrand(c.title)))].sort();
+
+      document.getElementById("portalFilters").innerHTML = portals.map(p => `
+        <label class="chk-item">
+          <input type="checkbox" class="portal-chk" value="${esc(p)}" checked> ${esc(p)}
+        </label>
+      `).join("");
+
+      document.getElementById("brandFilters").innerHTML = brands.map(b => `
+        <label class="chk-item">
+          <input type="checkbox" class="brand-chk" value="${esc(b)}"> ${esc(b)}
+        </label>
+      `).join("");
+
+      document.querySelectorAll(".portal-chk, .brand-chk").forEach(el => {
+        el.addEventListener("change", render);
+      });
+    }
+
+    function getFilteredCars() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const fv23 = document.getElementById("chkFv23").checked;
+      const acoustic = document.getElementById("chkAcoustic").checked;
+      const accidentFree = document.getElementById("chkAccidentFree").checked;
+      const polish = document.getElementById("chkPolish").checked;
+      const noRedFlags = document.getElementById("chkNoRedFlags").checked;
+      const favOnly = document.getElementById("chkFavOnly").checked;
+      const showHidden = document.getElementById("chkShowHidden").checked;
+      const scoreMin = Number(document.getElementById("scoreMin").value) || 0;
+
+      const priceMin = Number(document.getElementById("priceMin").value) || 0;
+      const priceMax = Number(document.getElementById("priceMax").value) || Infinity;
+      const mileageMin = Number(document.getElementById("mileageMin").value) || 0;
+      const mileageMax = Number(document.getElementById("mileageMax").value) || Infinity;
+      const yearMin = Number(document.getElementById("yearMin").value) || 0;
+      const yearMax = Number(document.getElementById("yearMax").value) || Infinity;
+      const powerMin = Number(document.getElementById("powerMin").value) || 0;
+      const powerMax = Number(document.getElementById("powerMax").value) || Infinity;
+
+      const checkedPortals = new Set([...document.querySelectorAll(".portal-chk:checked")].map(e => e.value));
+      const checkedBrands = new Set([...document.querySelectorAll(".brand-chk:checked")].map(e => e.value));
+
+      return allCars.filter(c => {
+        if (!showHidden && hiddenUrls.has(c.url)) return false;
+        if (favOnly && !favorites.has(c.url)) return false;
+        if (fv23 && !c.fv23) return false;
+        if (acoustic && !c.acoustic_glass) return false;
+        if (accidentFree && !c.is_accident_free) return false;
+        if (polish && !c.polish_origin_or_aso) return false;
+        if (noRedFlags && c.red_flags && c.red_flags.length > 0) return false;
+        if ((c.score || 0) < scoreMin) return false;
+
+        if (priceMin && (c.price || 0) < priceMin) return false;
+        if (priceMax !== Infinity && (c.price || 0) > priceMax) return false;
+        if (mileageMin && (c.mileage || 0) < mileageMin) return false;
+        if (mileageMax !== Infinity && (c.mileage || 0) > mileageMax) return false;
+        if (yearMin && (c.year || 0) < yearMin) return false;
+        if (yearMax !== Infinity && (c.year || 0) > yearMax) return false;
+        if (powerMin && (c.power_hp || 0) < powerMin) return false;
+        if (powerMax !== Infinity && (c.power_hp || 0) > powerMax) return false;
+
+        if (checkedPortals.size > 0 && !checkedPortals.has(c.source || "Inne")) return false;
+        if (checkedBrands.size > 0 && !checkedBrands.has(detectBrand(c.title))) return false;
+
+        if (q) {
+          const hay = `${c.title} ${c.summary} ${c.source} ${(c.red_flags || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function sortCars(list) {
+      const mode = document.getElementById("sortSelect").value;
+      const copy = [...list];
+      const num = (v, fallback) => (v && v > 0 ? v : fallback);
+
+      copy.sort((a, b) => {
+        switch (mode) {
+          case "score_desc": return (b.score || 0) - (a.score || 0);
+          case "score_asc": return (a.score || 0) - (b.score || 0);
+          case "price_asc": return num(a.price, 9e9) - num(b.price, 9e9);
+          case "price_desc": return num(b.price, 0) - num(a.price, 0);
+          case "mileage_asc": return num(a.mileage, 9e9) - num(b.mileage, 9e9);
+          case "mileage_desc": return num(b.mileage, 0) - num(a.mileage, 0);
+          case "year_desc": return num(b.year, 0) - num(a.year, 0);
+          case "year_asc": return num(a.year, 9e9) - num(b.year, 9e9);
+          case "power_desc": return num(b.power_hp, 0) - num(a.power_hp, 0);
+          case "power_asc": return num(a.power_hp, 9e9) - num(b.power_hp, 9e9);
+          case "date_desc": return (b.added_at || "").localeCompare(a.added_at || "");
+          default: return 0;
+        }
+      });
+      return copy;
+    }
+
+    function render() {
+      const filtered = sortCars(getFilteredCars());
+      document.getElementById("statsCount").textContent = `Wyświetlono ${filtered.length} z ${allCars.length} ofert`;
+      const container = document.getElementById("carsList");
+
+      if (allCars.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <h2>Brak jeszcze pliku cars.json</h2>
+            <p style="margin-bottom:16px">Uruchom ręcznie workflow <strong>Daily Car Hunter</strong> w zakładce Actions na GitHubie, żeby zapełnić bazę prawdziwymi ofertami.</p>
+            <button class="btn btn-primary" onclick="loadDemoData()">Załaduj 3 przykładowe auta (podgląd filtrów)</button>
+          </div>`;
+        return;
+      }
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <h2>Brak ofert spełniających wybrane filtry</h2>
+            <p>Poluzuj kryteria w panelu po lewej lub kliknij „Wyczyść wszystkie filtry”.</p>
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(c => {
+        const sClass = c.score >= 70 ? "score-high" : c.score >= 45 ? "score-mid" : "score-low";
+        const isFav = favorites.has(c.url);
+        const isHid = hiddenUrls.has(c.url);
+        const flags = (c.red_flags || []).map(f => `<span class="tag tag-red">⚠ ${esc(f)}</span>`).join("");
+
+        return `
+          <article class="card ${isHid ? "is-hidden" : ""}">
+            <div>
+              <div class="card-top">
+                <span class="score-badge ${sClass}">${c.score || 0}/100 AI</span>
+                <a class="card-title" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>
+              </div>
+              <div class="specs">
+                <span>Rok: <strong>${c.year || "—"}</strong></span>
+                <span>Przebieg: <strong>${fmtNum(c.mileage, "km")}</strong></span>
+                <span>Moc: <strong>${fmtNum(c.power_hp, "KM")}</strong></span>
+              </div>
+              <div class="tags">
+                ${c.fv23 ? '<span class="tag tag-green">✓ FV 23%</span>' : '<span class="tag">Brak FV 23%</span>'}
+                ${c.acoustic_glass ? '<span class="tag tag-blue">🔇 Szyby akustyczne</span>' : ""}
+                ${c.is_accident_free ? '<span class="tag tag-green">✓ Bezwypadkowy</span>' : '<span class="tag tag-red">⚠ Możliwa szkoda</span>'}
+                ${c.polish_origin_or_aso ? '<span class="tag tag-blue">🇵🇱 Salon PL / ASO</span>' : ""}
+                ${flags}
+              </div>
+              ${c.summary ? `<div class="summary">${esc(c.summary)}</div>` : ""}
+            </div>
+            <div class="card-right">
+              <div>
+                <div class="price">${fmtNum(c.price, "zł")}</div>
+                <div class="source-date">${esc(c.source)} • ${esc(c.added_at || "")}</div>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-primary" href="${esc(c.url)}" target="_blank" rel="noopener">Otwórz ogłoszenie ↗</a>
+                <div class="card-actions-row">
+                  <button class="btn btn-sm ${isFav ? "fav-active" : ""}" onclick="toggleFav('${esc(c.url)}')">${isFav ? "★ Ulubione" : "☆ Zapisz"}</button>
+                  <button class="btn btn-sm" onclick="toggleHide('${esc(c.url)}')">${isHid ? "↺ Przywróć" : "✕ Ukryj"}</button>
+                </div>
+              </div>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    function toggleFav(url) {
+      favorites.has(url) ? favorites.delete(url) : favorites.add(url);
+      localStorage.setItem("ch_favs", JSON.stringify([...favorites]));
+      render();
+    }
+
+    function toggleHide(url) {
+      hiddenUrls.has(url) ? hiddenUrls.delete(url) : hiddenUrls.add(url);
+      localStorage.setItem("ch_hidden", JSON.stringify([...hiddenUrls]));
+      render();
+    }
+
+    function loadDemoData() {
+      allCars = [
+        {
+          url: "https://www.otomoto.pl/#demo1",
+          source: "Otomoto",
+          title: "BMW Seria 5 520d xDrive Touring M-Pakiet",
+          price: 96900, year: 2019, mileage: 148000, power_hp: 190, score: 88,
+          fv23: true, acoustic_glass: true, is_accident_free: true, polish_origin_or_aso: true,
+          red_flags: [],
+          summary: "Pełna FV 23%, polski salon, podwójne szyby akustyczne i historia serwisowa ASO. Bardzo dobra relacja rocznika do ceny.",
+          added_at: "2026-11-28"
+        },
+        {
+          url: "https://www.otomoto.pl/#demo2",
+          source: "Autoplac",
+          title: "Volvo V90 D4 Geartronic Inscription",
+          price: 89500, year: 2018, mileage: 189000, power_hp: 190, score: 74,
+          fv23: true, acoustic_glass: true, is_accident_free: true, polish_origin_or_aso: false,
+          red_flags: ["Sprowadzony ze Szwecji"],
+          summary: "Bogata wersja Inscription z klejonymi szybami i pełnym VAT 23%. Warto zweryfikować historię przebiegu przed zakupem.",
+          added_at: "2026-11-28"
+        },
+        {
+          url: "https://www.olx.pl/#demo3",
+          source: "OLX",
+          title: "Audi A6 Avant 2.0 TFSI Quattro S-tronic",
+          price: 79000, year: 2016, mileage: 215000, power_hp: 252, score: 42,
+          fv23: false, acoustic_glass: false, is_accident_free: false, polish_origin_or_aso: false,
+          red_flags: ["VAT marża zamiast 23%", "Import z USA"],
+          summary: "Mocny silnik 252 KM z napędem Quattro, ale sprzedaż na VAT marża i historia powypadkowa z USA obniżają atrakcyjność.",
+          added_at: "2026-11-27"
+        }
+      ];
+      buildDynamicFilters();
+      render();
+    }
+
+    document.querySelectorAll("input, select").forEach(el => {
+      el.addEventListener("input", () => {
+        if (el.id === "scoreMin") document.getElementById("scoreMinVal").textContent = el.value;
+        render();
+      });
+      el.addEventListener("change", render);
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      document.querySelectorAll("input[type='text'], input[type='number']").forEach(i => i.value = "");
+      document.querySelectorAll("input[type='checkbox']").forEach(c => {
+        c.checked = c.classList.contains("portal-chk");
+      });
+      document.getElementById("scoreMin").value = 0;
+      document.getElementById("scoreMinVal").textContent = "0";
+      document.getElementById("sortSelect").value = "score_desc";
+      render();
+    });
+
+    fetch("cars.json?t=" + Date.now())
+      .then(r => { if (!r.ok) throw new Error(); return r.json(); })
+      .then(data => {
+        allCars = Array.isArray(data) ? data : [];
+        if (allCars.length > 0 && allCars[0].added_at) {
+          document.getElementById("lastUpdated").textContent = "Aktualizacja: " + allCars[0].added_at;
+        }
+        buildDynamicFilters();
+        render();
+      })
+      .catch(() => {
+        allCars = [];
+        render();
+      });
+  </script>
+</body>
+</html>
