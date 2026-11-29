@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-v-ID6IkUaT.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa V",
+    "price": 99900,
+    "year": 2023,
+    "mileage": 445000,
+    "power_hp": 190,
+    "score": 40,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Ekstremalnie wysoki przebieg (445 000 km) jak na rocznik 2023",
+      "Niejasność cenowa – dopisek 'Netto' w opisie przy cenie 99 900 zł"
+    ],
+    "summary": "Pojazd pochodzi z 2023 roku, jednak posiada ogromny przebieg wskazujący na intensywną eksploatację autostradową lub przewozową. Oferta z pełną fakturą VAT 23%, ale przed zakupem konieczna jest dokładna weryfikacji stanu technicznego silnika i skrzyni.",
+    "added_at": "2026-11-29",
+    "last_seen": "2026-11-29T11:52:00"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6IkWge.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa A 45 AMG 4-Matic",
