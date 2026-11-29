@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IkW2t.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 3.0 TDI quattro S tronic",
+    "price": 71900,
+    "year": 2016,
+    "mileage": 205000,
+    "power_hp": 272,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża (brak pełnego odliczenia VAT 23%)",
+      "Rozbieżność w opisie tapicerki (materiałowa w tekście vs Alcantara w specyfikacji)"
+    ],
+    "summary": "Atrakcyjnie wyceniony egzemplarz z dynamicznym silnikiem 3.0 TDI 272 KM, deklarowany jako bezwypadkowy i serwisowany w ASO. Wymaga dokładnej weryfikacji niemieckiej historii serwisowej oraz potwierdzenia zgodności specyfikacji ze stanem faktycznym.",
+    "added_at": "2026-11-29",
+    "last_seen": "2026-11-29T09:56:15"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Ik9gk.html",
     "source": "otomoto",
     "title": "Volvo V90 D5 AWD Inscription",
