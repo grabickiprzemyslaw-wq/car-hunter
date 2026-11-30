@@ -1,5 +1,105 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Il0UX.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5",
+    "price": 85977,
+    "year": 2019,
+    "mileage": 228800,
+    "power_hp": 231,
+    "score": 67,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "BMW Seria 5 525d z 2019 roku z polskiego salonu i z deklarowanym brakiem wypadków to ciekawa propozycja w rozsądnej cenie. Bogate wyposażenie, takie jak pakiet Sport Line i systemy asystujące, podnosi atrakcyjność tego egzemplarza.",
+    "added_at": "2026-11-30",
+    "last_seen": "2026-11-30T17:03:42"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6Il0ic.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad 40 TDI mHEV Quattro S tronic",
+    "price": 99449,
+    "year": 2021,
+    "mileage": 149640,
+    "power_hp": 204,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (blisko 150 tys. km w roczniku 2021)"
+    ],
+    "summary": "Audi A4 Allroad z polskiego salonu i od pierwszego właściciela, oferowane na pełną fakturę VAT 23%. Pojazd posiada bogate wyposażenie oraz udokumentowaną historię serwisową.",
+    "added_at": "2026-11-30",
+    "last_seen": "2026-11-30T17:03:42"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IkYHk.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4-Matic All-Terrain",
+    "price": 99999,
+    "year": 2017,
+    "mileage": 159421,
+    "power_hp": 195,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Atrakcyjna oferta polskiego salonu z pełną historią serwisową w ASO oraz bogatym wyposażeniem. Jedynym minusem jest sprzedaż na podstawie faktury VAT-marża zamiast pełnego VAT 23%.",
+    "added_at": "2026-11-30",
+    "last_seen": "2026-11-30T17:03:42"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6Il2zA.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 250 4-Matic",
+    "price": 84900,
+    "year": 2015,
+    "mileage": 199000,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wymiana silnika przy przebiegu 100 tys. km",
+      "Umowa kupna-sprzedaży (oferta osoby prywatnej)"
+    ],
+    "summary": "Mercedes GLC z polskiego salonu i po dużym serwisie zawieszenia, jednak głównym punktem do weryfikacji jest fakt wymiany silnika w ASO przy przebiegi 100 tys. km. Pojazd oferowany przez osobę prywatną z udokumentowaną historią napraw.",
+    "added_at": "2026-11-30",
+    "last_seen": "2026-11-30T17:03:42"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6Il2BH.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 3.0 TDI clean diesel Quattro S tronic",
+    "price": 62900,
+    "year": 2015,
+    "mileage": 195257,
+    "power_hp": 245,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak informacji o formie sprzedaży (brak wzmianki o fakturze VAT 23% lub pełnej własności)",
+      "Rozbieżność w przebiegu w treści opisu (191 100 km vs 195 257 km na górze ogłoszenia)"
+    ],
+    "summary": "Oferowane Audi A5 Sportback wyróżnia się bardzo bogatym, unikatowym wyposażeniem oraz mocnym napędem 3.0 TDI z quattro i S-tronic. Przed zakupem warto jednak zweryfikować stan techniczny oraz wyjaśnić rozbieżność w przebiegu podanym w ogłoszeniu.",
+    "added_at": "2026-11-30",
+    "last_seen": "2026-11-30T17:03:42"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IjG9O.html",
     "source": "otomoto",
     "title": "Volvo V90 D4 Inscription",
