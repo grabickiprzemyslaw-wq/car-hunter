@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Ih2Ga.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4-Matic All-Terrain",
+    "price": 89900,
+    "year": 2017,
+    "mileage": 202984,
+    "power_hp": 195,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-11-30",
+    "last_seen": "2026-11-30T10:22:53"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IkWiN.html",
     "source": "otomoto",
     "title": "BMW Seria 5 530d Sport-Aut Luxury Line",
@@ -1589,153 +1607,5 @@
     "summary": "",
     "added_at": "2026-11-29",
     "last_seen": "2026-11-29T10:56:14"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IkW2t.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI quattro S tronic",
-    "price": 71900,
-    "year": 2016,
-    "mileage": 205000,
-    "power_hp": 272,
-    "score": 28,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża (brak pełnego odliczenia VAT 23%)",
-      "Rozbieżność w opisie tapicerki (materiałowa w tekście vs Alcantara w specyfikacji)"
-    ],
-    "summary": "Atrakcyjnie wyceniony egzemplarz z dynamicznym silnikiem 3.0 TDI 272 KM, deklarowany jako bezwypadkowy i serwisowany w ASO. Wymaga dokładnej weryfikacji niemieckiej historii serwisowej oraz potwierdzenia zgodności specyfikacji ze stanem faktycznym.",
-    "added_at": "2026-11-29",
-    "last_seen": "2026-11-29T09:56:15"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Ik9gk.html",
-    "source": "otomoto",
-    "title": "Volvo V90 D5 AWD Inscription",
-    "price": 74900,
-    "year": 2017,
-    "mileage": 170000,
-    "power_hp": 235,
-    "score": 67,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Pojazd pochodzi z polskiego salonu i posiada pełną historię serwisową w ASO z niedawno wymienionym rozrządem oraz hamulcami. Oferta jest bardzo atrakcyjna ze względu na bezwypadkowy stan i pełną fakturę VAT 23%.",
-    "added_at": "2026-11-29",
-    "last_seen": "2026-11-29T08:53:31"
-  },
-  {
-    "url": "https://www.superauto.pl/samochody-uzywane/osobowe/audi",
-    "source": "Superauto",
-    "title": "Używane samochody osobowe Audi z finansowaniem - 339 ofert",
-    "price": 738,
-    "year": 0,
-    "mileage": 299,
-    "power_hp": 299,
-    "score": 18,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Treść ogłoszenia to polityka prywatności/cookies zamiast opisu auta",
-      "Brak danych konkretnego pojazdu (rocznik 0, cena to rata leasingowa)"
-    ],
-    "summary": "Wklejona treść to zgody RODO i ogólna oferta finansowania, a nie ogłoszenie konkretnego samochodu. Brak jakichkolwiek informacji o pojeździe.",
-    "added_at": "2026-11-29",
-    "last_seen": "2026-11-29T08:53:31"
-  },
-  {
-    "url": "https://www.superauto.pl/samochody-uzywane/osobowe/land-rover",
-    "source": "Superauto",
-    "title": "Używane samochody osobowe Land Rover z finansowaniem - 107 ofert",
-    "price": 738,
-    "year": 0,
-    "mileage": 460,
-    "power_hp": 460,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Treść ogłoszenia to komunikat RODO i oferta finansowania, brak konkretnego pojazdu",
-      "Cena 738 zł to rata leasingowa, a nie cena auta",
-      "Błędne dane techniczne (rocznik 0, przebieg 460 km)"
-    ],
-    "summary": "Tekst nie zawiera ogłoszenia konkretnego samochodu, a jedynie stronę informacyjną o finansowaniu z formularzem zgód RODO. Podana kwota to miesięczna rata leasingowa, a parametry techniczne są błędnie zaciągnięte.",
-    "added_at": "2026-11-29",
-    "last_seen": "2026-11-29T08:53:31"
-  },
-  {
-    "url": "https://www.superauto.pl/samochody-uzywane/osobowe/tesla?financing=rent",
-    "source": "Superauto",
-    "title": "Używane samochody osobowe Tesla w wynajmie długoterminowym - 2 oferty",
-    "price": 738,
-    "year": 0,
-    "mileage": 299,
-    "power_hp": 299,
-    "score": 8,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Treść ogłoszenia to błąd scrapowania (polityka prywatności RODO)",
-      "Brak konkretnego pojazdu (rocznik 0, fikcyjne dane)",
-      "Podana cena to miesięczna rata leasingowa netto, a nie wartość auta"
-    ],
-    "summary": "Ogłoszenie nie zawiera opisu konkretnego samochodu, a jedynie skopiowaną treść zgód cookies oraz ofertę finansowania. Podane parametry i cena są fikcyjne i odnoszą się do raty leasingowej.",
-    "added_at": "2026-11-29",
-    "last_seen": "2026-11-29T08:53:31"
-  },
-  {
-    "url": "https://www.superauto.pl/samochody-uzywane/osobowe/jetour",
-    "source": "Superauto",
-    "title": "Używane samochody osobowe Jetour z finansowaniem - 5 ofert",
-    "price": 738,
-    "year": 0,
-    "mileage": 254,
-    "power_hp": 254,
-    "score": 2,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "błędnie pobrana treść (polityka prywatności i baner cookies)",
-      "podana cena to miesięczna rata leasingowa netto",
-      "błędny rocznik (0) oraz przebieg równy mocy silnika"
-    ],
-    "summary": "Ogłoszenie nie zawiera opisu konkretnego pojazdu, lecz treść zgód cookies oraz ofertę finansowania leasingowego. Podana kwota 738 zł to wysokość raty miesięcznej, a dane techniczne są niekompletne lub błędne.",
-    "added_at": "2026-11-29",
-    "last_seen": "2026-11-29T08:53:31"
-  },
-  {
-    "url": "https://www.superauto.pl/samochody-uzywane/osobowe/genesis",
-    "source": "Superauto",
-    "title": "Używane samochody osobowe Genesis z finansowaniem - 2 oferty",
-    "price": 738,
-    "year": 0,
-    "mileage": 201,
-    "power_hp": 201,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Błędna treść ogłoszenia (strona zgód cookies / kategoria)",
-      "Rocznik 0 i nierealistyczne parametry",
-      "Podana cena (738 zł) to rata leasingu, a nie cena pojazdu"
-    ],
-    "summary": "Ogłoszenie nie zawiera danych konkretnego samochodu, lecz treść polityki prywatności i ofertę finansowania portalu. Przedstawione parametry techniczne i cena są fikcyjne lub błędnie zescrapowane.",
-    "added_at": "2026-11-29",
-    "last_seen": "2026-11-29T08:53:31"
   }
 ]
