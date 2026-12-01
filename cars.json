@@ -1,5 +1,62 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Il2zd.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI ultra S tronic sport",
+    "price": 47900,
+    "year": 2016,
+    "mileage": 312000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (312 000 km)",
+      "Brak pełnej faktury VAT 23%"
+    ],
+    "summary": "Audi A4 Avant z 2016 roku oferowane jest w atrakcyjnej cenie, jednak posiada bardzo wysoki przebieg wynoszący 312 000 km. Samochód pochodzi z importu (Holandia) i jest sprzedawany przez komis.",
+    "added_at": "2026-12-01",
+    "last_seen": "2026-12-01T06:18:48"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v90-lekko-uszkodzone-jezdzi-CID5-ID1cIDC9.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 29900,
+    "year": 2017,
+    "mileage": 188000,
+    "power_hp": 190,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-01",
+    "last_seen": "2026-12-01T06:18:48"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc90-t6-awd-2016-7-osob-panorama-skora-kamera-po-serwisie-CID5-ID1cGpTu.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 52900,
+    "year": 2016,
+    "mileage": 406000,
+    "power_hp": 320,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-01",
+    "last_seen": "2026-12-01T06:18:48"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-eqa-ID6Il0rF.html",
     "source": "otomoto",
     "title": "Mercedes-Benz EQA 250+ 70.5kWh Electric Art",
@@ -1144,87 +1201,5 @@
     "summary": "",
     "added_at": "2026-11-30",
     "last_seen": "2026-11-30T08:46:58"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Ijx4E.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 530d Sport Line",
-    "price": 95900,
-    "year": 2017,
-    "mileage": 133000,
-    "power_hp": 265,
-    "score": 28,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Rozbieżność w przebiegu w ogłoszeniu (133 tys. km vs 140 tys. km w opisie)"
-    ],
-    "summary": "BMW 530d z 2017 roku oferuje bogate wyposażenie oraz jest bezwypadkowe z historią serwisową w ASO. Należy jednak zwrócić uwagę na rozbieżności w podanym przebiegu oraz fakturę VAT-marża.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T06:16:04"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkwyX.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI S tronic sport",
-    "price": 69999,
-    "year": 2016,
-    "mileage": 166000,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Audi A4 Avant z 2016 roku oferuje bogate wyposażenie, w tym nagłośnienie Bang & Olufsen, reflektory Matrix LED oraz dach panoramiczny. Samochód ma udokumentowaną historię w ASO i jest bezwypadkowy, jednak sprzedawany jest na podstawie faktury VAT marża.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T06:16:04"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IkVvm.html",
-    "source": "otomoto",
-    "title": "Audi A4 Allroad 2.0 TFSI Quattro S tronic",
-    "price": 68900,
-    "year": 2018,
-    "mileage": 188200,
-    "power_hp": 252,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Samochód sprowadzany z Kanady"
-    ],
-    "summary": "Audi A4 Allroad z 2018 roku z mocnym silnikiem 2.0 TFSI i bogatym wyposażeniem prezentuje się atrakcyjnie, jednak pochodzenie z Kanady wymaga dokładnej weryfikacji historii pojazdu. Sprzedaż odbywa się na podstawie umowy kupna-sprzedaży.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T06:16:04"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-seria-5-3-0d-x-drive-258km-indywidualpanoramaharman-kardon-CID5-ID1587bY.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 38000,
-    "year": 2014,
-    "mileage": 314000,
-    "power_hp": 258,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Oferta od osoby prywatnej na umowę kupna-sprzedaży",
-      "Brak jasnych informacji o pełnej historii serwisowej w ASO"
-    ],
-    "summary": "BMW Seria 5 z 2014 roku z silnikiem 3.0d i napędem X-Drive oferuje bogate wyposażenie oraz krajowe pochodzenie. Auto ma jednak wysoki przebieg przekraczający 310 tysięcy kilometrów, co wymaga dokładnej weryfikacji stanu technicznego przed zakupem.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T04:16:12"
   }
 ]
