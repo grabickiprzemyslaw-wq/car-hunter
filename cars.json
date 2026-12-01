@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-eqa-ID6Il0rF.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz EQA 250+ 70.5kWh Electric Art",
+    "price": 70000,
+    "year": 2026,
+    "mileage": 9922,
+    "power_hp": 190,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Mercedes-Benz EQA 250+ z 2026 roku oferowany jest w formie odstąpienia najmu długoterminowego z polskiego salonu. Pojazd ma bardzo niski przebieg, bogate wyposażenie oraz pełną historię gwarantującą bezwypadkowość.",
+    "added_at": "2026-12-01",
+    "last_seen": "2026-12-01T03:59:17"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-b-ID6IkaS3.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa B",
@@ -1208,89 +1226,5 @@
     "summary": "BMW Seria 5 z 2014 roku z silnikiem 3.0d i napędem X-Drive oferuje bogate wyposażenie oraz krajowe pochodzenie. Auto ma jednak wysoki przebieg przekraczający 310 tysięcy kilometrów, co wymaga dokładnej weryfikacji stanu technicznego przed zakupem.",
     "added_at": "2026-11-30",
     "last_seen": "2026-11-30T04:16:12"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IfYgE.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 525d M Sport sport",
-    "price": 98900,
-    "year": 2019,
-    "mileage": 215864,
-    "power_hp": 231,
-    "score": 57,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wysoki przebieg (ponad 215 tys. km)"
-    ],
-    "summary": "BMW Seria 5 z 2019 roku z pełną fakturą VAT 23% i udokumentowaną historią serwisową w ASO. Oferta z pakietem komfortowym zawierającym 12-miesięczną gwarancję mechaniczną.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T03:00:10"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc-90-d5-inscription-od-nowosci-w-rodzinie-pewne-uczciwe-CID5-ID1c7sXs.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 300,
-    "year": 2018,
-    "mileage": 186000,
-    "power_hp": 235,
-    "score": 47,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Drobne uszkodzenia lakieru wymagające poprawek (wgniotka, rysy)",
-      "Cena w ogłoszeniu jest kwotą netto"
-    ],
-    "summary": "Volvo XC90 z polskiego salonu, od pierwszego właściciela, z pełną historią serwisową i bogatym wyposażeniem wersji Inscription. Oferta wygląda na uczciwą, choć wymaga doliczenia podatku VAT do podanej ceny netto.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T03:00:10"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-s90-v90-2-0t-CID5-ID1bq5mb.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 72420,
-    "year": 2016,
-    "mileage": 135120,
-    "power_hp": 254,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "brak informacji o pochodzeniu auta",
-      "sprzedaż na podstawie umowy kupna-sprzedaży od osoby prywatnej"
-    ],
-    "summary": "Volvo S90 z 2016 roku oferowane jest przez osobę prywatną w rozsądnym stanie technicznym i z udokumentowanym przebiegiem 135 120 km. Przed zakupem warto jednak dokładnie zweryfikować stan pojazdu na stacji diagnostycznej oraz sprawdzić historię pojazdu za pomocą numeru VIN.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T03:00:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IjkMU.html",
-    "source": "otomoto",
-    "title": "Volvo V90 D4 Momentum Pro",
-    "price": 84900,
-    "year": 2019,
-    "mileage": 134320,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Pojazd sprowadzany z zagranicy (Niemcy)"
-    ],
-    "summary": "Volvo V90 z 2019 roku z silnikiem 190 KM oferuje bogate wyposażenie oraz udokumentowaną historię serwisową w ASO. Sprzedaż odbywa się na podstawie faktury VAT marża, a auto pochodzi z importu.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T03:00:10"
   }
 ]
