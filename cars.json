@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Il9dH.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D5 SCR AWD R-Design",
+    "price": 89999,
+    "year": 2019,
+    "mileage": 149000,
+    "power_hp": 235,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża (brak możliwości pełnego odliczenia VAT 23%)",
+      "Pochodzenie z Danii (zalecana weryfikacja podwozia pod kątem korozji)"
+    ],
+    "summary": "Zadbane i dobrze wyposażone Volvo V90 D5 R-Design ze świeżo wymienionym rozrządem w ASO oraz deklarowaną bezwypadkowością. Samochód pochodzi z importu z Danii i jest sprzedawany na fakturę VAT-marża, dlatego warto zweryfikować historię w duńskich rejestrach.",
+    "added_at": "2026-12-01",
+    "last_seen": "2026-12-01T23:45:45"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6HS2zD.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E",
+    "price": 99900,
+    "year": 2019,
+    "mileage": 127000,
+    "power_hp": 195,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża",
+      "Zastrzeżenie w opisie, że zdjęcia mogą być jedynie poglądowe"
+    ],
+    "summary": "Auto z polskiego salonu, bezwypadkowe i regularnie serwisowane w ASO w ramach programu dealerskiego. Minusem dla przedsiębiorców jest forma sprzedaży na fakturę VAT marża oraz adnotacja o możliwie poglądowych zdjęciach.",
+    "added_at": "2026-12-01",
+    "last_seen": "2026-12-01T23:45:45"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Il9O8.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 2.0 TDI ultra S tronic",
@@ -1068,65 +1110,5 @@
     "summary": "Audi A4 Avant z 2020 roku z silnikiem 40 TDI o mocy 204 KM oferuje bogate wyposażenie oraz potwierdzoną historię serwisową ASO. Oferta pochodzi od osoby prywatnej, co wyklucza fakturę VAT 23%, jednak pojazd jest zarejestrowany w Polsce i bezwypadkowy.",
     "added_at": "2026-12-01",
     "last_seen": "2026-12-01T01:38:33"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-d5-2-4-220-km-salon-polska-CID5-ID1d78ks.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 63900,
-    "year": 2015,
-    "mileage": 170000,
-    "power_hp": 220,
-    "score": 32,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "brak jasnej informacji o formie sprzedaży (umowa kupna-sprzedaży zamiast faktury)"
-    ],
-    "summary": "Volvo XC60 pochodzi z polskiego salonu i posiada udokumentowaną historię serwisową w ASO. To ciekawa propozycja dla poszukujących dobrze wyposażonego SUV-a z pewnego źródła.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T23:11:44"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IjJWF.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
-    "price": 74800,
-    "year": 2016,
-    "mileage": 169000,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Audi A6 Avant sprowadzone z Niemiec, z udokumentowanym przebiegiem 169 000 km i pełną historią serwisową. Oferta obejmuje bogate wyposażenie (S line, Matrix, nagłośnienie Bose) oraz roczną gwarancję GetHelp.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T23:11:44"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-r-design-d5-235-km-head-up-blis-awd-CID5-ID1cwj2Y.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 79000,
-    "year": 2018,
-    "mileage": 238900,
-    "power_hp": 235,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "brak jasnej informacji o wystawianiu faktury VAT 23%"
-    ],
-    "summary": "Volvo XC60 R-Design z 2018 roku prezentuje się jako zadbany egzemplarz z bogatym wyposażeniem i udokumentowaną historią serwisową. Oferta od osoby prywatnej, brak polskiego salonu.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T23:11:44"
   }
 ]
