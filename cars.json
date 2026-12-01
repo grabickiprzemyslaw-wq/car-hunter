@@ -1,5 +1,110 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-b-ID6IkaS3.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa B",
+    "price": 69900,
+    "year": 2020,
+    "mileage": 151800,
+    "power_hp": 218,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Samochód sprowadzony ze Szwecji (wymaga weryfikacji historii zagranicznej pomimo rejestracji w PL)"
+    ],
+    "summary": "Mercedes-Benz Klasa B z napędem hybrydowym Plug-in oferuje bogate wyposażenie oraz fakturę VAT 23%, co sprzyja zakupowi firmowemu. Pojazd jest zarejestrowany w Polsce i serwisowany w ASO, co zwiększa pewność zakupu.",
+    "added_at": "2026-12-01",
+    "last_seen": "2026-12-01T01:38:33"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Il4Kp.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d Luxury Line",
+    "price": 95900,
+    "year": 2022,
+    "mileage": 157830,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%",
+      "Pojazd sprowadzony z Belgii"
+    ],
+    "summary": "BMW Seria 5 520d z 2022 roku oferuje bogate wyposażenie oraz udokumentowaną historię serwisową w ASO. Oferta jest ciekawa, jednak sprzedaż odbywa się na podstawie faktury VAT marża.",
+    "added_at": "2026-12-01",
+    "last_seen": "2026-12-01T01:38:33"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Il4N2.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4-Matic All-Terrain Exclusive",
+    "price": 97800,
+    "year": 2020,
+    "mileage": 280000,
+    "power_hp": 195,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (280 000 km)",
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Mercedes E 220d All-Terrain z 2020 roku prezentuje się dobrze wyposażony i ma udokumentowaną historię serwisową w ASO, jednak wymaga uwagi ze względu na spory przebieg. Oferta skierowana do osób szukających komfortowego kombi z napędem 4x4.",
+    "added_at": "2026-12-01",
+    "last_seen": "2026-12-01T01:38:33"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-960-3-0-204-km-automat-klasyk-nowe-zawieszenie-i-hamulce-CID5-ID1bvDSL.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 14999,
+    "year": 0,
+    "mileage": 250374,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak pełnej faktury VAT 23% (sprzedaż prywatna)",
+      "wiek pojazdu wiąże się z naturalnym zużyciem i ryzykiem ukrytych usterek"
+    ],
+    "summary": "Volvo 960 to ciekawy i oryginalny klasyk z polskiego salonu z nowym zawieszeniem oraz hamulcami. Oferta skierowana jest do miłośników marki szukających zachowanego w oryginale sedana.",
+    "added_at": "2026-12-01",
+    "last_seen": "2026-12-01T01:38:33"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Il1It.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI S tronic",
+    "price": 87000,
+    "year": 2020,
+    "mileage": 174000,
+    "power_hp": 204,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedający jako osoba prywatna (brak pełnej faktury VAT 23%)",
+      "Auto importowane z Danii",
+      "Krótki staż sprzedającego na portalu (od 2026)"
+    ],
+    "summary": "Audi A4 Avant z 2020 roku z silnikiem 40 TDI o mocy 204 KM oferuje bogate wyposażenie oraz potwierdzoną historię serwisową ASO. Oferta pochodzi od osoby prywatnej, co wyklucza fakturę VAT 23%, jednak pojazd jest zarejestrowany w Polsce i bezwypadkowy.",
+    "added_at": "2026-12-01",
+    "last_seen": "2026-12-01T01:38:33"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-xc60-d5-2-4-220-km-salon-polska-CID5-ID1d78ks.html?search_reason=search%7Cpromoted",
     "source": "olx",
     "title": "Powiadomienia",
@@ -1187,84 +1292,5 @@
     "summary": "Volvo V90 z 2019 roku z silnikiem 190 KM oferuje bogate wyposażenie oraz udokumentowaną historię serwisową w ASO. Sprzedaż odbywa się na podstawie faktury VAT marża, a auto pochodzi z importu.",
     "added_at": "2026-11-30",
     "last_seen": "2026-11-30T03:00:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a7-ID6IkWKW.html",
-    "source": "otomoto",
-    "title": "Audi A7 Sportback",
-    "price": 59999,
-    "year": 2014,
-    "mileage": 214891,
-    "power_hp": 313,
-    "score": 70,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na podstawie faktury marży zamiast pełnego VAT 23%"
-    ],
-    "summary": "Audi A7 Sportback z 2014 roku z polskiego salonu, bezwypadkowe i z bogatym wyposażeniem (Night Vision, pneumatyka). Oferta wydaje się interesująca, choć sprzedaż odbywa się na fakturę marża.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T01:12:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Ikwsk.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI Quattro Sport S tronic",
-    "price": 69999,
-    "year": 2017,
-    "mileage": 190000,
-    "power_hp": 190,
-    "score": 50,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Audi A4 Avant z bogatym wyposażeniem, w tym nagłośnieniem Bang & Olufsen, reflektorami Matrix LED i ogrzewaniem postojowym. Auto jest bezwypadkowe, zarejestrowane w Polsce i posiada pełną historię serwisową ASO.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T01:12:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6IkX4k.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz CLA 250 4Matic 7G-DCT AMG Line",
-    "price": 61500,
-    "year": 2017,
-    "mileage": 232000,
-    "power_hp": 211,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Mercedes CLA 250 z polskiego ogłoszenia od osoby prywatnej, opisywany jako bezszkodowy i regularnie serwisowany. Atrakcyjna specyfikacja AMG Line z bogatym wyposażeniem i napędem 4Matic.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T01:12:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IkVU3.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 250 CGI Automatik BlueEFFICIENCY SPORT EDITION",
-    "price": 48500,
-    "year": 2014,
-    "mileage": 191200,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Kontakt wyłącznie telefoniczny",
-      "Brak jawnego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Mercedes Klasa C z 2014 roku z dynamicznym silnikiem 1.8 o mocy 204 KM oraz bogatym wyposażeniem. Auto jest zarejestrowane w Polsce, serwisowane i sprzedawane przez osobę prywatną.",
-    "added_at": "2026-11-30",
-    "last_seen": "2026-11-30T01:12:10"
   }
 ]
