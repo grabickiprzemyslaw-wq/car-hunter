@@ -1,5 +1,102 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IldWb.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 350 e 4Matic 7G-TRONIC",
+    "price": 88000,
+    "year": 2019,
+    "mileage": 84000,
+    "power_hp": 320,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Kraj pochodzenia Stany Zjednoczone",
+      "Sprzedaż na podstawie umowy (brak pełnej faktury VAT 23%)"
+    ],
+    "summary": "Mercedes-Benz GLC 350e z 2019 roku to hybryda plug-in sprowadzona ze Stanów Zjednoczonych, sprzedawana przez osobę prywatną na umowę. Auto oferuje bogate wyposażenie oraz napęd 4x4, jednak pochodzenie z USA wymaga dokładnej weryfikacji historii pojazdu i ewentualnych szkód.",
+    "added_at": "2026-12-02",
+    "last_seen": "2026-12-02T01:58:50"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IldON.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
+    "price": 100000,
+    "year": 2018,
+    "mileage": 152000,
+    "power_hp": 195,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "sprzedaż na umowę kupna-sprzedaży (brak faktury)"
+    ],
+    "summary": "Używany Mercedes E220d z polskiego salonu, oferowany przez osobę prywatną na umowę kupna-sprzedaży. Bogate wyposażenie z pakietem AMG i stan techniczny poparty regularnym serwisem czynią ofertę wartą uwagi.",
+    "added_at": "2026-12-02",
+    "last_seen": "2026-12-02T01:58:50"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v40-2-0d-190km-perfect-stan-zegarytft-radar-kamera-navi-led-xenon-raty-zamiana-CID5-ID1cuyxK.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 28900,
+    "year": 2014,
+    "mileage": 255000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Volvo V40 z 2014 roku z dynamicznym silnikiem 2.0D o mocy 190 KM w bogatej wersji wyposażenia. Oferowane przez handlarza z możliwością rat i zamiany.",
+    "added_at": "2026-12-02",
+    "last_seen": "2026-12-02T01:58:50"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-s60-inscription-CID5-ID1djT7N.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 85000,
+    "year": 2020,
+    "mileage": 92000,
+    "power_hp": 250,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-02",
+    "last_seen": "2026-12-02T01:58:50"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc90-d5-2-0-CID5-ID1dxqBL.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 52900,
+    "year": 2015,
+    "mileage": 299150,
+    "power_hp": 235,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-02",
+    "last_seen": "2026-12-02T01:58:50"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Il9dH.html",
     "source": "otomoto",
     "title": "Volvo V90 D5 SCR AWD R-Design",
@@ -1005,110 +1102,5 @@
     "summary": "Mercedes-Benz EQA 250+ z 2026 roku oferowany jest w formie odstąpienia najmu długoterminowego z polskiego salonu. Pojazd ma bardzo niski przebieg, bogate wyposażenie oraz pełną historię gwarantującą bezwypadkowość.",
     "added_at": "2026-12-01",
     "last_seen": "2026-12-01T03:59:17"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-b-ID6IkaS3.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa B",
-    "price": 69900,
-    "year": 2020,
-    "mileage": 151800,
-    "power_hp": 218,
-    "score": 50,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Samochód sprowadzony ze Szwecji (wymaga weryfikacji historii zagranicznej pomimo rejestracji w PL)"
-    ],
-    "summary": "Mercedes-Benz Klasa B z napędem hybrydowym Plug-in oferuje bogate wyposażenie oraz fakturę VAT 23%, co sprzyja zakupowi firmowemu. Pojazd jest zarejestrowany w Polsce i serwisowany w ASO, co zwiększa pewność zakupu.",
-    "added_at": "2026-12-01",
-    "last_seen": "2026-12-01T01:38:33"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Il4Kp.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d Luxury Line",
-    "price": 95900,
-    "year": 2022,
-    "mileage": 157830,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnego VAT 23%",
-      "Pojazd sprowadzony z Belgii"
-    ],
-    "summary": "BMW Seria 5 520d z 2022 roku oferuje bogate wyposażenie oraz udokumentowaną historię serwisową w ASO. Oferta jest ciekawa, jednak sprzedaż odbywa się na podstawie faktury VAT marża.",
-    "added_at": "2026-12-01",
-    "last_seen": "2026-12-01T01:38:33"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Il4N2.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4-Matic All-Terrain Exclusive",
-    "price": 97800,
-    "year": 2020,
-    "mileage": 280000,
-    "power_hp": 195,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wysoki przebieg (280 000 km)",
-      "Brak jasnej informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Mercedes E 220d All-Terrain z 2020 roku prezentuje się dobrze wyposażony i ma udokumentowaną historię serwisową w ASO, jednak wymaga uwagi ze względu na spory przebieg. Oferta skierowana do osób szukających komfortowego kombi z napędem 4x4.",
-    "added_at": "2026-12-01",
-    "last_seen": "2026-12-01T01:38:33"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-960-3-0-204-km-automat-klasyk-nowe-zawieszenie-i-hamulce-CID5-ID1bvDSL.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 14999,
-    "year": 0,
-    "mileage": 250374,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "brak pełnej faktury VAT 23% (sprzedaż prywatna)",
-      "wiek pojazdu wiąże się z naturalnym zużyciem i ryzykiem ukrytych usterek"
-    ],
-    "summary": "Volvo 960 to ciekawy i oryginalny klasyk z polskiego salonu z nowym zawieszeniem oraz hamulcami. Oferta skierowana jest do miłośników marki szukających zachowanego w oryginale sedana.",
-    "added_at": "2026-12-01",
-    "last_seen": "2026-12-01T01:38:33"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Il1It.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI S tronic",
-    "price": 87000,
-    "year": 2020,
-    "mileage": 174000,
-    "power_hp": 204,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedający jako osoba prywatna (brak pełnej faktury VAT 23%)",
-      "Auto importowane z Danii",
-      "Krótki staż sprzedającego na portalu (od 2026)"
-    ],
-    "summary": "Audi A4 Avant z 2020 roku z silnikiem 40 TDI o mocy 204 KM oferuje bogate wyposażenie oraz potwierdzoną historię serwisową ASO. Oferta pochodzi od osoby prywatnej, co wyklucza fakturę VAT 23%, jednak pojazd jest zarejestrowany w Polsce i bezwypadkowy.",
-    "added_at": "2026-12-01",
-    "last_seen": "2026-12-01T01:38:33"
   }
 ]
