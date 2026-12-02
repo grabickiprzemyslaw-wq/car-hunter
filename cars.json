@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-s60-t6-4x4-warszawa-zamiana-CID5-ID14z3ep.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 79000,
+    "year": 2019,
+    "mileage": 115000,
+    "power_hp": 320,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Oferta od osoby prywatnej na umowę kupna-sprzedaży (brak FV)",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Volvo S60 T6 z 2019 roku od pierwszego właściciela w kraju, prezentujące się na bardzo zadbane i bogato wyposażone. Atrakcyjna cena 79 000 zł i niska deklarowana szkodowość zachęcają do zakupu, jednak przed transakcją warto dokładnie zweryfikować historię pojazdu po numerze VIN.",
+    "added_at": "2026-12-02",
+    "last_seen": "2026-12-02T04:20:59"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IldWb.html",
     "source": "otomoto",
     "title": "Mercedes-Benz GLC 350 e 4Matic 7G-TRONIC",
@@ -1084,23 +1105,5 @@
     "summary": "",
     "added_at": "2026-12-01",
     "last_seen": "2026-12-01T06:18:48"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-eqa-ID6Il0rF.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz EQA 250+ 70.5kWh Electric Art",
-    "price": 70000,
-    "year": 2026,
-    "mileage": 9922,
-    "power_hp": 190,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Mercedes-Benz EQA 250+ z 2026 roku oferowany jest w formie odstąpienia najmu długoterminowego z polskiego salonu. Pojazd ma bardzo niski przebieg, bogate wyposażenie oraz pełną historię gwarantującą bezwypadkowość.",
-    "added_at": "2026-12-01",
-    "last_seen": "2026-12-01T03:59:17"
   }
 ]
