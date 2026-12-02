@@ -1,5 +1,66 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlbV7.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 350",
+    "price": 40000,
+    "year": 2019,
+    "mileage": 73500,
+    "power_hp": 286,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cesja leasingu (odstępne 40 000 zł + raty i wykup)",
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Oferta dotyczy zadbanego Mercedesa Klasy E w formie cesji leasingu z niskim przebiegiem. Należy dokładnie zweryfikować całkowite koszty finansowania oraz warunki przejęcia umowy.",
+    "added_at": "2026-12-02",
+    "last_seen": "2026-12-02T10:33:41"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-s60-t6-4x4-warszawa-zamiana-CID5-ID14z3ep.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 79000,
+    "year": 2019,
+    "mileage": 115000,
+    "power_hp": 320,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak informacji o pochodzeniu auta z polskiego salonu lub ASO",
+      "Brak numeru VIN w ogłoszeniu",
+      "Sprzedaż na podstawie umowy kupna-sprzedaży (brak faktury VAT 23%)"
+    ],
+    "summary": "Volvo S60 T6 z 2019 roku od pierwszego właściciela w kraju prezentuje się bardzo dobrze wizualnie i technicznie. Bogate wyposażenie oraz garażowanie to duże atuty, jednak warto dokładnie zweryfikować stan techniczny i historię pojazdu przed zakupem.",
+    "added_at": "2026-12-02",
+    "last_seen": "2026-12-02T10:33:41"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6Ilekq.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 250 4-Matic AMG Line",
+    "price": 61000,
+    "year": 2018,
+    "mileage": 59641,
+    "power_hp": 211,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-02",
+    "last_seen": "2026-12-02T10:33:41"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlaCD.html",
     "source": "otomoto",
     "title": "BMW Seria 5 530i xDrive Luxury Line",
