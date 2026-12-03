@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlyRy.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro S tronic",
+    "price": 72000,
+    "year": 2018,
+    "mileage": 276420,
+    "power_hp": 190,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi Q5 z 2018 roku z silnikiem 2.0 TDI o mocy 190 KM oferuje bogate wyposażenie oraz napęd quattro. Auto z polskiego serwisu ASO, bezwypadkowe, sprzedawane na pełną fakturę VAT 23%.",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T14:09:52"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6Ilyxy.html",
+    "source": "otomoto",
+    "title": "Audi Q7 3.0 TFSI Quattro Tiptronic",
+    "price": 47300,
+    "year": 2015,
+    "mileage": 247000,
+    "power_hp": 272,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Samochód sprowadzony (brak polskiego salonu w historii)",
+      "Niski brak informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Audi Q7 z 2015 roku w bogatej wersji wyposażenia i z silnikiem 3.0 TFSI o mocy 272 KM. Pojazd jest zarejestrowany w Polsce i na bieżąco serwisowany, jednak wymaga jedynie drobnej poprawki lakierniczej na tylnym zderzaku.",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T14:09:52"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlvTE.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 3.0 TDI quattro S tronic",
@@ -1208,153 +1247,5 @@
     "summary": "Volvo XC60 R-Design z 2015 roku od osoby prywatnej, użytkowane głównie we Francji. Pojazd ma udokumentowany przebieg i wersję wyposażenia R-Design z dachem panoramicznym.",
     "added_at": "2026-12-02",
     "last_seen": "2026-12-02T16:20:14"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Ilgy0.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI Quattro Tiptronic",
-    "price": 59999,
-    "year": 2014,
-    "mileage": 151000,
-    "power_hp": 313,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Sprzedaż przez osobę prywatną (brak pełnej faktury VAT 23%)"
-    ],
-    "summary": "Audi A6 Avant z mocnym silnikiem 3.0 TDI Biturbo i bogatym wyposażeniem, oferowane przez osobę prywatną z Krakowa. Pojazd posiada historię serwisową w ASO oraz deklarowany bezwypadkowy stan.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T13:07:16"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-2-0-cm-benzyna-t6-2017-r-4x4-zamiana-okazja-gwarancja-na-rok-CID5-ID1dcjko.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 990,
-    "year": 2017,
-    "mileage": 220000,
-    "power_hp": 320,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "sprzeczność w ogłoszeniu (raz kraj pochodzenia Stany Zjednoczone, w opisie sprowadzone z Niemiec)",
-      "brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Volvo XC90 z 2017 roku z silnikiem benzynowym o mocy 320 KM oferowane jest przez komis. Ogłoszenie zawiera niespójności dotyczące kraju pochodzenia pojazdu.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T13:07:16"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-bogata-wersja-salon-polska-CID5-ID1ajgrs.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 49900,
-    "year": 2014,
-    "mileage": 336000,
-    "power_hp": 220,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "sprzedaż na umowę zamiast faktury VAT",
-      "duży przebieg (336 tys. km)"
-    ],
-    "summary": "Volvo XC60 z polskiego salonu i po dużym doinwestowaniu (hamulce, zawieszenie, opony). Sprzedaż odbywa się na umowę kupna-sprzedaży, a pojazd ma spory przebieg, dlatego warto dokładnie zweryfikować stan techniczny przed zakupem.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T13:07:16"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v90-inscription-d4-190-km-CID5-ID1brI1u.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 67900,
-    "year": 2017,
-    "mileage": 208000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Umowa kupna-sprzedaży (brak faktury VAT)",
-      "Import z Niemiec"
-    ],
-    "summary": "Volvo V90 Inscription z 2017 roku oferuje bardzo bogate wyposażenie oraz udokumentowany serwis. Samochód pochodzi od pierwszego właściciela w Polsce i jest w dobrym stanie technicznym.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T13:07:16"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/sprzedam-volvo-v60-CID5-ID1dlAd8.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 46800,
-    "year": 2018,
-    "mileage": 288000,
-    "power_hp": 196,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wysoki przebieg (288 000 km)",
-      "Sprzedaż przez osobę prywatną (brak gwarancji handlowej)"
-    ],
-    "summary": "Volvo V60 z polskiego salonu, po wymianie eksploatacyjnej tarcz, klocków i olejów. Oferta dotyczy pojazdu od osoby prywatnej z dużym, ale udokumentowanym przebiegiem.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T13:07:16"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc70-salon-polska-2015r-2-4d-CID5-ID1deQff.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 52500,
-    "year": 2015,
-    "mileage": 422236,
-    "power_hp": 215,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "bardzo wysoki przebieg (ponad 422 tys. km)",
-      "brak pełnej faktury VAT 23% (oferta prywatna)"
-    ],
-    "summary": "Volvo XC70 z polskiego salonu od pierwszego właściciela i z pełną historią serwisową. Głównym mankamentem jest bardzo wysoki przebieg przekraczający 422 tysiące kilometrów.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T13:07:16"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6Il1XC.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 300 9G-TRONIC",
-    "price": 55900,
-    "year": 2018,
-    "mileage": 129000,
-    "power_hp": 258,
-    "score": 2,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak pełnej faktury VAT 23% (oferta od osoby prywatnej)",
-      "Brak widocznego numeru VIN w treści ogłoszenia",
-      "Rozbieżność w opisie dotycząca rocznika (tytuł i specyfikacja wskazują 2018, a opis wspomina o 2022 roku)"
-    ],
-    "summary": "Mercedes-Benz C 300 z 2018 roku oferowany jest przez osobę prywatną w atrakcyjnej cenie. Przed zakupem warto dokładnie zweryfikować stan techniczny pojazdu oraz rozbieżności rocznikowe pojawiające się w treści ogłoszenia.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T13:07:16"
   }
 ]
