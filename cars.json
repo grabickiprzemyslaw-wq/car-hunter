@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Iluol.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TFSI Quattro Tiptr",
+    "price": 53900,
+    "year": 2015,
+    "mileage": 190000,
+    "power_hp": 224,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Sprzedawca jako osoba prywatna przy jednoczesnym prowadzeniu autokomisu"
+    ],
+    "summary": "Audi Q5 z 2015 roku oferowane jest w rozsądnej cenie z bogatym wyposażeniem i potwierdzoną historią serwisową w ASO. Przed zakupem warto jednak dokładnie zweryfikować stan techniczny oraz poprosić sprzedawcę o numer VIN.",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T08:27:03"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlumA.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI DPF clean diesel quattro S tronic S line Sportpaket",
+    "price": 59900,
+    "year": 2018,
+    "mileage": 206000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnej faktury VAT 23%",
+      "Import z Belgii"
+    ],
+    "summary": "Audi A4 Avant z dynamicznym silnikiem 2.0 TDI i bogatym wyposażeniem S line prezentuje się dobrze, a sprzedawca zapewnia udokumentowany przebieg. Należy jednak pamiętać, że auto jest sprowadzone z Belgii i sprzedawane na fakturę VAT marża.",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T08:27:03"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-s3-sportback-ID6Iln0U.html",
     "source": "otomoto",
     "title": "Audi S3 Sportback S tronic",
@@ -1294,87 +1336,5 @@
     "summary": "",
     "added_at": "2026-12-02",
     "last_seen": "2026-12-02T10:33:41"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlaCD.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 530i xDrive Luxury Line",
-    "price": 84900,
-    "year": 2018,
-    "mileage": 186893,
-    "power_hp": 252,
-    "score": 67,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Oferowany samochód pochodzi z polskiego salonu i posiada pełną historię serwisową w ASO, a sprzedawca wystawia fakturę VAT 23%. Wysoki przebieg (ponad 186 tys. km) jest w pełni udokumentowany.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T07:16:36"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Il9Aq.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
-    "price": 41900,
-    "year": 2014,
-    "mileage": 189000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnego VAT 23%",
-      "Brak jawnego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A6 Avant z 2014 roku oferuje bogate wyposażenie oraz udokumentowany przebieg i bezwypadkowość. Należy jednak pamiętać, że auto sprzedawane jest na fakturę VAT marża przez osobę prywatną sprowadzającą pojazd z Niemiec.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T07:16:36"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IleJd.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Quattro S tronic",
-    "price": 57500,
-    "year": 2016,
-    "mileage": 242102,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Brak informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Audi A6 Avant z 2016 roku oferuje bogate wyposażenie, napęd Quattro oraz deklarowaną historię bezwypadkową z polskiego salonu. Przed zakupem warto jednak zweryfikować stan techniczny oraz numer VIN pojazdu.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T07:16:36"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Il9ef.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant",
-    "price": 56900,
-    "year": 2016,
-    "mileage": 202000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Auto ma zgłoszoną wymianę licznika",
-      "Brak jawnego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A6 Avant w poszukiwanej wersji S line Quattro z udokumentowanym przebiegiem i serwisem ASO prezentuje się jako ciekawa propozycja. Należy jednak zweryfikować powód wymiany licznika oraz sprawdzić pojazd w bazie danych przed zakupem.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T07:16:36"
   }
 ]
