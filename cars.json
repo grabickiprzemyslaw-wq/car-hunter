@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-s3-sportback-ID6Iln0U.html",
+    "source": "otomoto",
+    "title": "Audi S3 Sportback S tronic",
+    "price": 81900,
+    "year": 2018,
+    "mileage": 160000,
+    "power_hp": 310,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi S3 Sportback z 2018 roku prezentuje się jako zadbany egzemplarz z bogatym wyposażeniem i potwierdzoną historią serwisową w ASO. Oferta jest atrakcyjna, jednak brak jawnego numeru VIN oraz rozliczenie na zasadzie VAT marża wymagają dodatkowej weryfikacji przed zakupem.",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T05:10:01"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IloGy.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 535d Sport-Aut Modern Line",
+    "price": 59200,
+    "year": 2015,
+    "mileage": 238000,
+    "power_hp": 313,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "BMW 535d z 2015 roku oferuje bogate wyposażenie oraz deklarowany bezwypadkowy stan z potwierdzonym przebiegiem. Należy jednak pamiętać o rozliczeniu w formule VAT marża oraz zweryfikować stan techniczny i historię pojazdu po numerze VIN przed zakupem.",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T05:10:01"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2-0-t5-245km-benzyna-elegancki-dynamiczny-i-zadbany-naprawiona-wada-olejowa-w-aso-CID5-ID1bs0OU.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 57900,
+    "year": 2014,
+    "mileage": 179000,
+    "power_hp": 245,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T05:10:01"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IiYfB.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 40 TDI mHEV Quattro Sport S tronic",
@@ -1316,26 +1376,5 @@
     "summary": "Audi A6 Avant w poszukiwanej wersji S line Quattro z udokumentowanym przebiegiem i serwisem ASO prezentuje się jako ciekawa propozycja. Należy jednak zweryfikować powód wymiany licznika oraz sprawdzić pojazd w bazie danych przed zakupem.",
     "added_at": "2026-12-02",
     "last_seen": "2026-12-02T07:16:36"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-s60-t6-4x4-warszawa-zamiana-CID5-ID14z3ep.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 79000,
-    "year": 2019,
-    "mileage": 115000,
-    "power_hp": 320,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Oferta od osoby prywatnej na umowę kupna-sprzedaży (brak FV)",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Volvo S60 T6 z 2019 roku od pierwszego właściciela w kraju, prezentujące się na bardzo zadbane i bogato wyposażone. Atrakcyjna cena 79 000 zł i niska deklarowana szkodowość zachęcają do zakupu, jednak przed transakcją warto dokładnie zweryfikować historię pojazdu po numerze VIN.",
-    "added_at": "2026-12-02",
-    "last_seen": "2026-12-02T04:20:59"
   }
 ]
