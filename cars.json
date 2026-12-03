@@ -1,5 +1,108 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlEKQ.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 300 de 9G-TRONIC",
+    "price": 72900,
+    "year": 2019,
+    "mileage": 142000,
+    "power_hp": 306,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Oferta prywatna na umowę kupna-sprzedaży (brak faktury VAT)",
+      "Samochód sprowadzony z Niemiec"
+    ],
+    "summary": "Mercedes C 300 de z 2019 roku to oszczędna hybryda plug-in z bogatym wyposażeniem i pełną historią serwisową ASO. Oferta pochodzi od osoby prywatnej na umowę kupna-sprzedaży, a auto jest gotowe do jazdy bez wkładu finansowego.",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T23:47:18"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlEK7.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad",
+    "price": 88900,
+    "year": 2022,
+    "mileage": 173091,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A4 Allroad z 2022 roku z silnikiem diesla o mocy 204 KM oferuje bogate wyposażenie oraz pełną historię serwisową ASO. Oferta jest atrakcyjna wizualnie, jednak sprzedaż odbywa się na podstawie faktury VAT marża.",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T23:47:18"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlD1o.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI S tronic quattro sport",
+    "price": 67900,
+    "year": 2017,
+    "mileage": 208700,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak numeru VIN w ogłoszeniu",
+      "Samochód sprowadzony (z Niemiec)"
+    ],
+    "summary": "Audi A4 Avant z dynamicznym silnikiem 2.0 TDI i bogatym wyposażeniem (lampy Matrix, virtual kokpit). Oferta jest ciekawa ze względu na udokumentowany serwis oraz wymieniony rozrząd i hamulce, jednak sprzedaż odbywa się na podstawie VAT marża.",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T23:47:18"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/sprzedam-elegancki-samochod-volvo-v60-CID5-ID1cPnS6.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 30000,
+    "year": 2018,
+    "mileage": 280000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak numeru VIN w ogłoszeniu",
+      "sprzedaż na umowę lub brak pełnej faktury VAT 23%"
+    ],
+    "summary": "Volvo V60 z 2018 roku z silnikiem 2.0 Diesel o mocy 190 KM oferowane jest przez osobę prywatną z krótką historią serwisową. Przed zakupem warto zweryfikować stan techniczny pojazdu oraz historię sprowadzenia z Włoch.",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T23:47:18"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2-0t-CID5-ID1dmrcZ.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 71700,
+    "year": 2018,
+    "mileage": 193000,
+    "power_hp": 250,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-03",
+    "last_seen": "2026-12-03T23:47:18"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Ilvdv.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
