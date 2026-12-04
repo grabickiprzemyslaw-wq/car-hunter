@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-v60-r-design-d4-252konie-automat-CID5-ID1dwAgi.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 45000,
+    "year": 2018,
+    "mileage": 272000,
+    "power_hp": 252,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "wysoki przebieg (272 tys. km) po modyfikacji mocy silnika i skrzyni"
+    ],
+    "summary": "Zadbane, regularnie serwisowane Volvo V60 z Belgii z podniesioną mocą do 252 KM oraz ulepszonym układem hamulcowym. Z uwagi na spory przebieg i chiptuning warto dokładnie zweryfikować stan osprzętu silnika i automatycznej skrzyni biegów.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T12:07:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6IlFxk.html",
+    "source": "otomoto",
+    "title": "Audi Q7 3.0 TDI Quattro Tiptr",
+    "price": 78000,
+    "year": 2016,
+    "mileage": 248500,
+    "power_hp": 272,
+    "score": 18,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena znacząco poniżej średniej rynkowej dla generacji 4M",
+      "Poważny remont silnika i osprzętu przy 210 tys. km (panewki, turbo, wtryski)",
+      "Faktura VAT marża zamiast pełnej FV23%"
+    ],
+    "summary": "Samochód pochodzi z polskiego salonu i przeszedł duży serwis silnika, jednak podejrzanie niska cena wymaga ostrożności. Konieczna jest szczegółowa weryfikacja dokumentacji oraz jakości przeprowadzonych napraw mechanicznych.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T12:07:02"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-s60-r-design-119000-km-CID5-ID1d24vG.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 53900,
+    "year": 2017,
+    "mileage": 119000,
+    "power_hp": 245,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T12:07:02"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IkzOp.html",
     "source": "otomoto",
     "title": "Mercedes-Benz GLC 400 d 4-Matic",
@@ -894,86 +954,5 @@
     "summary": "Audi Q7 z 2015 roku w bogatej wersji wyposażenia i z silnikiem 3.0 TFSI o mocy 272 KM. Pojazd jest zarejestrowany w Polsce i na bieżąco serwisowany, jednak wymaga jedynie drobnej poprawki lakierniczej na tylnym zderzaku.",
     "added_at": "2026-12-03",
     "last_seen": "2026-12-03T14:09:52"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlvTE.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI quattro S tronic",
-    "price": 69000,
-    "year": 2015,
-    "mileage": 184500,
-    "power_hp": 272,
-    "score": 28,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Brak jasnej informacji o rodzaju wystawianej faktury lub umowie"
-    ],
-    "summary": "Audi A6 Avant z mocnym silnikiem 3.0 TDI i napędem quattro prezentuje się jako zadbana, bezwypadkowa oferta z bogatym wyposażeniem. Przed zakupem warto jednak zweryfikować numer VIN oraz historię serwisową bezpośrednio u sprzedawcy.",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T11:24:08"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-awd-d5-inscription-full-led-CID5-ID1deKhI.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 88999,
-    "year": 2018,
-    "mileage": 189000,
-    "power_hp": 245,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "brak jasnej informacji o formie sprzedaży (umowa kupna-sprzedaży)",
-      "sprzedaż przez osobę prywatną bez ochrony konsumenckiej"
-    ],
-    "summary": "Volvo XC60 z polskiego salonu z pełną historią serwisową w ASO oraz bogatym wyposażeniem wersji Inscription i pakietem Polestar. Atrakcyjna oferta z udokumentowanym przebiegiem i niedawnymi wymianami eksploatacyjnymi.",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T11:24:08"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-d4-momentum-CID5-ID1diVlO.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 52999,
-    "year": 2017,
-    "mileage": 220000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Samochód sprowadzony z Belgii - brak polskiego salonu",
-      "Brak informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Volvo XC60 z 2017 roku z silnikiem 2.0 D4 o mocy 190 KM w wersji Momentum. Oferta prezentuje zadbany, bezwypadkowy egzemplarz z bogatym wyposażeniem zimowym.",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T11:24:08"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6Ilb68.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz CLA 250 Sport 7G-DCT",
-    "price": 46900,
-    "year": 2014,
-    "mileage": 198998,
-    "power_hp": 211,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T11:24:08"
   }
 ]
