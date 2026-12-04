@@ -1,5 +1,106 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/bmw-seria-5-g31-520d-xdrive-pakiet-sport-line-CID5-ID1dsRDT.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 76900,
+    "year": 2018,
+    "mileage": 255000,
+    "power_hp": 190,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "BMW 520d xDrive w bogatej wersji wyposażenia z udokumentowaną historią serwisową i regularnymi wymianami olejów. Pojazd pochodzi z Niemiec, ale posiada pełną historię przeglądów w ASO oraz ustrukturyzowane informacje na temat eksploatacji.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T04:19:14"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-s4-avant-ID6HPcwv.html",
+    "source": "otomoto",
+    "title": "Audi S4 Avant",
+    "price": 73000,
+    "year": 2015,
+    "mileage": 226000,
+    "power_hp": 333,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi S4 Avant z 2015 roku oferowane jest przez firmę na zasadzie VAT marża z deklarowanym bezwypadkowym stanem. Pojazd posiada bogate wyposażenie oraz udokumentowany przebieg 226 000 km.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T04:19:14"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IltYp.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC",
+    "price": 86900,
+    "year": 2021,
+    "mileage": 191000,
+    "power_hp": 200,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Mercedes-Benz C 220 d z 2021 roku z przebiegiem 191 000 km oferowany jest z pełną historią serwisową ASO. Pojazd sprzedawany jest na fakturę VAT marża.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T04:19:14"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v60-d4-190km-automat-cross-country-polski-salon-warto-CID5-ID1dsZDE.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 43000,
+    "year": 2016,
+    "mileage": 215000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Umowa kupna-sprzedaży lub brak informacji o fakturze",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Volvo V60 Cross Country z polskiego salonu i od drugiego właściciela prezentuje się ciekawie. Warto jednak przed zakupem zweryfikować historię pojazdu po numerze VIN oraz sprawdzić stan techniczny na stacji kontroli.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T04:19:14"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6IlEB8.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLE 350 d 4-Matic",
+    "price": 87000,
+    "year": 2018,
+    "mileage": 269000,
+    "power_hp": 258,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Samochód znajduje się w Lipsku w Niemczech",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes-Benz GLE 350d z 2018 roku to bogato wyposażony SUV z mocnym dieslem i napędem 4x4. Pojazd znajduje się jednak w Niemczech i ma dość wysoki przebieg (269 tys. km), dlatego warto dokładnie zweryfikować jego stan techniczy oraz historię serwisową przed zakupem.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T04:19:14"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlCDE.html",
     "source": "otomoto",
     "title": "BMW Seria 5",
