@@ -1,5 +1,146 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-v-ID6IlIgL.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa V 250 (BlueTEC) d 7G-Tronic (ekstra dł)",
+    "price": 99000,
+    "year": 2019,
+    "mileage": 330000,
+    "power_hp": 190,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (330 000 km)"
+    ],
+    "summary": "Samochód pochodzi z polskiego salonu, jest bezwypadkowy, serwisowany w ASO i sprzedawany na pełną fakturę VAT 23%. Głównym czynnikiem ryzyka jest duży przebieg wynoszący 330 tys. km.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T16:03:03"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6IlIZ1.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 40 TFSI S tronic S line",
+    "price": 8990,
+    "year": 2022,
+    "mileage": 135000,
+    "power_hp": 204,
+    "score": 40,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Niespójność ceny w ogłoszeniu (8 990 zł vs 89 900 zł vs 110 900 zł w opisie)",
+      "Zastrzeżenie sprzedawcy, aby nie sugerować się opisanym wyposażeniem"
+    ],
+    "summary": "Pojazd serwisowany w ASO, bezwypadkowy i sprzedawany z pełną fakturą VAT 23%. Z uwagi na rozbieżności w cenie oraz adnotację o błędach w opisie wyposażenia wymóg weryfikacji oferty przed zakupem jest kluczowy.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T16:03:03"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-s60-salon-polska-benzyna-CID5-ID1dmRPq.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 48500,
+    "year": 2016,
+    "mileage": 131000,
+    "power_hp": 190,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Atrakcyjna oferta Volvo S60 z polskiego salonu z udokumentowaną historią serwisową od prywatnego sprzedawcy. Brak faktury VAT 23% oznacza zakup na podstawie umowy sprzedaży.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T16:03:03"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlHZR.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro (clean diesel) S tronic",
+    "price": 73900,
+    "year": 2018,
+    "mileage": 234000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża"
+    ],
+    "summary": "Pojazd bezwypadkowy, zarejestrowany w Polsce i regularnie serwisowany w ASO, z bogatym wyposażeniem. Warto uwzględnić stosunkowo wysoki przebieg oraz sprzedaż na fakturę VAT marża.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T16:03:03"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlIRs.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro Sport S tronic",
+    "price": 78999,
+    "year": 2017,
+    "mileage": 171000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak bezpośrednio podanego numeru VIN w treści ogłoszenia"
+    ],
+    "summary": "Pojazd z polskiego salonu, bezwypadkowy i regularnie serwisowany w ASO. Atrakcyjna kompletacja z napędem Quattro, sprzedawana na fakturę VAT-Marża.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T16:03:03"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlISj.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TFSI Quattro S tronic",
+    "price": 79200,
+    "year": 2017,
+    "mileage": 187739,
+    "power_hp": 252,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w treści ogłoszenia",
+      "Samochód sprowadzony z Danii"
+    ],
+    "summary": "Audi Q5 z dynamicznym silnikiem 2.0 TFSI 252 KM, napędem Quattro oraz potwierdzoną historią serwisową w ASO. Oferta od firmy komisowej bez deklaracji faktury VAT 23%, wymagająca weryfikacji dokumentacji sprowadzenia z Danii.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T16:03:03"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IjZ5C.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC",
+    "price": 78000,
+    "year": 2017,
+    "mileage": 178604,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak faktury VAT 23%",
+      "Ukryty numer VIN w ogłoszeniu"
+    ],
+    "summary": "Samochód z polskiego salonu z napędem 4MATIC oraz potwierdzoną książką serwisową. Oferta pochodzi od dużej sieci handlowej samochodów używanych.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T16:03:03"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlFwv.html",
     "source": "otomoto",
     "title": "Audi A4 Allroad 2.0 TFSI Quattro S tronic",
