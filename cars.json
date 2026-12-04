@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-allroad-ID6IlzSC.html",
+    "source": "otomoto",
+    "title": "Audi A6 Allroad 3.0 TDI S tronic DPF",
+    "price": 62900,
+    "year": 2015,
+    "mileage": 240850,
+    "power_hp": 217,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak dostępnych zdjęć w ogłoszeniu",
+      "Faktura VAT-marża zamiast VAT 23%"
+    ],
+    "summary": "Pojazd sprowadzony z Niemiec, deklarowany jako bezwypadkowy i serwisowany w ASO z bogatym wyposażeniem. Przed zakupem zalecana jest weryfikacja historii i oględziny na żywo z uwagi na brak zdjęć w ofercie.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T06:01:58"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlCFa.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
+    "price": 58900,
+    "year": 2015,
+    "mileage": 221000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Świeżo sprowadzony z Niemiec, prawdopodobnie jeszcze niezarejestrowany w Polsce",
+      "Sprzedaż przez osobę prywatną bez faktury VAT 23%"
+    ],
+    "summary": "Pojazd z udokumentowanym przebiegiem i bogatym wyposażeniem, w tym światłami Matrix oraz nagłośnieniem Bose. Po sprowadzeniu wymieniono rozrząd, jednak przed zakupem warto sprawdzić stan prawny i kompletność dokumentów do rejestracji.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T06:01:58"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/bmw-seria-5-g31-520d-xdrive-pakiet-sport-line-CID5-ID1dsRDT.html?search_reason=search%7Corganic",
     "source": "olx",
     "title": "Powiadomienia",
@@ -775,65 +817,5 @@
     "summary": "Audi A4 Avant z dynamicznym silnikiem 2.0 TDI i bogatym wyposażeniem S line prezentuje się dobrze, a sprzedawca zapewnia udokumentowany przebieg. Należy jednak pamiętać, że auto jest sprowadzone z Belgii i sprzedawane na fakturę VAT marża.",
     "added_at": "2026-12-03",
     "last_seen": "2026-12-03T08:27:03"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-s3-sportback-ID6Iln0U.html",
-    "source": "otomoto",
-    "title": "Audi S3 Sportback S tronic",
-    "price": 81900,
-    "year": 2018,
-    "mileage": 160000,
-    "power_hp": 310,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi S3 Sportback z 2018 roku prezentuje się jako zadbany egzemplarz z bogatym wyposażeniem i potwierdzoną historią serwisową w ASO. Oferta jest atrakcyjna, jednak brak jawnego numeru VIN oraz rozliczenie na zasadzie VAT marża wymagają dodatkowej weryfikacji przed zakupem.",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T05:10:01"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IloGy.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 535d Sport-Aut Modern Line",
-    "price": 59200,
-    "year": 2015,
-    "mileage": 238000,
-    "power_hp": 313,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "BMW 535d z 2015 roku oferuje bogate wyposażenie oraz deklarowany bezwypadkowy stan z potwierdzonym przebiegiem. Należy jednak pamiętać o rozliczeniu w formule VAT marża oraz zweryfikować stan techniczny i historię pojazdu po numerze VIN przed zakupem.",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T05:10:01"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2-0-t5-245km-benzyna-elegancki-dynamiczny-i-zadbany-naprawiona-wada-olejowa-w-aso-CID5-ID1bs0OU.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 57900,
-    "year": 2014,
-    "mileage": 179000,
-    "power_hp": 245,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T05:10:01"
   }
 ]
