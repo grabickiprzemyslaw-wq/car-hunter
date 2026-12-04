@@ -1,5 +1,106 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlJYh.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 350 e 4-Matic",
+    "price": 17900,
+    "year": 2017,
+    "mileage": 205000,
+    "power_hp": 320,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "faktura VAT-marża zamiast pełnego VAT 23%",
+      "bardzo niska cena w stosunku do rocznika i modelu"
+    ],
+    "summary": "Oferowany Mercedes-Benz GLC 350e jest zarejestrowany w Polsce i posiada deklarowaną historię serwisową oraz bezwypadkowość. Należy jednak zachować szczególną ostrożność ze względu na podejrzanie niską cenę oraz sprzedaż na fakturę VAT-marża.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T23:55:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6IlJ2C.html",
+    "source": "otomoto",
+    "title": "Audi Q3 40 TFSI Quattro S tronic",
+    "price": 58000,
+    "year": 2021,
+    "mileage": 60685,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o wystawianej fakturze VAT 23%"
+    ],
+    "summary": "Audi Q3 z 2021 roku z przebiegiem nieco ponad 60 tys. km prezentuje się atrakcyjnie ze względu na bogate wyposażenie oraz deklarowany bezwypadkowy stan. Warto jednak dokładnie zweryfikować historię pojazdu i formę sprzedaży przed ostateczną decyzją.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T23:55:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6IlHhB.html",
+    "source": "otomoto",
+    "title": "Audi Q3",
+    "price": 99700,
+    "year": 2020,
+    "mileage": 155000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury 23%",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi Q3 z 2020 roku oferuje bogate wyposażenie, napęd 4x4 oraz potwierdzoną historię serwisową w ASO. Oferta sprzedawana jest na bazie VAT marża, a przed zakupem warto zweryfikować pojazd za pomocą numeru VIN.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T23:55:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlILl.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI S tronic",
+    "price": 90700,
+    "year": 2020,
+    "mileage": 214140,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%",
+      "Wysoki przebieg (ponad 214 tys. km)"
+    ],
+    "summary": "Audi Q5 z 2020 roku z oszczędnym silnikiem 2.0 TDI i bogatym wyposażeniem. Samochód jest bezwypadkowy, serwisowany w ASO i zarejestrowany w Polsce, jednak sprzedawany jest na fakturę VAT marża.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T23:55:59"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc90-t6-inscription-2019r-7os-CID5-ID1dpI8I.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 85000,
+    "year": 2019,
+    "mileage": 225645,
+    "power_hp": 310,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T23:55:59"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cls-ID6IlJCl.html",
     "source": "otomoto",
     "title": "Mercedes-Benz CLS 350 CDI 4Matic DPF B.EFF 7G-TR Edition 1",
@@ -1354,108 +1455,5 @@
     "summary": "Pojazd pochodzi z polskiego salonu, jednak cechuje się bardzo wysokim przebiegiem. Wzmianka o zwolnieniu z podatku PCC sugeruje zakup od handlarza (faktura marża), mimo oznaczenia oferty jako prywatna.",
     "added_at": "2026-12-04",
     "last_seen": "2026-12-04T02:15:25"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlEKQ.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 300 de 9G-TRONIC",
-    "price": 72900,
-    "year": 2019,
-    "mileage": 142000,
-    "power_hp": 306,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Oferta prywatna na umowę kupna-sprzedaży (brak faktury VAT)",
-      "Samochód sprowadzony z Niemiec"
-    ],
-    "summary": "Mercedes C 300 de z 2019 roku to oszczędna hybryda plug-in z bogatym wyposażeniem i pełną historią serwisową ASO. Oferta pochodzi od osoby prywatnej na umowę kupna-sprzedaży, a auto jest gotowe do jazdy bez wkładu finansowego.",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T23:47:18"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlEK7.html",
-    "source": "otomoto",
-    "title": "Audi A4 Allroad",
-    "price": 88900,
-    "year": 2022,
-    "mileage": 173091,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnego VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A4 Allroad z 2022 roku z silnikiem diesla o mocy 204 KM oferuje bogate wyposażenie oraz pełną historię serwisową ASO. Oferta jest atrakcyjna wizualnie, jednak sprzedaż odbywa się na podstawie faktury VAT marża.",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T23:47:18"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlD1o.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI S tronic quattro sport",
-    "price": 67900,
-    "year": 2017,
-    "mileage": 208700,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak numeru VIN w ogłoszeniu",
-      "Samochód sprowadzony (z Niemiec)"
-    ],
-    "summary": "Audi A4 Avant z dynamicznym silnikiem 2.0 TDI i bogatym wyposażeniem (lampy Matrix, virtual kokpit). Oferta jest ciekawa ze względu na udokumentowany serwis oraz wymieniony rozrząd i hamulce, jednak sprzedaż odbywa się na podstawie VAT marża.",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T23:47:18"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/sprzedam-elegancki-samochod-volvo-v60-CID5-ID1cPnS6.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 30000,
-    "year": 2018,
-    "mileage": 280000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "brak numeru VIN w ogłoszeniu",
-      "sprzedaż na umowę lub brak pełnej faktury VAT 23%"
-    ],
-    "summary": "Volvo V60 z 2018 roku z silnikiem 2.0 Diesel o mocy 190 KM oferowane jest przez osobę prywatną z krótką historią serwisową. Przed zakupem warto zweryfikować stan techniczny pojazdu oraz historię sprowadzenia z Włoch.",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T23:47:18"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2-0t-CID5-ID1dmrcZ.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 71700,
-    "year": 2018,
-    "mileage": 193000,
-    "power_hp": 250,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T23:47:18"
   }
 ]
