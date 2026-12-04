@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cls-ID6IlJCl.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLS 350 CDI 4Matic DPF B.EFF 7G-TR Edition 1",
+    "price": 59999,
+    "year": 2014,
+    "mileage": 209500,
+    "power_hp": 265,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża",
+      "Rozbieżności między bogatym opisem a zaznaczonym wyposażeniem ze specyfikacji"
+    ],
+    "summary": "Pojazd sprowadzony ze Szwajcarii z deklarowaną bezwypadkowością i historią w ASO, oferowany przez komis. Przed zakupem warto dokładnie zweryfikować stan techniczny oraz zgodność deklarowanego wyposażenia ze stanem faktycznym.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T22:56:13"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v60-kombii-CID5-ID1aCKoN.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 59900,
+    "year": 2019,
+    "mileage": 358100,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Bardzo wysoki przebieg (358 100 km)",
+      "Prawdopodobny import z zagranicy (tłumaczona specyfikacja)"
+    ],
+    "summary": "Samochód od osoby prywatnej w atrakcyjnej cenie, jednak z bardzo wysokim przebiegiem przekraczającym 358 tys. km. Przed zakupem konieczna jest wnikliwa weryfikacji stanu technicznego, w tym układu wtryskowego i DPF.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T22:56:13"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlKfV.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 4-Matic AMG",
