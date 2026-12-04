@@ -1,5 +1,131 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlFwv.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad 2.0 TFSI Quattro S tronic",
+    "price": 8290,
+    "year": 2017,
+    "mileage": 124630,
+    "power_hp": 252,
+    "score": 47,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A4 Allroad z 2017 roku oferowane przez salon z Gdańska posiada bogate wyposażenie, w tym nagłośnienie Bang & Olufsen i dach panoramiczny. Oferta oznaczona jest jako bezwypadkowa i serwisowana w ASO, jednak sprzedaż odbywa się na bazie VAT marża.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T14:21:44"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6Ij5V8.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa A 220 4-Matic AMG Line 7G-DCT",
+    "price": 87899,
+    "year": 2019,
+    "mileage": 139501,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-Marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Atrakcyjnie wyposażony Mercedes A220 z napędem 4MATIC i pakietem AMG Line oferuje pewną historię (serwis ASO, bezwypadkowy). Jedynym minusem jest sprzedaż na podstawie faktury VAT-marża.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T14:21:44"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlEu8.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad 2.0 TDI clean diesel Quattro S tronic",
+    "price": 49900,
+    "year": 2015,
+    "mileage": 207623,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Samochód sprowadzony z Francji (import)",
+      "Brak jasnej informacji o wystawianiu pełnej faktury VAT 23%"
+    ],
+    "summary": "Audi A4 Allroad z 2015 roku oferuje bogate wyposażenie, napęd quattro oraz mocny silnik 2.0 TDI. Pojazd posiada udokumentowaną historię i świeżo wymieniony rozrząd, co zwiększa jego atrakcyjność dla kupującego.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T14:21:44"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlEsK.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI ultra S tronic sport",
+    "price": 55900,
+    "year": 2016,
+    "mileage": 252738,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Duży przebieg powyżej 250 tys. km"
+    ],
+    "summary": "Audi A4 Avant z 2016 roku z silnikiem 2.0 TDI 190 KM sprowadzone z Niemiec, serwisowane w ASO z potwierdzonym przebiegiem. Oferta obejmuje bogate wyposażenie S-line oraz możliwość finansowania, jednak sprzedaż odbywa się na zasadzie VAT marża.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T14:21:44"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlHF9.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Avantgarde",
+    "price": 97500,
+    "year": 2023,
+    "mileage": 142545,
+    "power_hp": 200,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Auto sprowadzone z Niemiec (brak polskiego salonu)"
+    ],
+    "summary": "Mercedes klasy C z 2023 roku z silnikiem diesla i bogatym wyposażeniem prezentuje się atrakcyjnie, jednak sprzedaż odbywa się na podstawie faktury VAT marża. Samochód został sprowadzony z Niemiec, lecz jest już zarejestrowany w Polsce i posiada historię serwisową.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T14:21:44"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlGqC.html",
+    "source": "otomoto",
+    "title": "Audi Q5 40 TDI Quattro S tronic",
+    "price": 9199,
+    "year": 2018,
+    "mileage": 156277,
+    "power_hp": 190,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Faktura VAT Marża zamiast pełnego VAT 23%",
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Samochód sprowadzony z Niemiec"
+    ],
+    "summary": "Audi Q5 z 2018 roku z silnikiem 2.0 TDI o mocy 190 KM prezentuje się jako dobrze wyposażona i bezwypadkowa oferta z gwarancją dealerską. Należy jednak pamiętać, że auto pochodzi z importu i sprzedawane jest na podstawie faktury VAT marża.",
+    "added_at": "2026-12-04",
+    "last_seen": "2026-12-04T14:21:44"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-v60-r-design-d4-252konie-automat-CID5-ID1dwAgi.html?search_reason=search%7Corganic",
     "source": "olx",
     "title": "Powiadomienia",
@@ -915,44 +1041,5 @@
     "summary": "",
     "added_at": "2026-12-03",
     "last_seen": "2026-12-03T17:01:25"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlyRy.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TDI Quattro S tronic",
-    "price": 72000,
-    "year": 2018,
-    "mileage": 276420,
-    "power_hp": 190,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Audi Q5 z 2018 roku z silnikiem 2.0 TDI o mocy 190 KM oferuje bogate wyposażenie oraz napęd quattro. Auto z polskiego serwisu ASO, bezwypadkowe, sprzedawane na pełną fakturę VAT 23%.",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T14:09:52"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6Ilyxy.html",
-    "source": "otomoto",
-    "title": "Audi Q7 3.0 TFSI Quattro Tiptronic",
-    "price": 47300,
-    "year": 2015,
-    "mileage": 247000,
-    "power_hp": 272,
-    "score": 28,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Samochód sprowadzony (brak polskiego salonu w historii)",
-      "Niski brak informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Audi Q7 z 2015 roku w bogatej wersji wyposażenia i z silnikiem 3.0 TFSI o mocy 272 KM. Pojazd jest zarejestrowany w Polsce i na bieżąco serwisowany, jednak wymaga jedynie drobnej poprawki lakierniczej na tylnym zderzaku.",
-    "added_at": "2026-12-03",
-    "last_seen": "2026-12-03T14:09:52"
   }
 ]
