@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/bmw-f11-535d-lift-m-pakiet-xdrive-polski-salon-CID5-ID1cc7wD.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 57000,
+    "year": 2015,
+    "mileage": 257200,
+    "power_hp": 313,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Trzykrotna wymiana przedniej szyby",
+      "Trzeci właściciel pojazdu"
+    ],
+    "summary": "Atrakcyjny i bardzo bogato wyposażony egzemplarz z polskiego salonu, regularnie serwisowany w ASO. Przed zakupem warto zweryfikować stan napędu xDrive oraz powody wielokrotnej wymiany przedniej szyby.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T02:58:47"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlJYh.html",
     "source": "otomoto",
     "title": "Mercedes-Benz GLC 350 e 4-Matic",
@@ -1413,47 +1434,5 @@
     "summary": "Mercedes-Benz GLE 350d z 2018 roku to bogato wyposażony SUV z mocnym dieslem i napędem 4x4. Pojazd znajduje się jednak w Niemczech i ma dość wysoki przebieg (269 tys. km), dlatego warto dokładnie zweryfikować jego stan techniczy oraz historię serwisową przed zakupem.",
     "added_at": "2026-12-04",
     "last_seen": "2026-12-04T04:19:14"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlCDE.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5",
-    "price": 97900,
-    "year": 2022,
-    "mileage": 115000,
-    "power_hp": 190,
-    "score": 40,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na rocznik 2022 (możliwa cena netto)",
-      "Typowy, szablonowy opis masowego komisu bez szczegółowej specyfikacji tego egzemplarza"
-    ],
-    "summary": "Pojazd pochodzi z polskiego salonu od pierwszego właściciela i oferowany jest z pełną fakturą VAT 23%. Należy jednak zweryfikować stan faktyczny, gdyż cena 97 900 zł brutto jest wyjątkowo niska jak na 2-letnie BMW Serii 5.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T02:15:25"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2014r-lift-2-4-215ps-zadbanyegzemplarz-CID5-ID1dzexp.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 36900,
-    "year": 2014,
-    "mileage": 377000,
-    "power_hp": 215,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Zwolnienie z PCC przy koncie prywatnym sugeruje ukryty handel / VAT marżę",
-      "Bardzo wysoki przebieg (377 tys. km)"
-    ],
-    "summary": "Pojazd pochodzi z polskiego salonu, jednak cechuje się bardzo wysokim przebiegiem. Wzmianka o zwolnieniu z podatku PCC sugeruje zakup od handlarza (faktura marża), mimo oznaczenia oferty jako prywatna.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T02:15:25"
   }
 ]
