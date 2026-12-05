@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlNjM.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 300 e 4Matic 9G-TRONIC AMG Line",
+    "price": 98999,
+    "year": 2016,
+    "mileage": 76500,
+    "power_hp": 319,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Import z Japonii",
+      "Brak faktury VAT 23%",
+      "Prawdopodobnie błędne oznaczenie modelu (w 2016 oferowano GLC 350 e, nie 300 e)"
+    ],
+    "summary": "Bogato wyposażona hybryda plug-in z japońskiego importu z niskim przebiegiem i w rękach obecnego właściciela od 2 lat. Przed zakupem warto sprawdzić historię aukcyjną z Japonii oraz poprawność danych technicznych pojazdu.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T23:44:23"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-v60-cross-country-b4-d-mild-hybrid-2022-fv-23-CID5-ID1cYbD7.html?search_reason=search%7Cpromoted",
     "source": "olx",
     "title": "Powiadomienia",
@@ -819,47 +841,5 @@
     "summary": "",
     "added_at": "2026-12-04",
     "last_seen": "2026-12-04T23:55:59"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cls-ID6IlJCl.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz CLS 350 CDI 4Matic DPF B.EFF 7G-TR Edition 1",
-    "price": 59999,
-    "year": 2014,
-    "mileage": 209500,
-    "power_hp": 265,
-    "score": 28,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT marża",
-      "Rozbieżności między bogatym opisem a zaznaczonym wyposażeniem ze specyfikacji"
-    ],
-    "summary": "Pojazd sprowadzony ze Szwajcarii z deklarowaną bezwypadkowością i historią w ASO, oferowany przez komis. Przed zakupem warto dokładnie zweryfikować stan techniczny oraz zgodność deklarowanego wyposażenia ze stanem faktycznym.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T22:56:13"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v60-kombii-CID5-ID1aCKoN.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 59900,
-    "year": 2019,
-    "mileage": 358100,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Bardzo wysoki przebieg (358 100 km)",
-      "Prawdopodobny import z zagranicy (tłumaczona specyfikacja)"
-    ],
-    "summary": "Samochód od osoby prywatnej w atrakcyjnej cenie, jednak z bardzo wysokim przebiegiem przekraczającym 358 tys. km. Przed zakupem konieczna jest wnikliwa weryfikacji stanu technicznego, w tym układu wtryskowego i DPF.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T22:56:13"
   }
 ]
