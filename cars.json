@@ -1,5 +1,43 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlJvq.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Avantgarde",
+    "price": 71900,
+    "year": 2017,
+    "mileage": 216886,
+    "power_hp": 194,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Pojazd od osoby prywatnej, sprowadzony z Niemiec w 2021 roku i deklarowany jako bezwypadkowy oraz serwisowany w ASO. Oferta wygląda przejrzyście, jednak przed zakupem warto zweryfikować historię serwisową z niemieckiego okresu eksploatacji.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T10:56:57"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-v-ID6IlLaa.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa V 250 (BlueTEC) d lang 7G-TRONIC Avantgarde",
+    "price": 84900,
+    "year": 2017,
+    "mileage": 459000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Bardzo wysoki przebieg (459 000 km)"
+    ],
+    "summary": "Bogato wyposażona wersja Avantgarde z deklarowaną historią serwisową w ASO, jednak z bardzo dużym przebiegiem bliskim pół miliona kilometrów. Niska cena odzwierciedla znaczne zużycie podzespołów, co wymaga dokładnej weryfikacji mechanicznej.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T10:56:57"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/sprzedam-volvo-v40-CID5-ID1dw5wX.html?search_reason=search%7Cpromoted",
     "source": "olx",
     "title": "Powiadomienia",
