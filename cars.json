@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-v60-cross-country-b4-d-mild-hybrid-2022-fv-23-CID5-ID1cYbD7.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 89900,
+    "year": 2022,
+    "mileage": 165400,
+    "power_hp": 197,
+    "score": 40,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena w tytule/nagłówku to kwota netto (89 900 zł + VAT)",
+      "Konto oznaczone jako prywatne mimo wystawiania faktury VAT 23%"
+    ],
+    "summary": "Bardzo bogato wyposażony egzemplarz z polskiego salonu z nagłośnieniem Bowers&Wilkins i pełną fakturą VAT 23%. Należy jednak pamiętać, że podana cena 89 900 zł jest kwotą netto, więc do zapłaty brutto jest ponad 110 500 zł.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T21:48:10"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-xc60-2020r-2-0-190km-CID5-ID1dnY6o.html?search_reason=search%7Corganic",
     "source": "olx",
     "title": "Powiadomienia",
@@ -944,146 +965,5 @@
     "summary": "",
     "added_at": "2026-12-04",
     "last_seen": "2026-12-04T21:54:01"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlK1x.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI ultra S tronic",
-    "price": 92900,
-    "year": 2020,
-    "mileage": 171477,
-    "power_hp": 190,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Audi A6 Avant z 2020 roku z polskiego salonu lub ASO, oferowane przez firmę z pełną fakturą VAT 23%. Samochód ma udokumentowany przebieg 171 tys. km, jednego właściciela i bardzo bogate wyposażenie.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T20:54:06"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6IlJMu.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa A 45 AMG 4Matic AMG Speedshift 7G-DCT",
-    "price": 93500,
-    "year": 2015,
-    "mileage": 143310,
-    "power_hp": 360,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak jawnego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Mercedes A 45 AMG z 2015 roku sprowadzony ze Szwajcarii prezentuje się atrakcyjnie dzięki bogatemu wyposażeniu i deklarowanemu bezwypadkowemu stanowi. Sprzedaż na podstawie faktury VAT marża oraz brak numeru VIN wymagają jednak dodatkowej weryfikacji przed zakupem.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T20:54:06"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IlJPL.html",
-    "source": "otomoto",
-    "title": "Volvo V90 T5 GPF Momentum Pro",
-    "price": 66800,
-    "year": 2018,
-    "mileage": 298000,
-    "power_hp": 250,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Brak pełnej informacji o fakturze VAT (oferta od osoby prywatnej)"
-    ],
-    "summary": "Volvo V90 pochodzi z polskiego salonu i ma jednego właściciela, co jest dużym plusem. Przebieg 298 tys. km jest dość wysoki, ale samochód jest regularnie serwisowany.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T20:54:06"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v60-cross-country-CID5-ID1drdg1.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 59900,
-    "year": 2017,
-    "mileage": 62000,
-    "power_hp": 245,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o rodzaju wystawianej faktury (firma jako sprzedawca)",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Volvo V60 Cross Country z 2017 roku ma polskie pochodzenie i bardzo niski przebieg 62 000 km. Oferta wydaje się interesująca, jednak przed zakupem warto zweryfikować historię pojazdu i rodzaj wystawianego dokumentu sprzedaży.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T20:54:06"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlIBX.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
-    "price": 71900,
-    "year": 2018,
-    "mileage": 194000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Elementy lakierowane (maska i tylny błotnik)"
-    ],
-    "summary": "Audi A6 Avant z 2018 roku z silnikiem 2.0 TDI o mocy 190 KM oferowane jest przez firmę na podstawie faktury VAT-marża. Samochód ma udokumentowaną historię serwisową w ASO oraz jest bezwypadkowy, choć niektóre elementy nadwozia były lakierowane.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T20:54:06"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlJiR.html",
-    "source": "otomoto",
-    "title": "Audi Q5 40 TDI Quattro S tronic",
-    "price": 99900,
-    "year": 2019,
-    "mileage": 136000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Brak widocznego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi Q5 z 2019 roku z silnikiem 2.0 TDI 190 KM, napędem Quattro i bogatym wyposażeniem. Oferta sprawia wrażenie solidnej dzięki deklarowanemu bezwypadkowemu stanom oraz pełnej historii z badań technicznych.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T20:54:06"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-t6-awd-2-0-benzyna-310-km-7-osob-CID5-ID1dzXMb.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 40000,
-    "year": 2016,
-    "mileage": 187755,
-    "power_hp": 310,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T20:54:06"
   }
 ]
