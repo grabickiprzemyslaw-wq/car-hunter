@@ -1,5 +1,89 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlMBR.html",
+    "source": "otomoto",
+    "title": "Audi Q5 3.0 TDI Quattro S tronic",
+    "price": 63900,
+    "year": 2015,
+    "mileage": 209217,
+    "power_hp": 258,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Płatność tylko gotówką",
+      "Brak pełnej faktury VAT 23%"
+    ],
+    "summary": "Audi Q5 3.0 TDI z 2015 roku oferuje bogate wyposażenie oraz potwierdzony przebieg z wizytą w ASO. Oferta wydaje się interesująca, zwłaszcza ze względu na roczną gwarancję w cenie.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T17:48:11"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlMI6.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro (clean diesel)",
+    "price": 46900,
+    "year": 2014,
+    "mileage": 306000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi Q5 z 2014 roku z silnikiem 2.0 TDI o mocy 190 KM wygląda na dobrze utrzymane i świeżo po serwisie. Auto sprowadzone z Niemiec, sprzedawane na podstawie faktury VAT marża.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T17:48:11"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlNd0.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d Luxury Line sport",
+    "price": 69900,
+    "year": 2018,
+    "mileage": 199650,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "BMW Seria 5 z 2018 roku z silnikiem 2.0d o mocy 190 KM oferuje bogate wyposażenie oraz sprawdzoną historię z ASO. Atrakcyjna cena 69900 zł przy przebiegu blisko 200 tys. km wymaga jednak dokładnej weryfikacji stanu technicznego.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T17:48:11"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlNab.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E",
+    "price": 90000,
+    "year": 2017,
+    "mileage": 163992,
+    "power_hp": 194,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o pełnej fakturze VAT 23%",
+      "Oferta pochodzi od komisowego handlarza"
+    ],
+    "summary": "Mercedes-Benz Klasa E z 2017 roku oferowany jest przez salon aut używanych z bogatym wyposażeniem, w tym zawieszeniem pneumatycznym i napędem 4MATIC. Auto posiada książkę serwisową i jest bezwypadkowe, jednak przed zakupem warto dokładnie zweryfikować jego stan techniczny oraz historię finansowania.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T17:48:11"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlMBD.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
