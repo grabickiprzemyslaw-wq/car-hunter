@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6IlJS9.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa A 35 AMG 4-Matic 8G-DCT",
+    "price": 80000,
+    "year": 2021,
+    "mileage": 100000,
+    "power_hp": 306,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Zaniżony przebieg w parametrach (100 tys. km zamiast 230 tys. km nadwozia)",
+      "Wymiana silnika przy przebiegu 130 tys. km",
+      "Bardzo niska cena rynkowa jak na A35 AMG z 2021 roku z FV23%"
+    ],
+    "summary": "Pojazd pochodzi z polskiego salonu i jest sprzedawany na FV 23%, jednak faktyczny przebieg karoserii to 230 tys. km po wymianie silnika. Atrakcyjna cena odzwierciedla duży przebieg i historię serwisową, dlatego kluczowa jest weryfikacja dokumentacji z ASO.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T14:13:04"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkpL0.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
