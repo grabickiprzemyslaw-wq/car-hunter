@@ -1,5 +1,87 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IiMa9.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
+    "price": 67800,
+    "year": 2016,
+    "mileage": 189000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Audi A6 Avant sprowadzone z Niemiec, oferowane z pełną historią serwisową ASO i deklarowanym brakiem wypadków. Pojazd wystawiany jest jednak na fakturę VAT-marża.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T07:14:03"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlKe6.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 525d Sport-Aut Luxury Line",
+    "price": 53900,
+    "year": 2016,
+    "mileage": 190275,
+    "power_hp": 218,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Używane BMW Seria 5 z 2016 roku z bogatym wyposażeniem i polską rejestracją. Atrakcyjna cena, jednak sprzedaż na fakturę VAT-marża wiąże się z brakiem pełnego odliczenia podatku VAT.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T07:14:03"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IlFzO.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D4 Geartronic Inscription",
+    "price": 76500,
+    "year": 2020,
+    "mileage": 200000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Auto sprowadzone z Niemiec (wymaga weryfikacji historii zagranicznej)"
+    ],
+    "summary": "Volvo V90 prezentuje się bardzo dobrze dzięki bogatemu wyposażeniu wersji Inscription oraz udokumentowanej historii serwisowej w ASO. Wysoki przebieg (200 000 km) jest jednak częściowo zrekompensowany regularnymi przeglądami i nowymi elementami eksploatacyjnymi.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T07:14:03"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v40-2-0-diesel-2014r-raty-navi-klima-hak-pdc-zamiana-CID5-ID1d5SNm.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 18900,
+    "year": 2014,
+    "mileage": 362000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (362 000 km)",
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Volvo V40 z 2014 roku z dynamicznym silnikiem diesel o mocy 190 KM oferuje bogate wyposażenie i krajowe pochodzenie. Oferta wymaga jednak uwagi ze względu na wysoki przebieg wynoszący ponad 360 tysięcy kilometrów.",
+    "added_at": "2026-12-05",
+    "last_seen": "2026-12-05T07:14:03"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlFPe.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Avantgarde",
@@ -1334,47 +1416,5 @@
     "summary": "Mercedes GLE 350d z 2017 roku oferowany jest przez komis z bogatym wyposażeniem AMG Line i deklarowaną historią w ASO. Oferta jest atrakcyjna, jednak wymaga weryfikacji stanu technicznego oraz numeru VIN przed zakupem.",
     "added_at": "2026-12-04",
     "last_seen": "2026-12-04T09:08:11"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-allroad-ID6IlzSC.html",
-    "source": "otomoto",
-    "title": "Audi A6 Allroad 3.0 TDI S tronic DPF",
-    "price": 62900,
-    "year": 2015,
-    "mileage": 240850,
-    "power_hp": 217,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak dostępnych zdjęć w ogłoszeniu",
-      "Faktura VAT-marża zamiast VAT 23%"
-    ],
-    "summary": "Pojazd sprowadzony z Niemiec, deklarowany jako bezwypadkowy i serwisowany w ASO z bogatym wyposażeniem. Przed zakupem zalecana jest weryfikacja historii i oględziny na żywo z uwagi na brak zdjęć w ofercie.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T06:01:58"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlCFa.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
-    "price": 58900,
-    "year": 2015,
-    "mileage": 221000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Świeżo sprowadzony z Niemiec, prawdopodobnie jeszcze niezarejestrowany w Polsce",
-      "Sprzedaż przez osobę prywatną bez faktury VAT 23%"
-    ],
-    "summary": "Pojazd z udokumentowanym przebiegiem i bogatym wyposażeniem, w tym światłami Matrix oraz nagłośnieniem Bose. Po sprowadzeniu wymieniono rozrząd, jednak przed zakupem warto sprawdzić stan prawny i kompletność dokumentów do rejestracji.",
-    "added_at": "2026-12-04",
-    "last_seen": "2026-12-04T06:01:58"
   }
 ]
