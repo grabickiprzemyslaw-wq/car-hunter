@@ -780,27 +780,5 @@
     "summary": "Bardzo bogato wyposażony egzemplarz z polskiego salonu z nagłośnieniem Bowers&Wilkins i pełną fakturą VAT 23%. Należy jednak pamiętać, że podana cena 89 900 zł jest kwotą netto, więc do zapłaty brutto jest ponad 110 500 zł.",
     "added_at": "2026-12-05",
     "last_seen": "2026-12-05T21:48:10"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2020r-2-0-190km-CID5-ID1dnY6o.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 78900,
-    "year": 2020,
-    "mileage": 187000,
-    "power_hp": 190,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "brak numeru VIN w ogłoszeniu",
-      "bardzo niska cena jak na rocznik 2020",
-      "auto świeżo sprowadzone (potencjalny handel bez rejestracji)"
-    ],
-    "summary": "Pojazd z rzekomo udokumentowaną historią serwisową i niedawno wymienionym rozrządem, jednak podejrzanie niska cena wymaga ostrożności. Należy dokładnie zweryfikować stan prawny, akcyzę oraz bezwypadkowość na podstawie numeru VIN.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T20:51:01"
   }
 ]
