@@ -1,5 +1,64 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6IlOnR.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLE 450 4-Matic",
+    "price": 4980,
+    "year": 2024,
+    "mileage": 35182,
+    "power_hp": 367,
+    "score": 45,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena w tytule (4980 zł) to miesięczna rata netto cesji leasingu, a nie całkowita cena auta"
+    ],
+    "summary": "Oferta dotyczy bezodstępnego przejęcia cesji leasingu bardzo bogato wyposażonego, bezwypadkowego egzemplarza z polskiego salonu. Do pełnego kosztu zakupu należy doliczyć 35 rat oraz kwotę wykupu (łącznie ponad 370 tys. zł brutto).",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T11:49:15"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-t5-awd-momentum-4x4-polski-salon-CID5-ID1du72A.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 99000,
+    "year": 2018,
+    "mileage": 127000,
+    "power_hp": 254,
+    "score": 42,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Pojazd pochodzi z polskiego salonu i jest sprzedawany przez osobę prywatną, co wyklucza odliczenie pełnego VAT 23%. Oferta wygląda przejrzyście, a samochód posiada bogate wyposażenie z zakresu bezpieczeństwa i komfortu.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T11:49:15"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-530d-f11-2014-2015-CID5-ID1dBc1O.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 59900,
+    "year": 2014,
+    "mileage": 258000,
+    "power_hp": 258,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak numeru VIN w treści ogłoszenia",
+      "Rozbieżność w podanym przebiegu (258 000 km w parametrach vs 252 484 km w opisie)"
+    ],
+    "summary": "Prywatna oferta sprzedaży BMW 530d z poliftowym silnikiem 3.0d i napędem na tył, sprowadzonego z Niemiec. Przed oględzinami konieczne jest uzyskanie numeru VIN w celu weryfikacji historii serwisowej oraz ewentualnych szkód.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T11:49:15"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-v60-inscription-d4-190km-piekny-kolorczujnikigrz-foteleogl-prywatne-CID5-ID1cBFe0.html?search_reason=search%7Corganic",
     "source": "olx",
     "title": "Powiadomienia",
@@ -721,90 +780,5 @@
     "summary": "",
     "added_at": "2026-12-05",
     "last_seen": "2026-12-05T13:00:42"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlLBX.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 300 de 9G-TRONIC Exclusive",
-    "price": 79000,
-    "year": 2019,
-    "mileage": 220000,
-    "power_hp": 306,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Pochodzenie z Danii przy jednoczesnym oznaczeniu 'pierwszy właściciel' przez komis",
-      "Brak jednoznacznej informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Atrakcyjnie wyceniona hybryda plug-in z silnikiem diesla, deklarowana jako bezwypadkowa i serwisowana w ASO. Przed zakupem należy zweryfikować duńską historię pojazdu oraz kondycję baterii przy przebiegu 220 tys. km.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T11:53:42"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlIl1.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI ultra S tronic",
-    "price": 56900,
-    "year": 2015,
-    "mileage": 203000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Nierealny termin badania TÜV (podano ważność aż do 2028 roku)",
-      "Sprzedawca prywatny deklaruje status pierwszego właściciela przy aucie sprowadzonym z Niemiec"
-    ],
-    "summary": "Audi A6 C7 z ekonomicznym silnikiem 2.0 TDI i bogatym wyposażeniem, deklarowane jako bezwypadkowe i serwisowane w ASO. Przed zakupem należy zweryfikować historię importową z Niemiec oraz faktyczny stan prawny i tożsamość właściciela.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T11:53:42"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlLSE.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant",
-    "price": 45900,
-    "year": 2014,
-    "mileage": 229214,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT marża",
-      "Brak bezpośrednio podanego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Bogato wyposażone Audi A6 sprowadzone z Niemiec, deklarowane jako bezwypadkowe i serwisowane w ASO. Przed zakupem konieczne jest uzyskanie numeru VIN w celu rzetelnej weryfikacji historii pojazdu.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T11:53:42"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlLme.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC",
-    "price": 57000,
-    "year": 2017,
-    "mileage": 272200,
-    "power_hp": 195,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Podejrzanie niska cena jak na model W213",
-      "Brak bezpośrednio podanego numeru VIN w treści",
-      "Wysoki przebieg przekraczający 272 tys. km"
-    ],
-    "summary": "Cena jest wyjątkowo atrakcyjna jak na klasę E W213, co przy sporym przebiegu wymaga bardzo ostrożnej weryfikacji stanu technicznego i historii pojazdu. Sprzedaż odbywa się przez osobę prywatną na umowę kupna-sprzedaży.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T11:53:42"
   }
 ]
