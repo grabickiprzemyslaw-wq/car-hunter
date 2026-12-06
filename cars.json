@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlPbX.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 250 4-Matic",
+    "price": 96500,
+    "year": 2018,
+    "mileage": 147421,
+    "power_hp": 211,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Pojazd z polskiego salonu od pierwszego właściciela, regularnie serwisowany w ASO i deklarowany jako bezwypadkowy. Oferta od osoby prywatnej na umowę kupna-sprzedaży, stanowiąca przejrzystą i godną uwagi propozycję.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T18:50:50"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6IlP6D.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA",
+    "price": 51000,
+    "year": 2015,
+    "mileage": 193378,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak wzmianki o pełnej fakturze VAT 23%",
+      "Możliwe dodatkowe opłaty manipulacyjne typowe dla sieci dealerskiej"
+    ],
+    "summary": "Pochodzący z polskiego salonu Mercedes CLA 250 4MATIC z napędem na cztery koła i udokumentowaną historią serwisową. Przed zakupem warto dokładnie zweryfikować stan techniczny oraz ostateczną cenę pod kątem dodatkowych opłat dealera.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T18:50:50"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlOXV.html",
     "source": "otomoto",
     "title": "Audi A4 Allroad",
@@ -658,66 +697,5 @@
     "summary": "Pojazd z rzekomo udokumentowaną historią serwisową i niedawno wymienionym rozrządem, jednak podejrzanie niska cena wymaga ostrożności. Należy dokładnie zweryfikować stan prawny, akcyzę oraz bezwypadkowość na podstawie numeru VIN.",
     "added_at": "2026-12-05",
     "last_seen": "2026-12-05T20:51:01"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlN8r.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Quattro S tronic",
-    "price": 62900,
-    "year": 2017,
-    "mileage": 228000,
-    "power_hp": 190,
-    "score": 50,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A6 Avant z 2017 roku oferuje bogate wyposażenie, napęd Quattro oraz udokumentowany stan techniczny z niedawno wymieniawanymi elementami zawieszenia i hamulców. Sprzedający wystawia fakturę VAT, a kupujący jest zwolniony z opłaty skarbowej.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T18:52:17"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6IlMAM.html",
-    "source": "otomoto",
-    "title": "Audi Q3 40 TDI Quattro S tronic S line",
-    "price": 94000,
-    "year": 2019,
-    "mileage": 165620,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT Marża (brak pełnego VAT 23%)"
-    ],
-    "summary": "Audi Q3 z 2019 roku z mocnym silnikiem 40 TDI i napędem Quattro w bogatej wersji S line. Samochód ma udokumentowany przebieg w ASO, oryginalny lakier oraz bogate wyposażenie, co czyni ofertę interesującą dla szukających pewnego egzemplarza.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T18:52:17"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlL1H.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI clean diesel Quattro S tronic",
-    "price": 49900,
-    "year": 2014,
-    "mileage": 225000,
-    "power_hp": 245,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Brak widocznego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A6 Avant z 2014 roku oferuje bogate wyposażenie, w tym pneumatyczne zawieszenie i napęd quattro. Pojazd posiada polskie pochodzenie oraz serwis w ASO, jednak sprzedawany jest na fakturę VAT-marża.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T18:52:17"
   }
 ]
