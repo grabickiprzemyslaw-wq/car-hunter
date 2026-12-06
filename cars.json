@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlPsC.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
+    "price": 79900,
+    "year": 2017,
+    "mileage": 188295,
+    "power_hp": 195,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Sprzedaż przez osobę prywatną (brak faktury VAT 23%)"
+    ],
+    "summary": "Mercedes E 220d z 2017 roku oferuje bogate wyposażenie, napęd 4MATIC oraz deklarowaną historię serwisową w ASO. Oferta wydaje się interesująca, jednak przed zakupem warto dokładnie zweryfikować stan techniczny pojazdu i historię za pomocą numeru VIN.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T21:48:32"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-s60-t6-drive-e-summum-CID5-ID1dAjar.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 47800,
+    "year": 2016,
+    "mileage": 142500,
+    "power_hp": 306,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T21:48:32"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-xc60-d5-awd-r-design-fabryczny-polestar-240-km-500-nm-bogata-opcja-swiezo-po-duzym-serwisie-hak-polski-salon-cena-netto-cesja-CID5-ID1dBAda.html?search_reason=search%7Cpromoted",
     "source": "olx",
     "title": "Powiadomienia",
@@ -759,26 +798,5 @@
     "summary": "Bogato wyposażona hybryda plug-in z japońskiego importu z niskim przebiegiem i w rękach obecnego właściciela od 2 lat. Przed zakupem warto sprawdzić historię aukcyjną z Japonii oraz poprawność danych technicznych pojazdu.",
     "added_at": "2026-12-05",
     "last_seen": "2026-12-05T23:44:23"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v60-cross-country-b4-d-mild-hybrid-2022-fv-23-CID5-ID1cYbD7.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 89900,
-    "year": 2022,
-    "mileage": 165400,
-    "power_hp": 197,
-    "score": 40,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena w tytule/nagłówku to kwota netto (89 900 zł + VAT)",
-      "Konto oznaczone jako prywatne mimo wystawiania faktury VAT 23%"
-    ],
-    "summary": "Bardzo bogato wyposażony egzemplarz z polskiego salonu z nagłośnieniem Bowers&Wilkins i pełną fakturą VAT 23%. Należy jednak pamiętać, że podana cena 89 900 zł jest kwotą netto, więc do zapłaty brutto jest ponad 110 500 zł.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T21:48:10"
   }
 ]
