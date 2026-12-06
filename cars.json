@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlNeG.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 250 4-Matic",
+    "price": 95900,
+    "year": 2018,
+    "mileage": 100000,
+    "power_hp": 211,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak faktury VAT 23% (sprzedaż na umowę kupna-sprzedaży)"
+    ],
+    "summary": "Pojazd pochodzi z polskiego salonu, jest bezwypadkowy i ma umiarkowany przebieg 100 tys. km. Oferta osoby prywatnej z bogatym wyposażeniem (pakiet AMG, kamery 360°, szyberdach) w atrakcyjnej cenie.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T08:51:06"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v90-d5-235km-2017r-awd-automat-inscription-lub-zamiana-CID5-ID1d2QII.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 58000,
+    "year": 2017,
+    "mileage": 178000,
+    "power_hp": 235,
+    "score": 2,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Cena podejrzanie niska (znacznie poniżej wartości rynkowej)",
+      "Brak numeru VIN w ogłoszeniu",
+      "Sprowadzony z Włoch bez udokumentowanej historii serwisowej"
+    ],
+    "summary": "Oferta kusi bardzo bogatym wyposażeniem Inscription i atrakcyjną ceną, jednak sprzedaż wyłącznie za gotówkę znacznie poniżej rynku budzi uzasadnione podejrzenia. Wymagana jest bezwzględna weryfikacja historii pojazdu oraz dokładna inspekcja mechaniczna przed zakupem.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T08:51:06"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlNiz.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 3.0 TDI S tronic",
@@ -698,105 +740,5 @@
     "summary": "Bogato wyposażona wersja Avantgarde z deklarowaną historią serwisową w ASO, jednak z bardzo dużym przebiegiem bliskim pół miliona kilometrów. Niska cena odzwierciedla znaczne zużycie podzespołów, co wymaga dokładnej weryfikacji mechanicznej.",
     "added_at": "2026-12-05",
     "last_seen": "2026-12-05T10:56:57"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/sprzedam-volvo-v40-CID5-ID1dw5wX.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 25000,
-    "year": 2014,
-    "mileage": 235000,
-    "power_hp": 200,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T08:51:54"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IiMa9.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
-    "price": 67800,
-    "year": 2016,
-    "mileage": 189000,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Audi A6 Avant sprowadzone z Niemiec, oferowane z pełną historią serwisową ASO i deklarowanym brakiem wypadków. Pojazd wystawiany jest jednak na fakturę VAT-marża.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T07:14:03"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlKe6.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 525d Sport-Aut Luxury Line",
-    "price": 53900,
-    "year": 2016,
-    "mileage": 190275,
-    "power_hp": 218,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Używane BMW Seria 5 z 2016 roku z bogatym wyposażeniem i polską rejestracją. Atrakcyjna cena, jednak sprzedaż na fakturę VAT-marża wiąże się z brakiem pełnego odliczenia podatku VAT.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T07:14:03"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IlFzO.html",
-    "source": "otomoto",
-    "title": "Volvo V90 D4 Geartronic Inscription",
-    "price": 76500,
-    "year": 2020,
-    "mileage": 200000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Auto sprowadzone z Niemiec (wymaga weryfikacji historii zagranicznej)"
-    ],
-    "summary": "Volvo V90 prezentuje się bardzo dobrze dzięki bogatemu wyposażeniu wersji Inscription oraz udokumentowanej historii serwisowej w ASO. Wysoki przebieg (200 000 km) jest jednak częściowo zrekompensowany regularnymi przeglądami i nowymi elementami eksploatacyjnymi.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T07:14:03"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v40-2-0-diesel-2014r-raty-navi-klima-hak-pdc-zamiana-CID5-ID1d5SNm.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 18900,
-    "year": 2014,
-    "mileage": 362000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wysoki przebieg (362 000 km)",
-      "Brak jasnej informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Volvo V40 z 2014 roku z dynamicznym silnikiem diesel o mocy 190 KM oferuje bogate wyposażenie i krajowe pochodzenie. Oferta wymaga jednak uwagi ze względu na wysoki przebieg wynoszący ponad 360 tysięcy kilometrów.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T07:14:03"
   }
 ]
