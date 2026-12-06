@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlOXV.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad",
+    "price": 88500,
+    "year": 2021,
+    "mileage": 142600,
+    "power_hp": 204,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak wyraźnej informacji o fakturze VAT 23%",
+      "Błędy w opisie (data ostatniego serwisu podana jako wrzesień 2025)",
+      "Ryzyko dodatkowych opłat manipulacyjnych lub ceny powiązanej z kredytem (AAA Auto)"
+    ],
+    "summary": "Pojazd z polskiego salonu z napędem 4x4 i bogatym wyposażeniem w atrakcyjnej cenie. Należy jednak uważać na dodatkowe opłaty dealerskie oraz zweryfikować faktyczną formę sprzedaży i historię serwisową.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T16:48:12"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/na-sprzedaz-volvo-xc60-2016r-2-0-150-zrobiony-na-217km-CID5-ID1dBqrl.html?search_reason=search%7Cpromoted",
     "source": "olx",
     "title": "Powiadomienia",
@@ -781,127 +803,5 @@
     "summary": "Mercedes-Benz Klasa E z 2017 roku oferowany jest przez salon aut używanych z bogatym wyposażeniem, w tym zawieszeniem pneumatycznym i napędem 4MATIC. Auto posiada książkę serwisową i jest bezwypadkowe, jednak przed zakupem warto dokładnie zweryfikować jego stan techniczny oraz historię finansowania.",
     "added_at": "2026-12-05",
     "last_seen": "2026-12-05T17:48:11"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlMBD.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
-    "price": 90900,
-    "year": 2018,
-    "mileage": 188600,
-    "power_hp": 195,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Mercedes E220d z polskiego salonu, od drugiego właściciela, z bogatym wyposażeniem i pełną historią serwisową. Bezwypadkowy egzemplarz z udokumentowanym przebiegiem i regularnym serwisem.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T16:51:28"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6IlMtd.html",
-    "source": "otomoto",
-    "title": "Audi Q7",
-    "price": 72000,
-    "year": 2016,
-    "mileage": 249179,
-    "power_hp": 218,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż głównie na umowę kupna-sprzedaży zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Audi Q7 z 2016 roku z polskiego salonu, z potwierdzonym przebiegiem i bogatym wyposażeniem. Atrakcyjna cena, jednak sprzedaż odbywa się głównie na umowę kupna-sprzedaży.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T16:51:28"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-w124-1984-1993-ID6IlMkZ.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz W124 (1984-1993)",
-    "price": 12999,
-    "year": 0,
-    "mileage": 250000,
-    "power_hp": 220,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wymaga naprawy silnika",
-      "Ogłoszenie grzecznościowe"
-    ],
-    "summary": "Mercedes W124 Coupe z mocnym silnikiem i bogatym jak na rocznik wyposażeniem w niskiej cenie. Pojazd wymaga jednak kosztownej naprawy jednostki napędowej.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T16:51:28"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlMEJ.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d Luxury Line sport",
-    "price": 76900,
-    "year": 2018,
-    "mileage": 207483,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Import z Belgii (wymaga weryfikacji historii zagranicznej)"
-    ],
-    "summary": "BMW Seria 5 z 2018 roku z silnikiem diesla 2.0 190 KM prezentuje się jako dobrze wyposażone i bezwypadkowe auto sprowadzone z Belgii, zarejestrowane już w Polsce. Oferta zawiera możliwość zakupu z gwarancją techniczną oraz fakturą VAT-marża.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T16:51:28"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6IlMrs.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLE 250 d 4-Matic",
-    "price": 99000,
-    "year": 2017,
-    "mileage": 132927,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak informacji o pełnej fakturze VAT 23% (oferta od osoby prywatnej)",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Mercedes GLE 250 d z polskiego salonu, serwisowany w ASO i bezwypadkowy, co stanowi dużą zaletę. Atrakcyjna cena i bogate wyposażenie (pakiet AMG, hak) czynią tę ofertę wartą uwagi, choć przed zakupem warto zweryfikować stan techniczny i historię pojazdu.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T16:51:28"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-d4-momentum-CID5-ID1diVlO.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 52999,
-    "year": 2017,
-    "mileage": 220000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Samochód sprowadzony z Belgii (brak polskiego salonu lub historii ASO w kraju)",
-      "Brak informacji o pełnej fakturę VAT 23% (oferta prywatna)"
-    ],
-    "summary": "Volvo XC60 D4 z 2017 roku prezentuje się jako zadbane auto z bogatym wyposażeniem, w tym podgrzewaną przednią szybą. Brak jasnych deklaracji o fakturze VAT 23% oznacza najprawdopodobniej sprzedaż na umowę kupna-sprzedaży.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T16:51:28"
   }
 ]
