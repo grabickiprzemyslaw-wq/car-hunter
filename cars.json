@@ -1,5 +1,46 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6IlPV3.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 40 TDI Sport S tronic",
+    "price": 87800,
+    "year": 2018,
+    "mileage": 159900,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Audi A5 Sportback pochodzi z polskiego salonu, jest bezwypadkowe i ma udokumentowany przebieg. Oferta jest atrakcyjna, jednak sprzedaż na podstawie faktury VAT-marża oznacza brak możliwości odliczenia pełnego podatku VAT.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T23:45:01"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-525d-218km-kombi-jasny-srodek-CID5-ID1bkCId.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 39500,
+    "year": 2015,
+    "mileage": 241000,
+    "power_hp": 218,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "sprzedaż przez osobę prywatną na umowę",
+      "brak potwierdzonej historii ASO w opisie"
+    ],
+    "summary": "BMW 525d z 2015 roku z przebiegiem 241 tys. km wydaje się zadbane i ma wymieniony rozrząd oraz sprzęgło. Oferta pochodzi od osoby prywatnej z Drawska Pomorskiego.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T23:45:01"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlPsC.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
@@ -776,27 +817,5 @@
     "summary": "Audi Q5 z poszukiwanym silnikiem 2.0 TDI 190 KM, napędem quattro oraz niedawno wymienionym rozrządem przy 204 tys. km. Samochód regularnie serwisowany w ASO i bezwypadkowy, co czyni go atrakcyjną ofertą w tym przedziale cenowym.",
     "added_at": "2026-12-06",
     "last_seen": "2026-12-06T01:05:30"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlNjM.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLC 300 e 4Matic 9G-TRONIC AMG Line",
-    "price": 98999,
-    "year": 2016,
-    "mileage": 76500,
-    "power_hp": 319,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Import z Japonii",
-      "Brak faktury VAT 23%",
-      "Prawdopodobnie błędne oznaczenie modelu (w 2016 oferowano GLC 350 e, nie 300 e)"
-    ],
-    "summary": "Bogato wyposażona hybryda plug-in z japońskiego importu z niskim przebiegiem i w rękach obecnego właściciela od 2 lat. Przed zakupem warto sprawdzić historię aukcyjną z Japonii oraz poprawność danych technicznych pojazdu.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T23:44:23"
   }
 ]
