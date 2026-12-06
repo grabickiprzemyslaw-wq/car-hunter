@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlO4Y.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI ultra S tronic",
+    "price": 55500,
+    "year": 2018,
+    "mileage": 220002,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Auto sprowadzone z zagranicy (brak polskiego salonu)"
+    ],
+    "summary": "Audi A4 Avant z 2018 roku prezentuje się jako zadbany egzemplarz z bogatym wyposażeniem i historią serwisową w ASO. Oferta jest warta uwagi ze względu na deklarowany bezwypadkowy stan i serwis, jednak przed zakupem warto zweryfikować numer VIN oraz stan techniczny.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T12:58:31"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlO8Z.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
+    "price": 43500,
+    "year": 2015,
+    "mileage": 291949,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (ponad 290 tys. km)",
+      "Faktura VAT-marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Audi A6 Avant z 2015 roku oferuje bogate wyposażenie i udokumentowaną historię serwisową, jednak duży przebieg wymaga dokładnego sprawdzenia stanu technicznego. Atutem jest deklarowany bezwypadkowy stan oraz pewne pochodzenie z Danii.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T12:58:31"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v60-inscription-d4-190km-piekny-kolorczujnikigrz-foteleogl-prywatne-CID5-ID1cBFe0.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 59900,
+    "year": 2019,
+    "mileage": 251,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Podejrzanie niski przebieg (251 km) jak na rocznik 2019",
+      "Brak szczegółowego opisu wyposażenia"
+    ],
+    "summary": "Volvo V60 z 2019 roku w bogatej wersji Inscription prezentuje się ciekawie, jednak podany przebieg 251 km wydaje się błędem ogłoszeniodawcy i wymaga pilnej weryfikacji. Oferta prywatna z Niemiec, warto dokładnie sprawdzić historię pojazdu po numerze VIN.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T12:58:31"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6IlOnR.html",
     "source": "otomoto",
     "title": "Mercedes-Benz GLE 450 4-Matic",
