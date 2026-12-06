@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlNiz.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 3.0 TDI S tronic",
+    "price": 63900,
+    "year": 2017,
+    "mileage": 245695,
+    "power_hp": 218,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Sprzedaż przez osobę prywatną (brak faktury VAT 23%)"
+    ],
+    "summary": "Audi A6 Avant 3.0 TDI z 2017 roku oferowane jest przez osobę prywatną w rozsądnej cenie 63 900 zł. Samochód ma bogate wyposażenie komfortowe i systemy wspomagania, jednak przed zakupem warto zweryfikować jego historię oraz brak numeru VIN.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T07:08:11"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlLV7.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TDI mHEV Quattro Advanced S tronic",
@@ -777,48 +798,5 @@
     "summary": "Volvo V40 z 2014 roku z dynamicznym silnikiem diesel o mocy 190 KM oferuje bogate wyposażenie i krajowe pochodzenie. Oferta wymaga jednak uwagi ze względu na wysoki przebieg wynoszący ponad 360 tysięcy kilometrów.",
     "added_at": "2026-12-05",
     "last_seen": "2026-12-05T07:14:03"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlFPe.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Avantgarde",
-    "price": 99999,
-    "year": 2023,
-    "mileage": 164650,
-    "power_hp": 200,
-    "score": 40,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "brak podanego numeru VIN w ogłoszeniu",
-      "różniące się ceny w zależności od formy finansowania"
-    ],
-    "summary": "Mercedes z udokumentowanym przebiegiem w ASO, wystawiany na pełną fakturę VAT 23%. Atrakcyjna oferta z opcjami finansowania, jednak przed zakupem warto zweryfikować brakujący numer VIN.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T06:00:01"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v60-2-0-d4-235-km-CID5-ID1cOGAT.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 26500,
-    "year": 2014,
-    "mileage": 330000,
-    "power_hp": 235,
-    "score": 2,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Modyfikacja mocy (chiptuning z 183 na 235 KM)",
-      "Wymiana BiTurbo i sprzęgła przy stosunkowo dużym przebiegu",
-      "Umowa kupna-sprzedaży (brak faktury VAT)"
-    ],
-    "summary": "Volvo V60 z 2014 roku po lifcie z wymienionym sprzęgłem i turbosprężarką oraz podniesioną mocą. Pojazd od osoby prywatnej z udokumentowanymi naprawami.",
-    "added_at": "2026-12-05",
-    "last_seen": "2026-12-05T06:00:01"
   }
 ]
