@@ -1,5 +1,110 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-d5-awd-r-design-fabryczny-polestar-240-km-500-nm-bogata-opcja-swiezo-po-duzym-serwisie-hak-polski-salon-cena-netto-cesja-CID5-ID1dBAda.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 100000,
+    "year": 2019,
+    "mileage": 179000,
+    "power_hp": 240,
+    "score": 47,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cesja leasingu zamiast klasycznej sprzedaży",
+      "Brak jasnej informacji o pełnej fakturie VAT 23%"
+    ],
+    "summary": "Volvo XC60 w bogatej wersji R-Design z fabrycznym pakietem Polestar i dużym serwisem mechanicznym. Oferta dotyczy cesji leasingu, co wymaga weryfikacji warunków przejęcia umowy.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T19:54:53"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlOYA.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 450 AMG 4Matic 7G-TRONIC",
+    "price": 93800,
+    "year": 2016,
+    "mileage": 128387,
+    "power_hp": 367,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznej informacji o pełnej fakturze VAT 23%",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes C450 AMG z 2016 roku sprowadzony ze Szwajcarii oferuje moc 367 KM oraz napęd 4x4, prezentując się jako zadbany i bezwypadkowy egzemplarz. Przed zakupem warto jednak zweryfikować historię pojazdu po numerze VIN oraz potwierdzić formę sprzedaży.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T19:54:53"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IlOOJ.html",
+    "source": "otomoto",
+    "title": "Volvo V90",
+    "price": 96000,
+    "year": 2019,
+    "mileage": 101000,
+    "power_hp": 250,
+    "score": 32,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Volvo V90 w bogatej wersji Inscription z udokumentowanym przebiegiem 101 tys. km i historią ASO. Atrakcyjna oferta dla osób szukających dobrze wyposażonego, bezwypadkowego kombi od pierwszego właściciela.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T19:54:53"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlPQr.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d xDrive",
+    "price": 55000,
+    "year": 2015,
+    "mileage": 167918,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wymieniona cała wiązka elektryczna po zalaniu komory silnika ropą",
+      "Wyprogramowane AdBlue",
+      "Niedziałający dostęp bezkluczykowy (odpięta wtyczka z powodu zwarcia)"
+    ],
+    "summary": "BMW 520d xDrive z 2015 roku z bogatym wyposażeniem i regularnie serwisowanym silnikiem. Samochód posiada jednak kilka mankamentów technicznych i wizualnych w historii, w tym poważniejszą naprawę wiązki elektrycznej.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T19:54:53"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6IlPXc.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLA",
+    "price": 60900,
+    "year": 2016,
+    "mileage": 134456,
+    "power_hp": 211,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "import z USA",
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Mercedes-Benz GLA z 2016 roku z silnikiem 2.0 benzyna o mocy 211 KM został sprowadzony z USA jako bezwypadkowy. Oferta wystawiana jest w formule VAT marża.",
+    "added_at": "2026-12-06",
+    "last_seen": "2026-12-06T19:54:53"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlPbX.html",
     "source": "otomoto",
     "title": "Mercedes-Benz GLC 250 4-Matic",
