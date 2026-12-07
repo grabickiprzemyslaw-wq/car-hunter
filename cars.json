@@ -1,5 +1,86 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlPF4.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro S tronic",
+    "price": 79900,
+    "year": 2017,
+    "mileage": 173998,
+    "power_hp": 190,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi Q5 z polskiego salonu, od pierwszego właściciela i z pełną fakturą VAT 23%. Bogate wyposażenie oraz deklarowany bezwypadkowy stan czynią tę ofertę bardzo atrakcyjną na rynku wtórnym.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T10:19:38"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlQTE.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant",
+    "price": 79900,
+    "year": 2019,
+    "mileage": 207846,
+    "power_hp": 231,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnej faktury VAT 23%",
+      "Duży przebieg powyżej 200 tys. km"
+    ],
+    "summary": "Audi A6 Avant z 2019 roku pochodzi z pewnego źródła (serwisowane w ASO, zarejestrowane w Polsce) i jest bezwypadkowe. Należy jednak wziąć pod uwagę spory przebieg przekraczający 207 tysięcy kilometrów oraz sprzedaż na podstawie faktury VAT marża.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T10:19:38"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlQdO.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E",
+    "price": 69900,
+    "year": 2016,
+    "mileage": 174000,
+    "power_hp": 194,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Sprzedaż przez osobę prywatną bez informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Mercedes E 220d z 2016 roku w wersji AVANTGARDE prezentuje się jako dobrze wyposażona i zadbana oferta od osoby prywatnej. Auto posiada potwierdzoną historię serwisową w ASO oraz bogate wyposażenie komfortowe.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T10:19:38"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlPJw.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Avantgarde",
+    "price": 93900,
+    "year": 2022,
+    "mileage": 149000,
+    "power_hp": 200,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Samochód sprowadzony (brak polskiego salonu)",
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Mercedes Klasa C 220d z 2022 roku z przebiegiem 149 000 km prezentuje się atrakcyjnie dzięki bogatemu wyposażeniu (m.in. Burmester, Ambiente, reflektory LED) oraz potwierdzonej historii serwisowej w ASO. Oferta wydaje się interesująca dla szukających nowoczesnego i oszczędnego kombi, choć auto jest sprowadzone.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T10:19:38"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlQpY.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TDI mHEV S tronic",
@@ -717,87 +798,5 @@
     "summary": "Cena jest rażąco niska jak na Volvo V60 z 2019 roku, a podany przebieg 251 km to ewidentny błąd wpisu (prawdopodobnie 251 tys. km). Oferta wymaga wzmożonej czujności oraz dokładnego sprawdzenia historii pojazdu po numerze VIN.",
     "added_at": "2026-12-06",
     "last_seen": "2026-12-06T10:54:35"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-allroad-ID6Ikk6Z.html",
-    "source": "otomoto",
-    "title": "Audi A6 Allroad 50 TDI mHEV Quattro Tiptronic",
-    "price": 99999,
-    "year": 2021,
-    "mileage": 197500,
-    "power_hp": 286,
-    "score": 63,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena w nagłówku to kwota netto (99 999 zł), brutto wynosi 122 999 zł"
-    ],
-    "summary": "Pojazd pochodzi z polskiego salonu, był regularnie serwisowany w ASO i oferowany jest z pełną fakturą VAT 23% oraz roczną gwarancją. Mimo wysokiego przebiegu auto ma przejrzystą historię, choć należy pamiętać, że podana w ogłoszeniu cena to wartość netto.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T09:54:27"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-520d-x-drive-4x4-fv23-CID5-ID1cnYzN.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 79000,
-    "year": 2022,
-    "mileage": 114000,
-    "power_hp": 190,
-    "score": 20,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Podejrzanie niska cena jak na rocznik 2022",
-      "Zagraniczne pochodzenie (Kraj: Inny)",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Cena 79 000 zł za BMW Serii 5 z 2022 roku z fakturą VAT 23% jest rażąco niska względem realiów rynkowych, co rodzi podejrzenie oszustwa lub ukrytej wady. Wymagana jest ogromna ostrożność i dokładne sprawdzenie historii pojazdu po numerze VIN.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T09:54:27"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlMjz.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 220 d mHEV Avantgarde",
-    "price": 89900,
-    "year": 2022,
-    "mileage": 183320,
-    "power_hp": 200,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na generację W206 z 2022 roku",
-      "Brak wzmianki o fakturze VAT 23%",
-      "Duży przebieg w krótkim czasie (import z Danii)"
-    ],
-    "summary": "Atrakcyjnie wyceniony i bogato wyposażony Mercedes W206 z potwierdzoną historią ASO. Przed zakupem warto jednak dokładnie zweryfikować historię z Danii ze względu na cenę wyraźnie poniżej średniej rynkowej.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T09:54:27"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-s60-t5-pelna-wersja-wyposazenia-CID5-ID1d0BIz.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 55900,
-    "year": 2018,
-    "mileage": 44800,
-    "power_hp": 250,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T09:54:27"
   }
 ]
