@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6IlQM3.html",
+    "source": "otomoto",
+    "title": "Audi Q7",
+    "price": 95000,
+    "year": 2019,
+    "mileage": 167652,
+    "power_hp": 231,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o pełnej fakturze VAT 23%",
+      "Oferta pochodzi od pośrednika (komisu) z finansowaniem zewnętrznym"
+    ],
+    "summary": "Audi Q7 z polskiego salonu oferuje bogate wyposażenie oraz 7-miejscowe nadwozie. Pojazd sprzedawany jest przez dużą sieć aut używanych z opcją finansowania.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T11:58:34"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlPF4.html",
     "source": "otomoto",
     "title": "Audi Q5 2.0 TDI Quattro S tronic",
@@ -717,86 +738,5 @@
     "summary": "Volvo V60 z 2019 roku w bogatej wersji Inscription prezentuje się ciekawie, jednak podany przebieg 251 km wydaje się błędem ogłoszeniodawcy i wymaga pilnej weryfikacji. Oferta prywatna z Niemiec, warto dokładnie sprawdzić historię pojazdu po numerze VIN.",
     "added_at": "2026-12-06",
     "last_seen": "2026-12-06T12:58:31"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6IlOnR.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLE 450 4-Matic",
-    "price": 4980,
-    "year": 2024,
-    "mileage": 35182,
-    "power_hp": 367,
-    "score": 45,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena w tytule (4980 zł) to miesięczna rata netto cesji leasingu, a nie całkowita cena auta"
-    ],
-    "summary": "Oferta dotyczy bezodstępnego przejęcia cesji leasingu bardzo bogato wyposażonego, bezwypadkowego egzemplarza z polskiego salonu. Do pełnego kosztu zakupu należy doliczyć 35 rat oraz kwotę wykupu (łącznie ponad 370 tys. zł brutto).",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T11:49:15"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-t5-awd-momentum-4x4-polski-salon-CID5-ID1du72A.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 99000,
-    "year": 2018,
-    "mileage": 127000,
-    "power_hp": 254,
-    "score": 42,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Pojazd pochodzi z polskiego salonu i jest sprzedawany przez osobę prywatną, co wyklucza odliczenie pełnego VAT 23%. Oferta wygląda przejrzyście, a samochód posiada bogate wyposażenie z zakresu bezpieczeństwa i komfortu.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T11:49:15"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-530d-f11-2014-2015-CID5-ID1dBc1O.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 59900,
-    "year": 2014,
-    "mileage": 258000,
-    "power_hp": 258,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak numeru VIN w treści ogłoszenia",
-      "Rozbieżność w podanym przebiegu (258 000 km w parametrach vs 252 484 km w opisie)"
-    ],
-    "summary": "Prywatna oferta sprzedaży BMW 530d z poliftowym silnikiem 3.0d i napędem na tył, sprowadzonego z Niemiec. Przed oględzinami konieczne jest uzyskanie numeru VIN w celu weryfikacji historii serwisowej oraz ewentualnych szkód.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T11:49:15"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v60-inscription-d4-190km-piekny-kolorczujnikigrz-foteleogl-prywatne-CID5-ID1cBFe0.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 59900,
-    "year": 2019,
-    "mileage": 251,
-    "power_hp": 190,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Podejrzanie niska cena jak na rocznik 2019",
-      "Błędnie podany przebieg (251 km zamiast prawdopodobnie 251 tys. km)",
-      "Brak szczegółowej historii serwisowej i pochodzenie z importu"
-    ],
-    "summary": "Cena jest rażąco niska jak na Volvo V60 z 2019 roku, a podany przebieg 251 km to ewidentny błąd wpisu (prawdopodobnie 251 tys. km). Oferta wymaga wzmożonej czujności oraz dokładnego sprawdzenia historii pojazdu po numerze VIN.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T10:54:35"
   }
 ]
