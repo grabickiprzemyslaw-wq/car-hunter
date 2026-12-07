@@ -1,5 +1,85 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlRZK.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 300 4Matic 9G-TRONIC",
+    "price": 39650,
+    "year": 2020,
+    "mileage": 88357,
+    "power_hp": 258,
+    "score": 42,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Mercedes-Benz GLC 300 z 2020 roku z przebiegiem 88 357 km oferowany jest przez komis WINCARS. Samochód ma potwierdzoną historię serwisową w ASO oraz deklarowany bezwypadkowy stan.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T15:04:35"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc-90-CID5-ID1dC75U.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 100000,
+    "year": 2019,
+    "mileage": 195279,
+    "power_hp": 235,
+    "score": 37,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Cena na export 100 000, w kraju plus VAT od faktury",
+      "Kraj pochodzenia Niemcy"
+    ],
+    "summary": "Volvo XC90 z 2019 roku w bogatej wersji Inscription z silnikiem Diesla 235 KM i napędem 4x4. Oferta wymaga doliczenia podatku VAT w kraju, co należy uwzględnić w budżecie.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T15:04:35"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlTvo.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 250 d 4-Matic",
+    "price": 92900,
+    "year": 2017,
+    "mileage": 187586,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak jasnej informacji o rodzaju wystawianego dokumentu sprzedaży (brak wzmianki o FV 23% lub FV-marża)"
+    ],
+    "summary": "Mercedes-Benz GLC 250 d z 2017 roku oferuje bogate wyposażenie, napęd 4x4 oraz deklarowany bezwypadkowy stan z rynku szwajcarskiego. Przed zakupem warto jednak zweryfikować pełną historię pojazdu po numerze VIN oraz potwierdzić formę rozliczenia ze sprzedającym.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T15:04:35"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-seria-520d-xdrive-CID5-ID1dC1sb.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 2000,
+    "year": 2017,
+    "mileage": 343309,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Bardzo wysoki przebieg (ponad 340 tys. km)",
+      "Umowa kupna-sprzedaży zamiast faktury VAT 23%"
+    ],
+    "summary": "BMW 520d xDrive z 2017/2018 roku ma bardzo duży przebieg, ale posiada bogatą historię serwisową z autoryzowanego serwisu BMW. Samochód wymagał licznych napraw (m.in. wymiana rozrządu i regeneracja turbiny), dlatego przed zakupem warto dokładnie zweryfikować stan techniczny pojazdu.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T15:04:35"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlScS.html",
     "source": "otomoto",
     "title": "Audi A4 Allroad",
@@ -700,43 +780,5 @@
     "summary": "Volvo V90 z 2019 roku ze świeżego importu z Holandii. Samochód oferowany jest na fakturę VAT marża przez osobę prywatną.",
     "added_at": "2026-12-06",
     "last_seen": "2026-12-06T15:47:28"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v90-cross-country-d5-235km-bowers-willkins-panorama-CID5-ID1coPS9.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 84000,
-    "year": 2017,
-    "mileage": 204000,
-    "power_hp": 235,
-    "score": 42,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Volvo V90 Cross Country D5 z bogatym wyposażeniem i prywatnych rąk, użytkowane w Polsce od około 7 lat. Oferta wydaje się bardzo atrakcyjna, jednak przed zakupem warto zweryfikować stan techniczny oraz historię pojazdu za pomocą numeru VIN.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T14:04:22"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IlOXx.html",
-    "source": "otomoto",
-    "title": "Volvo V90 B4 D Momentum Pro",
-    "price": 86900,
-    "year": 2021,
-    "mileage": 175000,
-    "power_hp": 197,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Volvo V90 z 2021 roku oferowane jest z pełną historią serwisową w ASO oraz deklarowanym bezwypadkowym stanem. Należy jednak pamiętać, że pojazd sprzedawany jest na podstawie faktury VAT marża.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T14:04:22"
   }
 ]
