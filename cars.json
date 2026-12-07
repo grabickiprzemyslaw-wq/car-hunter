@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlPKo.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TFSI Quattro S tronic design",
+    "price": 69999,
+    "year": 2019,
+    "mileage": 169999,
+    "power_hp": 252,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "import z USA (wymagana weryfikacja historii aukcyjnej po VIN)",
+      "sprzeczność: w parametrach pierwszy właściciel, w opisie 2 właścicieli w USA",
+      "podejrzanie niska cena jak na rocznik 2019"
+    ],
+    "summary": "Atrakcyjnie wyceniony egzemplarz z bogatym wyposażeniem, deklarowany przez sprzedającego jako bezwypadkowy i serwisowany w ASO. Ze względu na pochodzenie z USA konieczne jest dokładne sprawdzenie historii pojazdu i zdjęć z aukcji ubezpieczeniowej.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T01:08:19"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6IlPV3.html",
     "source": "otomoto",
     "title": "Audi A5 Sportback 40 TDI Sport S tronic",
@@ -797,25 +819,5 @@
     "summary": "",
     "added_at": "2026-12-06",
     "last_seen": "2026-12-06T03:58:25"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlNeL.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TDI Quattro S tronic sport",
-    "price": 58900,
-    "year": 2015,
-    "mileage": 215000,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "sprzedawca oznaczony jako osoba prywatna mimo zwolnienia z PCC (faktura marża/działalność)"
-    ],
-    "summary": "Audi Q5 z poszukiwanym silnikiem 2.0 TDI 190 KM, napędem quattro oraz niedawno wymienionym rozrządem przy 204 tys. km. Samochód regularnie serwisowany w ASO i bezwypadkowy, co czyni go atrakcyjną ofertą w tym przedziale cenowym.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T01:05:30"
   }
 ]
