@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlQpY.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI mHEV S tronic",
+    "price": 9880,
+    "year": 2024,
+    "mileage": 92566,
+    "power_hp": 204,
+    "score": 40,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o rodzaju wystawianej faktury (brak wzmianki o VAT 23%)",
+      "Wysoki przebieg jak na rocznik 2024 (ponad 92 tys. km w krótkim czasie)"
+    ],
+    "summary": "Audi A4 Avant z 2024 roku z mocnym silnikiem diesla i bogatym wyposażeniem (m.in. audio Bang & Olufsen, reflektory LED). Samochód pochodzi z autoryzowanego salonu, posiada jednak dość wysoki przebieg jak na swój rocznik.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T08:46:05"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlQy1.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant",
+    "price": 53900,
+    "year": 2017,
+    "mileage": 239214,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Duży przebieg autostradowy (ponad 239 tys. km)"
+    ],
+    "summary": "Audi A4 Avant z 2017 roku z silnikiem 2.0 TDI o mocy 190 KM ma bogate wyposażenie i udokumentowaną historię serwisową w ASO. Oferta jest ciekawa, jednak sprzedaż w formule VAT marża oznacza brak pełnej faktury.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T08:46:05"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlPzg.html",
     "source": "otomoto",
     "title": "Audi A4 Allroad 2.0 TDI Quattro S tronic",
@@ -757,68 +799,5 @@
     "summary": "",
     "added_at": "2026-12-06",
     "last_seen": "2026-12-06T09:54:27"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlNeG.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLC 250 4-Matic",
-    "price": 95900,
-    "year": 2018,
-    "mileage": 100000,
-    "power_hp": 211,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak faktury VAT 23% (sprzedaż na umowę kupna-sprzedaży)"
-    ],
-    "summary": "Pojazd pochodzi z polskiego salonu, jest bezwypadkowy i ma umiarkowany przebieg 100 tys. km. Oferta osoby prywatnej z bogatym wyposażeniem (pakiet AMG, kamery 360°, szyberdach) w atrakcyjnej cenie.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T08:51:06"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v90-d5-235km-2017r-awd-automat-inscription-lub-zamiana-CID5-ID1d2QII.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 58000,
-    "year": 2017,
-    "mileage": 178000,
-    "power_hp": 235,
-    "score": 2,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Cena podejrzanie niska (znacznie poniżej wartości rynkowej)",
-      "Brak numeru VIN w ogłoszeniu",
-      "Sprowadzony z Włoch bez udokumentowanej historii serwisowej"
-    ],
-    "summary": "Oferta kusi bardzo bogatym wyposażeniem Inscription i atrakcyjną ceną, jednak sprzedaż wyłącznie za gotówkę znacznie poniżej rynku budzi uzasadnione podejrzenia. Wymagana jest bezwzględna weryfikacja historii pojazdu oraz dokładna inspekcja mechaniczna przed zakupem.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T08:51:06"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlNiz.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI S tronic",
-    "price": 63900,
-    "year": 2017,
-    "mileage": 245695,
-    "power_hp": 218,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Sprzedaż przez osobę prywatną (brak faktury VAT 23%)"
-    ],
-    "summary": "Audi A6 Avant 3.0 TDI z 2017 roku oferowane jest przez osobę prywatną w rozsądnej cenie 63 900 zł. Samochód ma bogate wyposażenie komfortowe i systemy wspomagania, jednak przed zakupem warto zweryfikować jego historię oraz brak numeru VIN.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T07:08:11"
   }
 ]
