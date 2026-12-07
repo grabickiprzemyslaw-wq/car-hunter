@@ -1,5 +1,46 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlQ4j.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d MHEV Sport Line sport",
+    "price": 100000,
+    "year": 2020,
+    "mileage": 53000,
+    "power_hp": 190,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wyższa cena w przypadku zakupu na finansowanie (109 900 zł zamiast 100 000 zł)"
+    ],
+    "summary": "BMW Seria 5 520d w wersji kombi z 2020 roku charakteryzuje się bardzo niskim, udokumentowanym przebiegiem i oferuje pełną fakturę VAT 23%. Atrakcyjna propozycja dla osób szukających oszczędnego i dobrze wyposażonego auta z pewnego źródła.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T02:59:52"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gl-ID6IlOYM.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GL",
+    "price": 99999,
+    "year": 2015,
+    "mileage": 210000,
+    "power_hp": 258,
+    "score": 37,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Formułka prawna wyłączająca odpowiedzialność handlową"
+    ],
+    "summary": "Mercedes-Benz GL 350 z 2015 roku oferuje bardzo bogate wyposażenie, w tym pakiet AMG, zawieszenie AIRMATIC i 7 miejsc. Oferta pochodzi od firmy z wieloletnim stażem z możliwością finansowania.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T02:59:52"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlPKo.html",
     "source": "otomoto",
     "title": "Audi Q5 2.0 TFSI Quattro S tronic design",
