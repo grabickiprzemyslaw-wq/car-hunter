@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlPzg.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad 2.0 TDI Quattro S tronic",
+    "price": 66800,
+    "year": 2017,
+    "mileage": 278000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Brak informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Audi A4 Allroad z 2017 roku oferowane jest jako bezwypadkowe i serwisowane, z bogatym wyposażeniem oraz potwierdzonym stanem w ASO. Atrakcyjna propozycja dla szukających zadbanego egzemplarza z polskiego lub zagranicznego rynku, jednak wymaga weryfikacji historii pojazdu po numerze VIN.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T06:13:58"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-sprinter-ID6IlPGt.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Sprinter (BlueTec) 906.231 7G-TRONIC Plus",
@@ -799,47 +820,5 @@
     "summary": "Audi A6 Avant 3.0 TDI z 2017 roku oferowane jest przez osobę prywatną w rozsądnej cenie 63 900 zł. Samochód ma bogate wyposażenie komfortowe i systemy wspomagania, jednak przed zakupem warto zweryfikować jego historię oraz brak numeru VIN.",
     "added_at": "2026-12-06",
     "last_seen": "2026-12-06T07:08:11"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlLV7.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI mHEV Quattro Advanced S tronic",
-    "price": 88437,
-    "year": 2021,
-    "mileage": 196066,
-    "power_hp": 204,
-    "score": 30,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "brak podanego numeru VIN w ogłoszeniu",
-      "duży przebieg (blisko 200 tys. km) jak na rocznik 2021"
-    ],
-    "summary": "Audi A4 Avant z mocnym silnikiem diesla i napędem Quattro oferowane jest na pełną fakturę VAT 23% przez komis samochodowy. Przed zakupem warto jednak zweryfikować brakujący w ogłoszeniu numer VIN oraz potwierdzić historię serwisową pojazdu.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T05:05:07"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6IlMLm.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa A 220 4-Matic AMG Line 7G-DCT",
-    "price": 81900,
-    "year": 2019,
-    "mileage": 147000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Samochód sprowadzany (brak polskiego salonu)",
-      "Faktura VAT marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Mercedes klasy A z mocnym silnikiem i bogatym pakietem AMG Line oferuje napęd 4x4 oraz pełną historię serwisową. Atrakcyjna oferta dla osób szukających dynamicznego kompaktu z zagranicy.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T05:05:07"
   }
 ]
