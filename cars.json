@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-sprinter-ID6IlPGt.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Sprinter (BlueTec) 906.231 7G-TRONIC Plus",
+    "price": 61500,
+    "year": 2015,
+    "mileage": 480000,
+    "power_hp": 190,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Importowany pojazd"
+    ],
+    "summary": "Mercedes Sprinter z 2015 roku z przebiegiem 480 000 km, serwisowany w ASO i bezwypadkowy. Samochód jest zadbane technicznie i nie wymaga wkładu finansowego.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T04:15:02"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlQ4j.html",
     "source": "otomoto",
     "title": "BMW Seria 5 520d MHEV Sport Line sport",
@@ -821,44 +841,5 @@
     "summary": "Mercedes klasy A z mocnym silnikiem i bogatym pakietem AMG Line oferuje napęd 4x4 oraz pełną historię serwisową. Atrakcyjna oferta dla osób szukających dynamicznego kompaktu z zagranicy.",
     "added_at": "2026-12-06",
     "last_seen": "2026-12-06T05:05:07"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IlNzg.html",
-    "source": "otomoto",
-    "title": "Volvo V90 D5 AWD Inscription",
-    "price": 65900,
-    "year": 2019,
-    "mileage": 299000,
-    "power_hp": 241,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Duży przebieg (299 000 km)"
-    ],
-    "summary": "Volvo V90 z mocnym silnikiem i bogatą wersją Inscription, sprowadzone z Danii z udokumentowaną historią. Oferta wydaje się bezpieczna pod względem bezwypadkowości, jednak wymaga akceptacji dużego przebiegu i rozliczenia na zasadzie faktury VAT marża.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T03:58:25"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-s60-t5-r-design-2017-2-0-benzyna-245-km-CID5-ID1dpoby.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 49200,
-    "year": 2017,
-    "mileage": 161000,
-    "power_hp": 254,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T03:58:25"
   }
 ]
