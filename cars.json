@@ -1,5 +1,48 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gl-ID6IlTJ5.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GL",
+    "price": 89900,
+    "year": 2015,
+    "mileage": 298000,
+    "power_hp": 258,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT-marża",
+      "Wysoki przebieg (prawie 300 tys. km)"
+    ],
+    "summary": "Pojazd pochodzi z polskiego salonu, jest bezwypadkowy i bogato wyposażony, co stanowi duży atut. Przed zakupem należy jednak dokładnie zweryfikować stan techniczny zawieszenia i napędu ze względu na spory przebieg.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T23:08:37"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlSmQ.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
+    "price": 65900,
+    "year": 2018,
+    "mileage": 197000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT-marża (brak pełnego VAT 23%)",
+      "Błędna data ostatniego serwisu w opisie (16 marca 2026 r.)",
+      "Rozbieżność rocznika (produkcja grudzień 2017 vs 2018 w tytule i parametrach)"
+    ],
+    "summary": "Atrakcyjnie wycenione Audi A6 C7 po liftingu w pakiecie S-Line z udokumentowaną historią serwisową ASO. Warto zweryfikować drobne niespójności w opisie dotyczące statusu rejestracji oraz daty ostatniego przeglądu.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T23:08:37"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6IlU27.html",
     "source": "otomoto",
     "title": "Audi A5 Sportback 40 TFSI S tronic",
