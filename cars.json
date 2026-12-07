@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlScS.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad",
+    "price": 8490,
+    "year": 2019,
+    "mileage": 151500,
+    "power_hp": 245,
+    "score": 47,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A4 Allroad z 2019 roku pochodzi od autoryzowanego dealera i posiada bogate wyposażenie, w tym szyby akustyczne. Oferta jest jednak sprzedawana na bazie VAT marża.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T13:19:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6IlRze.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 2.0 TFSI S tronic sport",
+    "price": 69900,
+    "year": 2017,
+    "mileage": 190746,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżności w mocy silnika w ogłoszeniu (raz 190 KM, w opisie 170 KM)",
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Audi A5 Sportback z 2017 roku oferowane jest w konkurencyjnej cenie z bogatym wyposażeniem i fabryczną instalacją CNG. Przed zakupem warto jednak dokładnie zweryfikować stan techniczny oraz wyjaśnić rozbieżności dotyczące mocy silnika pomiędzy nagłówkiem a treścią ogłoszenia.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T13:19:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlREv.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Avantgarde",
+    "price": 96900,
+    "year": 2023,
+    "mileage": 144645,
+    "power_hp": 200,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Samochód sprowadzony z Niemiec (brak polskiego salonu od nowości)"
+    ],
+    "summary": "Mercedes Klasa C z 2023 roku oferuje bogate wyposażenie oraz udokumentowaną historię serwisu. Pojazd sprzedawany jest na podstawie faktury VAT marża.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T13:19:59"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6IlQM3.html",
     "source": "otomoto",
     "title": "Audi Q7",
@@ -675,68 +738,5 @@
     "summary": "Volvo V90 z 2021 roku oferowane jest z pełną historią serwisową w ASO oraz deklarowanym bezwypadkowym stanem. Należy jednak pamiętać, że pojazd sprzedawany jest na podstawie faktury VAT marża.",
     "added_at": "2026-12-06",
     "last_seen": "2026-12-06T14:04:22"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlO4Y.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI ultra S tronic",
-    "price": 55500,
-    "year": 2018,
-    "mileage": 220002,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Auto sprowadzone z zagranicy (brak polskiego salonu)"
-    ],
-    "summary": "Audi A4 Avant z 2018 roku prezentuje się jako zadbany egzemplarz z bogatym wyposażeniem i historią serwisową w ASO. Oferta jest warta uwagi ze względu na deklarowany bezwypadkowy stan i serwis, jednak przed zakupem warto zweryfikować numer VIN oraz stan techniczny.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T12:58:31"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlO8Z.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
-    "price": 43500,
-    "year": 2015,
-    "mileage": 291949,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wysoki przebieg (ponad 290 tys. km)",
-      "Faktura VAT-marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Audi A6 Avant z 2015 roku oferuje bogate wyposażenie i udokumentowaną historię serwisową, jednak duży przebieg wymaga dokładnego sprawdzenia stanu technicznego. Atutem jest deklarowany bezwypadkowy stan oraz pewne pochodzenie z Danii.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T12:58:31"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v60-inscription-d4-190km-piekny-kolorczujnikigrz-foteleogl-prywatne-CID5-ID1cBFe0.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 59900,
-    "year": 2019,
-    "mileage": 251,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Podejrzanie niski przebieg (251 km) jak na rocznik 2019",
-      "Brak szczegółowego opisu wyposażenia"
-    ],
-    "summary": "Volvo V60 z 2019 roku w bogatej wersji Inscription prezentuje się ciekawie, jednak podany przebieg 251 km wydaje się błędem ogłoszeniodawcy i wymaga pilnej weryfikacji. Oferta prywatna z Niemiec, warto dokładnie sprawdzić historię pojazdu po numerze VIN.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T12:58:31"
   }
 ]
