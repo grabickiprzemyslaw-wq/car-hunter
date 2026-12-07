@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6IlU27.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 40 TFSI S tronic",
+    "price": 92900,
+    "year": 2020,
+    "mileage": 110000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "sprzedaż na fakturę VAT-marża",
+      "pojazd sprowadzony z zagranicy"
+    ],
+    "summary": "Pojazd z udokumentowanym przebiegiem i historią serwisową w ASO, deklarowany jako bezwypadkowy. Sprzedaż odbywa się na fakturę VAT-marża, co wyklucza pełne odliczenie podatku VAT.",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T22:00:02"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-s60-t6-drive-e-summum-CID5-ID1dAjar.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 47800,
+    "year": 2016,
+    "mileage": 142500,
+    "power_hp": 306,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-07",
+    "last_seen": "2026-12-07T22:00:02"
+  },
+  {
     "url": "https://www.superauto.pl/samochody-uzywane/osobowe/maserati",
     "source": "Superauto",
     "title": "Używane samochody osobowe Maserati z finansowaniem - 1 oferta",
@@ -666,44 +705,5 @@
     "summary": "BMW 525d z 2015 roku z przebiegiem 241 tys. km wydaje się zadbane i ma wymieniony rozrząd oraz sprzęgło. Oferta pochodzi od osoby prywatnej z Drawska Pomorskiego.",
     "added_at": "2026-12-06",
     "last_seen": "2026-12-06T23:45:01"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlPsC.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
-    "price": 79900,
-    "year": 2017,
-    "mileage": 188295,
-    "power_hp": 195,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Sprzedaż przez osobę prywatną (brak faktury VAT 23%)"
-    ],
-    "summary": "Mercedes E 220d z 2017 roku oferuje bogate wyposażenie, napęd 4MATIC oraz deklarowaną historię serwisową w ASO. Oferta wydaje się interesująca, jednak przed zakupem warto dokładnie zweryfikować stan techniczny pojazdu i historię za pomocą numeru VIN.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T21:48:32"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-s60-t6-drive-e-summum-CID5-ID1dAjar.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 47800,
-    "year": 2016,
-    "mileage": 142500,
-    "power_hp": 306,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T21:48:32"
   }
 ]
