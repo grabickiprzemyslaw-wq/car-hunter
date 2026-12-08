@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlQIx.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI S tronic sport",
+    "price": 99000,
+    "year": 2019,
+    "mileage": 257000,
+    "power_hp": 204,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi A6 Avant od prywatnego właściciela z bogatym wyposażeniem (nagłośnienie Bang&Olufsen, pakiety S-line i Full Black) oraz udokumentowanym serwisem. Auto ma wymieniony rozrząd przy 244 tys. km, co oszczędza spory wydatek po zakupie.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T06:02:15"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlUb2.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 530d xDrive M Sport sport",
+    "price": 94500,
+    "year": 2017,
+    "mileage": 252530,
+    "power_hp": 265,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT Marża zamiast pełnego VAT 23%",
+      "Wysoki przebieg (ponad 250 tys. km)"
+    ],
+    "summary": "BMW 530d xDrive M Sport z 2017 roku z przebiegiem ponad 250 tys. km oferuje bogate wyposażenie i bogatą historię serwisową z Holandii. Sprzedaż odbywa się na podstawie umowy kupna-sprzedaży lub faktury VAT marża.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T06:02:15"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlSDv.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 4-Matic All-Terrain",
@@ -788,25 +827,5 @@
     "summary": "Audi A4 Allroad z 2017 roku oferowane jest jako bezwypadkowe i serwisowane, z bogatym wyposażeniem oraz potwierdzonym stanem w ASO. Atrakcyjna propozycja dla szukających zadbanego egzemplarza z polskiego lub zagranicznego rynku, jednak wymaga weryfikacji historii pojazdu po numerze VIN.",
     "added_at": "2026-12-07",
     "last_seen": "2026-12-07T06:13:58"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-sprinter-ID6IlPGt.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Sprinter (BlueTec) 906.231 7G-TRONIC Plus",
-    "price": 61500,
-    "year": 2015,
-    "mileage": 480000,
-    "power_hp": 190,
-    "score": 50,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Importowany pojazd"
-    ],
-    "summary": "Mercedes Sprinter z 2015 roku z przebiegiem 480 000 km, serwisowany w ASO i bezwypadkowy. Samochód jest zadbane technicznie i nie wymaga wkładu finansowego.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T04:15:02"
   }
 ]
