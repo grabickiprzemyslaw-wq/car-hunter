@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IlV98.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D4 AWD R-Design",
+    "price": 64900,
+    "year": 2019,
+    "mileage": 200000,
+    "power_hp": 190,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża",
+      "Brak numeru VIN bezpośrednio w ogłoszeniu",
+      "Cena znacznie poniżej średniej rynkowej dla rocznika 2019 AWD"
+    ],
+    "summary": "Samochód sprowadzony z Niemiec i sprzedawany przez komis na fakturę VAT marża w bardzo okazyjnej cenie. Ze względu na szablonowy opis handlarza konieczna jest weryfikacja historii serwisowej i powypadkowej po uzyskaniu numeru VIN.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T19:01:09"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlYPE.html",
     "source": "otomoto",
     "title": "Audi Q5 2.0 TFSI Quattro S tronic sport",
