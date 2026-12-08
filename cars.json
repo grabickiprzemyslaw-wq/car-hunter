@@ -1,5 +1,128 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlXhl.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TFSI mHEV Advanced S tronic",
+    "price": 84501,
+    "year": 2022,
+    "mileage": 189079,
+    "power_hp": 204,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Bardzo wysoki przebieg (189 tys. km) jak na dwuletni samochód."
+    ],
+    "summary": "Samochód z pełną fakturą VAT 23% i udokumentowaną historią w ASO, co jest dużym atutem. Należy jednak wziąć pod uwagę bardzo intensywną eksploatację (ponad 90 tys. km rocznie).",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T14:22:52"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlYwg.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
+    "price": 99999,
+    "year": 2024,
+    "mileage": 184600,
+    "power_hp": 204,
+    "score": 40,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Ekstremalnie wysoki przebieg (184 600 km) jak na rocznik 2024",
+      "Podejrzanie niska cena rynkowa jak na rocznik 2024 i bogate wyposażenie"
+    ],
+    "summary": "Samochód z polskiego salonu z pełną fakturą VAT 23%, jednak przebieg rzędu 185 tys. km w ciągu roku oraz niska cena wymagają dokładnej weryfikacji stanu technicznego.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T14:22:52"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6IlUHJ.html",
+    "source": "otomoto",
+    "title": "Audi Q7 3.0 TFSI Quattro Tiptr",
+    "price": 98900,
+    "year": 2015,
+    "mileage": 184342,
+    "power_hp": 333,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżność w rozmiarze felg (opis podaje 20 cali, specyfikacja 18 cali)",
+      "Błędne daty systemowe w ogłoszeniu (rok 2026)"
+    ],
+    "summary": "Pojazd z polskiego salonu od pierwszego właściciela z pełną historią serwisową ASO i udokumentowanym przebiegiem. Oferta wygląda na bardzo solidną, wymagająca jedynie potwierdzenia szczegółów wyposażenia na miejscu.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T14:22:52"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlVlX.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
+    "price": 69900,
+    "year": 2016,
+    "mileage": 184586,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast 23%",
+      "Pojazd sprowadzony z zagranicy"
+    ],
+    "summary": "Dobrze wyposażone Audi A6 Avant z udokumentowanym przebiegiem i pełną historią serwisową. Sprzedaż na fakturę VAT marża uniemożliwia pełne odliczenie podatku VAT przez firmy.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T14:22:52"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6IlY76.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA AMG 45 4Matic 7G-DCT",
+    "price": 7920,
+    "year": 2015,
+    "mileage": 143639,
+    "power_hp": 381,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Rozbieżność w cenie: 7920 zł w tytule vs 79 200 zł w opisie (prawdopodobnie błąd lub wpłata własna)",
+      "Brak informacji o pełnej fakturze VAT 23%",
+      "Pojazd sprowadzony z Niemiec (brak polskiego pochodzenia)"
+    ],
+    "summary": "Mocna wersja AMG 45 z napędem 4x4 i gwarancją, oferowana przez profesjonalnego sprzedawcę. Należy wyjaśnić błąd w cenie oraz zweryfikować historię serwisową z rynku niemieckiego.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T14:22:52"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-s60-r-design-119000-km-CID5-ID1d24vG.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 53900,
+    "year": 2017,
+    "mileage": 119000,
+    "power_hp": 245,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T14:22:52"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IkVx4.html",
     "source": "otomoto",
     "title": "Volvo V90 D5 AWD Inscription",
@@ -761,68 +884,5 @@
     "summary": "BMW 520d xDrive z 2017/2018 roku ma bardzo duży przebieg, ale posiada bogatą historię serwisową z autoryzowanego serwisu BMW. Samochód wymagał licznych napraw (m.in. wymiana rozrządu i regeneracja turbiny), dlatego przed zakupem warto dokładnie zweryfikować stan techniczny pojazdu.",
     "added_at": "2026-12-07",
     "last_seen": "2026-12-07T15:04:35"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlScS.html",
-    "source": "otomoto",
-    "title": "Audi A4 Allroad",
-    "price": 8490,
-    "year": 2019,
-    "mileage": 151500,
-    "power_hp": 245,
-    "score": 47,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A4 Allroad z 2019 roku pochodzi od autoryzowanego dealera i posiada bogate wyposażenie, w tym szyby akustyczne. Oferta jest jednak sprzedawana na bazie VAT marża.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T13:19:59"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6IlRze.html",
-    "source": "otomoto",
-    "title": "Audi A5 Sportback 2.0 TFSI S tronic sport",
-    "price": 69900,
-    "year": 2017,
-    "mileage": 190746,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Rozbieżności w mocy silnika w ogłoszeniu (raz 190 KM, w opisie 170 KM)",
-      "Brak jasnej informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Audi A5 Sportback z 2017 roku oferowane jest w konkurencyjnej cenie z bogatym wyposażeniem i fabryczną instalacją CNG. Przed zakupem warto jednak dokładnie zweryfikować stan techniczny oraz wyjaśnić rozbieżności dotyczące mocy silnika pomiędzy nagłówkiem a treścią ogłoszenia.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T13:19:59"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlREv.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Avantgarde",
-    "price": 96900,
-    "year": 2023,
-    "mileage": 144645,
-    "power_hp": 200,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Samochód sprowadzony z Niemiec (brak polskiego salonu od nowości)"
-    ],
-    "summary": "Mercedes Klasa C z 2023 roku oferuje bogate wyposażenie oraz udokumentowaną historię serwisu. Pojazd sprzedawany jest na podstawie faktury VAT marża.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T13:19:59"
   }
 ]
