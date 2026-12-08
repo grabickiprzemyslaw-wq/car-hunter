@@ -1,5 +1,127 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlYiM.html",
+    "source": "otomoto",
+    "title": "Audi Q5",
+    "price": 54000,
+    "year": 2019,
+    "mileage": 97000,
+    "power_hp": 252,
+    "score": 42,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi Q5 z 2019 roku w bogatej wersji wyposażenia Premium Plus z deklarowanym bezwypadkowym przebiegiem 97 tys. km. Oferta prezentuje się atrakcyjnie, jednak warto zweryfikować stan techniczny oraz historię pojazdu przed zakupem.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T16:04:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlXb4.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 300 e 9G-TRONIC",
+    "price": 64900,
+    "year": 2020,
+    "mileage": 230200,
+    "power_hp": 320,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o formie sprzedaży (faktura VAT vs umowa)",
+      "Wysoki przebieg (ponad 230 tys. km) jak na hybrydę plug-in z 2020 roku"
+    ],
+    "summary": "Mercedes C 300 e z 2020 roku oferuje bogate wyposażenie oraz potwierdzoną historię serwisową w ASO przy kraju pochodzenia z Niemiec. Wysoki przebieg i napęd hybrydowy wymagają jednak dokładnej weryfikacji stanu akumulatora trakcyjnego przed zakupem.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T16:04:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6IiUJ4.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 220 d AMG Line 8G-DCT",
+    "price": 84900,
+    "year": 2020,
+    "mileage": 170000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Mercedes CLA 220d z bogatym wyposażeniem AMG Line i potwierdzoną historią serwisową w ASO. Oferta wydaje się interesująca, choć sprzedaż odbywa się na podstawie faktury VAT-marża.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T16:04:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlZ5q.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 530e",
+    "price": 9990,
+    "year": 2021,
+    "mileage": 132453,
+    "power_hp": 292,
+    "score": 18,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak jasnej informacji o rodzaju wystawianej faktury",
+      "Pojazd sprowadzony z Niemiec"
+    ],
+    "summary": "BMW 530e z 2021 roku oferuje bogate wyposażenie z zakresu komfortu i bezpieczeństwa oraz hybrydowy napęd o mocy 292 KM. Auto pochodzi zimportu z Niemiec, a sprzedawca oferuje możliwość sprawdzenia pojazdu przed zakupem.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T16:04:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IlVld.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D4 Momentum Pro",
+    "price": 84900,
+    "year": 2019,
+    "mileage": 134320,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Ukryty numer VIN w ogłoszeniu"
+    ],
+    "summary": "Volvo V90 z 2019 roku z silnikiem diesla o mocy 190 KM oferuje bogate wyposażenie oraz udokumentowaną historię serwisową w ASO. Oferta wystawiona jest na fakturę VAT marża, a kraj pochodzenia pojazdu to Niemcy.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T16:04:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlYLx.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro S tronic",
+    "price": 89700,
+    "year": 2017,
+    "mileage": 205083,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak jasnych informacji o polskim salonie lub historii ASO w opisie"
+    ],
+    "summary": "Audi Q5 2.0 TDI Quattro z 2017 roku oferuje bogate wyposażenie, w tym pakiet S-Line i Virtual Cockpit. Oferta nie zawiera jednak pełnej faktury VAT 23% (jest VAT marża), a sprzedający nie udostępnił w tekście szczegółowej historii serwisowej.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T16:04:59"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlXhl.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TFSI mHEV Advanced S tronic",
@@ -804,85 +926,5 @@
     "summary": "",
     "added_at": "2026-12-07",
     "last_seen": "2026-12-07T17:04:46"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlRZK.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLC 300 4Matic 9G-TRONIC",
-    "price": 39650,
-    "year": 2020,
-    "mileage": 88357,
-    "power_hp": 258,
-    "score": 42,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Mercedes-Benz GLC 300 z 2020 roku z przebiegiem 88 357 km oferowany jest przez komis WINCARS. Samochód ma potwierdzoną historię serwisową w ASO oraz deklarowany bezwypadkowy stan.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T15:04:35"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc-90-CID5-ID1dC75U.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 100000,
-    "year": 2019,
-    "mileage": 195279,
-    "power_hp": 235,
-    "score": 37,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Cena na export 100 000, w kraju plus VAT od faktury",
-      "Kraj pochodzenia Niemcy"
-    ],
-    "summary": "Volvo XC90 z 2019 roku w bogatej wersji Inscription z silnikiem Diesla 235 KM i napędem 4x4. Oferta wymaga doliczenia podatku VAT w kraju, co należy uwzględnić w budżecie.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T15:04:35"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlTvo.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLC 250 d 4-Matic",
-    "price": 92900,
-    "year": 2017,
-    "mileage": 187586,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak jasnej informacji o rodzaju wystawianego dokumentu sprzedaży (brak wzmianki o FV 23% lub FV-marża)"
-    ],
-    "summary": "Mercedes-Benz GLC 250 d z 2017 roku oferuje bogate wyposażenie, napęd 4x4 oraz deklarowany bezwypadkowy stan z rynku szwajcarskiego. Przed zakupem warto jednak zweryfikować pełną historię pojazdu po numerze VIN oraz potwierdzić formę rozliczenia ze sprzedającym.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T15:04:35"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-seria-520d-xdrive-CID5-ID1dC1sb.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 2000,
-    "year": 2017,
-    "mileage": 343309,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Bardzo wysoki przebieg (ponad 340 tys. km)",
-      "Umowa kupna-sprzedaży zamiast faktury VAT 23%"
-    ],
-    "summary": "BMW 520d xDrive z 2017/2018 roku ma bardzo duży przebieg, ale posiada bogatą historię serwisową z autoryzowanego serwisu BMW. Samochód wymagał licznych napraw (m.in. wymiana rozrządu i regeneracja turbiny), dlatego przed zakupem warto dokładnie zweryfikować stan techniczny pojazdu.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T15:04:35"
   }
 ]
