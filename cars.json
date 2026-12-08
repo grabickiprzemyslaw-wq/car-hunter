@@ -806,26 +806,5 @@
     "summary": "Audi A4 Avant z 2017 roku z silnikiem 2.0 TDI o mocy 190 KM ma bogate wyposażenie i udokumentowaną historię serwisową w ASO. Oferta jest ciekawa, jednak sprzedaż w formule VAT marża oznacza brak pełnej faktury.",
     "added_at": "2026-12-07",
     "last_seen": "2026-12-07T08:46:05"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IlPzg.html",
-    "source": "otomoto",
-    "title": "Audi A4 Allroad 2.0 TDI Quattro S tronic",
-    "price": 66800,
-    "year": 2017,
-    "mileage": 278000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Brak informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Audi A4 Allroad z 2017 roku oferowane jest jako bezwypadkowe i serwisowane, z bogatym wyposażeniem oraz potwierdzonym stanem w ASO. Atrakcyjna propozycja dla szukających zadbanego egzemplarza z polskiego lub zagranicznego rynku, jednak wymaga weryfikacji historii pojazdu po numerze VIN.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T06:13:58"
   }
 ]
