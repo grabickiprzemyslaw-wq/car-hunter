@@ -1,5 +1,125 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IkVx4.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D5 AWD Inscription",
+    "price": 99000,
+    "year": 2022,
+    "mileage": 155000,
+    "power_hp": 235,
+    "score": 67,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Oferta dotyczy bezwypadkowego Volvo V90 z polskiego salonu od pierwszego właściciela, wystawionego na pełną fakturę VAT 23%. Samochód posiada bogate wyposażenie oraz zweryfikowane dane, co czyni go bardzo atrakcyjną propozycją.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T12:02:32"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlX87.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 300 4Matic 9G-TRONIC",
+    "price": 32500,
+    "year": 2017,
+    "mileage": 85376,
+    "power_hp": 245,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena (32 500 zł) jak na rocznik 2017 i wersję GLC 300",
+      "Samochód sprowadzony z Niemiec mimo adnotacji o pierwszym właścicielu w Polsce"
+    ],
+    "summary": "Oferta dotyczy popularnego SUV-a Mercedes-Benz GLC 300 z 2017 roku z bogatym wyposażeniem. Należy jednak zachować szczególną ostrożność ze względu na wyjątkowo niską cenę w ogłoszeniu, która może sugerować błąd sprzedającego lub ukryte wady pojazdu.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T12:02:32"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-bogata-wersja-salon-polska-CID5-ID1ajgrs.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 49900,
+    "year": 2014,
+    "mileage": 336000,
+    "power_hp": 220,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "sprzedaż na umowę zamiast faktury VAT",
+      "wysoki przebieg (336 000 km)"
+    ],
+    "summary": "Volvo XC60 z polskiego salonu, dobrze doinwestowane mechanicznie z nowym zawieszeniem i hamulcami. Sprzedawane jest jednak na umowę kupna-sprzedaży przez firmę, a wysoki przebieg wymaga dokładnej weryfikacji stanu technicznego.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T12:02:32"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6IlUa7.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback",
+    "price": 6790,
+    "year": 2014,
+    "mileage": 136203,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A5 Sportback pochodzi z polskiego salonu, jest bezwypadkowe i serwisowane, co stanowi duży atut. Ofertę cechuje jednak brak faktury VAT 23% oraz ukryty numer VIN, co wymaga dokładniejszej weryfikacji przed zakupem.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T12:02:32"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlVeq.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 525d xDrive Sport-Aut Luxury Line",
+    "price": 48900,
+    "year": 2015,
+    "mileage": 206447,
+    "power_hp": 218,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Auto sprowadzone ze Szwajcarii (wymaga opłat i rejestracji w kraju)"
+    ],
+    "summary": "BMW Seria 5 z 2015 roku z silnikiem 2.0d o mocy 218 KM i napędem xDrive prezentuje się jako dobrze wyposażona oferta ze Szwajcarii. Pojazd sprzedawany jest na podstawie faktury VAT marża, a jego historia i stan wymagają weryfikacji przed zakupem.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T12:02:32"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-sprinter-ID6IlR3J.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Sprinter",
+    "price": 83900,
+    "year": 2021,
+    "mileage": 303000,
+    "power_hp": 190,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T12:02:32"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlQpU.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
@@ -704,26 +824,5 @@
     "summary": "Mercedes Klasa C z 2023 roku oferuje bogate wyposażenie oraz udokumentowaną historię serwisu. Pojazd sprzedawany jest na podstawie faktury VAT marża.",
     "added_at": "2026-12-07",
     "last_seen": "2026-12-07T13:19:59"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6IlQM3.html",
-    "source": "otomoto",
-    "title": "Audi Q7",
-    "price": 95000,
-    "year": 2019,
-    "mileage": 167652,
-    "power_hp": 231,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o pełnej fakturze VAT 23%",
-      "Oferta pochodzi od pośrednika (komisu) z finansowaniem zewnętrznym"
-    ],
-    "summary": "Audi Q7 z polskiego salonu oferuje bogate wyposażenie oraz 7-miejscowe nadwozie. Pojazd sprzedawany jest przez dużą sieć aut używanych z opcją finansowania.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T11:58:34"
   }
 ]
