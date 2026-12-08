@@ -1,5 +1,90 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlVJ1.html",
+    "source": "otomoto",
+    "title": "Audi Q5 40 TDI mHEV Quattro S Line S tronic",
+    "price": 0,
+    "year": 2024,
+    "mileage": 33000,
+    "power_hp": 204,
+    "score": 40,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cesja leasingu z podaną jedynie kwotą odstępnego (36 000 zł) zamiast pełnej ceny auta",
+      "Brak podanych szczegółów pozostałych rat leasingu oraz wykupu"
+    ],
+    "summary": "Ogłoszenie dotyczy cesji leasingu bogato wyposażonego Audi Q5 z polskiego salonu, na gwarancji fabrycznej. Podana niska cena to jedynie kwota odstępnego, a sprzedający nie sprecyzował wysokości i liczby pozostałych rat.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T23:01:31"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q8-ID6IlVIw.html",
+    "source": "otomoto",
+    "title": "Audi Q8 50 TDI mHEV Quattro Black Edition Tiptronic",
+    "price": 80000,
+    "year": 2023,
+    "mileage": 60000,
+    "power_hp": 286,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena w tytule to tylko odstępne (całkowita cena to 280 000 zł)",
+      "Brak bezpośredniej wzmianki o wystawieniu faktury VAT 23%"
+    ],
+    "summary": "Podana w ogłoszeniu kwota 80 000 zł to jedynie odstępne leasingu, do którego należy doliczyć 200 000 zł pozostałych rat. Samochód pochodzi z polskiego salonu, jest bezwypadkowy i serwisowany w ASO.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T23:01:31"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc-60-ii-2-0-momentum-awd-116tys-km-CID5-ID1drnBj.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 82900,
+    "year": 2018,
+    "mileage": 116000,
+    "power_hp": 250,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena jak na rocznik 2018 i napęd AWD",
+      "VIN sugeruje specyfikację rynku USA/Kanada mimo deklaracji o serwisie w ASO"
+    ],
+    "summary": "Oferta dotyczy bogato wyposażonego Volvo XC60 Momentum AWD w bardzo atrakcyjnej cenie, sprzedawanego prywatnie. Ze względu na format numeru VIN warto zweryfikować historię pod kątem importu ze Stanów Zjednoczonych.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T23:01:31"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlZ6N.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 300 de Avantgarde",
+    "price": 9390,
+    "year": 2020,
+    "mileage": 136057,
+    "power_hp": 306,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Zaniżona cena główna (9 390 zł to w rzeczywistości kwota wpłaty własnej, cena wynosi 93 900 zł)",
+      "Brak deklaracji o pełnej fakturze VAT 23%",
+      "Pojazd sprowadzony z zagranicy (Niemcy)"
+    ],
+    "summary": "Pojazd pochodzi z importu z Niemiec i jest oferowany przez sieć Autohero z deklaracją bezwypadkowości oraz gwarancją. W ogłoszeniu wprowadzono mylącą cenę główną odpowiadającą minimalnej wpłacie własnej zamiast pełnej kwocie 93 900 zł.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T23:01:31"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlS2n.html",
     "source": "otomoto",
     "title": "BMW Seria 5 M550d xDrive Sport-Aut",
@@ -888,44 +973,5 @@
     "summary": "Atrakcyjnie wycenione Audi A6 C7 po liftingu w pakiecie S-Line z udokumentowaną historią serwisową ASO. Warto zweryfikować drobne niespójności w opisie dotyczące statusu rejestracji oraz daty ostatniego przeglądu.",
     "added_at": "2026-12-07",
     "last_seen": "2026-12-07T23:08:37"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6IlU27.html",
-    "source": "otomoto",
-    "title": "Audi A5 Sportback 40 TFSI S tronic",
-    "price": 92900,
-    "year": 2020,
-    "mileage": 110000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "sprzedaż na fakturę VAT-marża",
-      "pojazd sprowadzony z zagranicy"
-    ],
-    "summary": "Pojazd z udokumentowanym przebiegiem i historią serwisową w ASO, deklarowany jako bezwypadkowy. Sprzedaż odbywa się na fakturę VAT-marża, co wyklucza pełne odliczenie podatku VAT.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T22:00:02"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-s60-t6-drive-e-summum-CID5-ID1dAjar.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 47800,
-    "year": 2016,
-    "mileage": 142500,
-    "power_hp": 306,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T22:00:02"
   }
 ]
