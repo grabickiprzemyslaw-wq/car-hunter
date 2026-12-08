@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlQpU.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
+    "price": 68889,
+    "year": 2017,
+    "mileage": 204000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż prywatna auta sprowadzonego z Niemiec (potencjalny handel bez rejestracji w PL)"
+    ],
+    "summary": "Atrakcyjnie skonfigurowane Audi A4 B9 z napędem quattro, bogatym wyposażeniem i deklarowaną bezwypadkowością. Przed zakupem warto zweryfikować historię serwisową w ASO oraz status opłat celno-skarbowych.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T10:11:33"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6IjSEc.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa A",
+    "price": 4990,
+    "year": 2014,
+    "mileage": 218533,
+    "power_hp": 211,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Ewidentny błąd w cenie (4 990 zł w tytule vs 49 900 zł w opisie)",
+      "Szablonowy opis komisu bez informacji o wyposażeniu egzemplarza",
+      "Brak bezpośrednio podanego numeru VIN w treści ogłoszenia"
+    ],
+    "summary": "Ogłoszenie to generyczny szablon komisowy z poważnym błędem w cenie, pozbawiony szczegółów na temat wyposażenia i historii tego konkretnego auta. Przed zakupem konieczne jest uzyskanie numeru VIN oraz potwierdzenie realnej ceny i stanu pojazdu.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T10:11:33"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlQIx.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 40 TDI S tronic sport",
@@ -683,128 +725,5 @@
     "summary": "Audi Q7 z polskiego salonu oferuje bogate wyposażenie oraz 7-miejscowe nadwozie. Pojazd sprzedawany jest przez dużą sieć aut używanych z opcją finansowania.",
     "added_at": "2026-12-07",
     "last_seen": "2026-12-07T11:58:34"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlPF4.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TDI Quattro S tronic",
-    "price": 79900,
-    "year": 2017,
-    "mileage": 173998,
-    "power_hp": 190,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Audi Q5 z polskiego salonu, od pierwszego właściciela i z pełną fakturą VAT 23%. Bogate wyposażenie oraz deklarowany bezwypadkowy stan czynią tę ofertę bardzo atrakcyjną na rynku wtórnym.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T10:19:38"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlQTE.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant",
-    "price": 79900,
-    "year": 2019,
-    "mileage": 207846,
-    "power_hp": 231,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnej faktury VAT 23%",
-      "Duży przebieg powyżej 200 tys. km"
-    ],
-    "summary": "Audi A6 Avant z 2019 roku pochodzi z pewnego źródła (serwisowane w ASO, zarejestrowane w Polsce) i jest bezwypadkowe. Należy jednak wziąć pod uwagę spory przebieg przekraczający 207 tysięcy kilometrów oraz sprzedaż na podstawie faktury VAT marża.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T10:19:38"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlQdO.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E",
-    "price": 69900,
-    "year": 2016,
-    "mileage": 174000,
-    "power_hp": 194,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Sprzedaż przez osobę prywatną bez informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Mercedes E 220d z 2016 roku w wersji AVANTGARDE prezentuje się jako dobrze wyposażona i zadbana oferta od osoby prywatnej. Auto posiada potwierdzoną historię serwisową w ASO oraz bogate wyposażenie komfortowe.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T10:19:38"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlPJw.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Avantgarde",
-    "price": 93900,
-    "year": 2022,
-    "mileage": 149000,
-    "power_hp": 200,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Samochód sprowadzony (brak polskiego salonu)",
-      "Brak jasnej informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Mercedes Klasa C 220d z 2022 roku z przebiegiem 149 000 km prezentuje się atrakcyjnie dzięki bogatemu wyposażeniu (m.in. Burmester, Ambiente, reflektory LED) oraz potwierdzonej historii serwisowej w ASO. Oferta wydaje się interesująca dla szukających nowoczesnego i oszczędnego kombi, choć auto jest sprowadzone.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T10:19:38"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlQpY.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI mHEV S tronic",
-    "price": 9880,
-    "year": 2024,
-    "mileage": 92566,
-    "power_hp": 204,
-    "score": 40,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o rodzaju wystawianej faktury (brak wzmianki o VAT 23%)",
-      "Wysoki przebieg jak na rocznik 2024 (ponad 92 tys. km w krótkim czasie)"
-    ],
-    "summary": "Audi A4 Avant z 2024 roku z mocnym silnikiem diesla i bogatym wyposażeniem (m.in. audio Bang & Olufsen, reflektory LED). Samochód pochodzi z autoryzowanego salonu, posiada jednak dość wysoki przebieg jak na swój rocznik.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T08:46:05"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlQy1.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant",
-    "price": 53900,
-    "year": 2017,
-    "mileage": 239214,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Duży przebieg autostradowy (ponad 239 tys. km)"
-    ],
-    "summary": "Audi A4 Avant z 2017 roku z silnikiem 2.0 TDI o mocy 190 KM ma bogate wyposażenie i udokumentowaną historię serwisową w ASO. Oferta jest ciekawa, jednak sprzedaż w formule VAT marża oznacza brak pełnej faktury.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T08:46:05"
   }
 ]
