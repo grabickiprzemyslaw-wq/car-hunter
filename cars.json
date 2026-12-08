@@ -1,5 +1,85 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IjMBF.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 300 de 4Matic 9G-TRONIC Avantgarde",
+    "price": 9990,
+    "year": 2021,
+    "mileage": 119000,
+    "power_hp": 306,
+    "score": 70,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena w stosunku do rocznika i wyposażenia"
+    ],
+    "summary": "Mercedes E 300de oferuje bogate wyposażenie z pakietem AMG i napędem 4Matic oraz możliwość odliczenia VAT 23%. Należy jednak zachować ostrożność ze względu na bardzo niską cenę w ogłoszeniu, która może wymagać weryfikacji stanu technicznego i prawno-finansowego pojazdu.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T02:58:15"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlWtt.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TFSI Quattro S tronic",
+    "price": 69900,
+    "year": 2018,
+    "mileage": 251153,
+    "power_hp": 252,
+    "score": 32,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Umowa kupna-sprzedaży zamiast faktury VAT"
+    ],
+    "summary": "Audi Q5 z 2018 roku oferuje bogate wyposażenie, napęd Quattro oraz moc 252 KM, a sprzedający deklaruje bezwypadkowość i serwisowanie w ASO. Oferta sprzedawana jest na podstawie umowy kupna-sprzedaży od osoby prywatnej.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T02:58:15"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlTvs.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4-Matic All-Terrain",
+    "price": 79900,
+    "year": 2018,
+    "mileage": 254000,
+    "power_hp": 195,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Umowa kupna-sprzedaży zamiast faktury VAT"
+    ],
+    "summary": "Mercedes E 220d All-Terrain z polskiego salonu i z deklarowaną bezwypadkowością to rozsądna propozycja dla szukających komfortowego kombi z napędem 4x4. Pojazd sprzedawany jest na umowę kupna-sprzedaży, co wyklucza odliczenie VAT dla firm.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T02:58:15"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlUkW.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
+    "price": 99800,
+    "year": 2018,
+    "mileage": 134201,
+    "power_hp": 195,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-Marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Mercedes E 220d z polskiego salonu i z historią w ASO to interesująca propozycja dla poszukujących sedana z napędem 4-Matic. Sprzedaż na fakturę VAT-Marża może jednak utrudnić odliczenie podatku przez firmy.",
+    "added_at": "2026-12-08",
+    "last_seen": "2026-12-08T02:58:15"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gl-ID6IlTJ5.html",
     "source": "otomoto",
     "title": "Mercedes-Benz GL",
@@ -685,68 +765,5 @@
     "summary": "Mercedes-Benz GL 350 z 2015 roku oferuje bardzo bogate wyposażenie, w tym pakiet AMG, zawieszenie AIRMATIC i 7 miejsc. Oferta pochodzi od firmy z wieloletnim stażem z możliwością finansowania.",
     "added_at": "2026-12-07",
     "last_seen": "2026-12-07T02:59:52"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlPKo.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TFSI Quattro S tronic design",
-    "price": 69999,
-    "year": 2019,
-    "mileage": 169999,
-    "power_hp": 252,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "import z USA (wymagana weryfikacja historii aukcyjnej po VIN)",
-      "sprzeczność: w parametrach pierwszy właściciel, w opisie 2 właścicieli w USA",
-      "podejrzanie niska cena jak na rocznik 2019"
-    ],
-    "summary": "Atrakcyjnie wyceniony egzemplarz z bogatym wyposażeniem, deklarowany przez sprzedającego jako bezwypadkowy i serwisowany w ASO. Ze względu na pochodzenie z USA konieczne jest dokładne sprawdzenie historii pojazdu i zdjęć z aukcji ubezpieczeniowej.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T01:08:19"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6IlPV3.html",
-    "source": "otomoto",
-    "title": "Audi A5 Sportback 40 TDI Sport S tronic",
-    "price": 87800,
-    "year": 2018,
-    "mileage": 159900,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Audi A5 Sportback pochodzi z polskiego salonu, jest bezwypadkowe i ma udokumentowany przebieg. Oferta jest atrakcyjna, jednak sprzedaż na podstawie faktury VAT-marża oznacza brak możliwości odliczenia pełnego podatku VAT.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T23:45:01"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-525d-218km-kombi-jasny-srodek-CID5-ID1bkCId.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 39500,
-    "year": 2015,
-    "mileage": 241000,
-    "power_hp": 218,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "sprzedaż przez osobę prywatną na umowę",
-      "brak potwierdzonej historii ASO w opisie"
-    ],
-    "summary": "BMW 525d z 2015 roku z przebiegiem 241 tys. km wydaje się zadbane i ma wymieniony rozrząd oraz sprzęgło. Oferta pochodzi od osoby prywatnej z Drawska Pomorskiego.",
-    "added_at": "2026-12-06",
-    "last_seen": "2026-12-06T23:45:01"
   }
 ]
