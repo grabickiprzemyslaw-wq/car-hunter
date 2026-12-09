@@ -1,5 +1,105 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlX66.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
+    "price": 1250,
+    "year": 2022,
+    "mileage": 135600,
+    "power_hp": 204,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Atrakcyjna oferta Audi A4 Avant w bogatej wersji S-Line i z potwierdzoną historią serwisową w ASO. Pełna faktura VAT 23% oraz status samochodu bezwypadkowego zwiększają wiarygodność ogłoszenia.",
+    "added_at": "2026-12-09",
+    "last_seen": "2026-12-09T04:31:04"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlY0k.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 300 9G-TRONIC AMG Line",
+    "price": 65999,
+    "year": 2019,
+    "mileage": 89900,
+    "power_hp": 245,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena jak na rocznik 2019 i wersję E 300 AMG Line",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Oferta dotyczy atrakcyjnie wyposażonego Mercedesa E 300 z 2019 roku z napędem 4MATIC. Niska cena w stosunku do rocznika i przebiegu wymaga jednak weryfikacji stanu technicznego oraz historii pojazdu.",
+    "added_at": "2026-12-09",
+    "last_seen": "2026-12-09T04:31:04"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Im0uo.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
+    "price": 69900,
+    "year": 2018,
+    "mileage": 175500,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Auto świeżo sprowadzone z zagranicy (Niemcy)"
+    ],
+    "summary": "Audi A6 Avant z 2018 roku z bogatym wyposażeniem i potwierdzonym przebiegiem w rozsądnej cenie. Oferta wymaga jednak weryfikacji stanu technicznego na miejscu ze względu na sprowadzenie auta z Niemiec i sprzedaż w oparciu o marżę.",
+    "added_at": "2026-12-09",
+    "last_seen": "2026-12-09T04:31:04"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6IlY6e.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa A 220 7G-DCT Progressive",
+    "price": 7720,
+    "year": 2019,
+    "mileage": 125885,
+    "power_hp": 190,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Podejrzanie niska cena w stosunku do rocznika i modelu",
+      "Brak jawnie podanego numeru VIN w ogłoszeniu",
+      "Samochód sprowadzony z Niemiec (brak polskiego salonu)"
+    ],
+    "summary": "Mercedes Klasa A 220 z 2019 roku z bogatym wyposażeniem i mocnym silnikiem 190 KM. Oferta budzi jednak podejrzenia ze względu na bardzo niską cenę w zestawieniu z rynkową wartością tego modelu.",
+    "added_at": "2026-12-09",
+    "last_seen": "2026-12-09T04:31:04"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-s60-t6-4x4-warszawa-zamiana-na-ciezarowy-nowa-cena-CID5-ID14z3ep.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 69000,
+    "year": 2019,
+    "mileage": 115000,
+    "power_hp": 320,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-09",
+    "last_seen": "2026-12-09T04:31:04"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlZOP.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Exclusive",
@@ -908,169 +1008,5 @@
     "summary": "BMW 530d xDrive M Sport z 2017 roku z przebiegiem ponad 250 tys. km oferuje bogate wyposażenie i bogatą historię serwisową z Holandii. Sprzedaż odbywa się na podstawie umowy kupna-sprzedaży lub faktury VAT marża.",
     "added_at": "2026-12-08",
     "last_seen": "2026-12-08T06:02:15"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlSDv.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4-Matic All-Terrain",
-    "price": 99999,
-    "year": 2017,
-    "mileage": 217000,
-    "power_hp": 195,
-    "score": 40,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wymieniona szyba czołowa po uderzeniu kamieniem",
-      "Felgi wymagają ewentualnej renowacji"
-    ],
-    "summary": "Mercedes E 220d All-Terrain pochodzi z polskiego salonu i od jednego użytkownika, posiada bogate wyposażenie oraz fakturę VAT 23%. Pojazd ma jednak wymienioną szybę czołową i felgi wymagające renowacji, dlatego warto dokładnie sprawdzić stan techniczny przed zakupem.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T04:04:45"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlTye.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TDI Quattro S tronic",
-    "price": 86900,
-    "year": 2018,
-    "mileage": 166000,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Audi Q5 z 2018 roku prezentuje się jako dobrze wyposażony i bezwypadkowy egzemplarz sprowadzony z zagranicy. Atutem jest bogate wyposażenie (m.in. virtual cockpit, reflektory LED) oraz fakt zarejestrowania w kraju.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T04:04:45"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlU0f.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
-    "price": 65900,
-    "year": 2018,
-    "mileage": 257499,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Sprowadzony z Niemiec (wymaga weryfikacji historii zagranicznej)"
-    ],
-    "summary": "Audi A6 Avant z 2018 roku z bogatym wyposażeniem, udokumentowaną historią serwisową w ASO oraz deklarowanym bezwypadkowym stanem. Atrakcyjna oferta dla poszukujących przestronnego i komfortowego kombi klasy premium.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T04:04:45"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlQMC.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TDI Quattro S tronic",
-    "price": 59500,
-    "year": 2015,
-    "mileage": 239757,
-    "power_hp": 190,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "brak numeru VIN w ogłoszeniu",
-      "auto sprowadzone ze Szwecji",
-      "brak pełnej faktury VAT 23%"
-    ],
-    "summary": "Audi Q5 z 2015 roku z silnikiem 2.0 TDI o mocy 190 KM wydaje się dobrze utrzymane i jest bezwypadkowe. Przed zakupem warto jednak zweryfikować historię pojazdu za pomocą numeru VIN oraz skontrolować stan techniczny na stacji diagnostycznej.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T04:04:45"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IjMBF.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 300 de 4Matic 9G-TRONIC Avantgarde",
-    "price": 9990,
-    "year": 2021,
-    "mileage": 119000,
-    "power_hp": 306,
-    "score": 70,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena w stosunku do rocznika i wyposażenia"
-    ],
-    "summary": "Mercedes E 300de oferuje bogate wyposażenie z pakietem AMG i napędem 4Matic oraz możliwość odliczenia VAT 23%. Należy jednak zachować ostrożność ze względu na bardzo niską cenę w ogłoszeniu, która może wymagać weryfikacji stanu technicznego i prawno-finansowego pojazdu.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T02:58:15"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlWtt.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TFSI Quattro S tronic",
-    "price": 69900,
-    "year": 2018,
-    "mileage": 251153,
-    "power_hp": 252,
-    "score": 32,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Umowa kupna-sprzedaży zamiast faktury VAT"
-    ],
-    "summary": "Audi Q5 z 2018 roku oferuje bogate wyposażenie, napęd Quattro oraz moc 252 KM, a sprzedający deklaruje bezwypadkowość i serwisowanie w ASO. Oferta sprzedawana jest na podstawie umowy kupna-sprzedaży od osoby prywatnej.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T02:58:15"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlTvs.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4-Matic All-Terrain",
-    "price": 79900,
-    "year": 2018,
-    "mileage": 254000,
-    "power_hp": 195,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Umowa kupna-sprzedaży zamiast faktury VAT"
-    ],
-    "summary": "Mercedes E 220d All-Terrain z polskiego salonu i z deklarowaną bezwypadkowością to rozsądna propozycja dla szukających komfortowego kombi z napędem 4x4. Pojazd sprzedawany jest na umowę kupna-sprzedaży, co wyklucza odliczenie VAT dla firm.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T02:58:15"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlUkW.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
-    "price": 99800,
-    "year": 2018,
-    "mileage": 134201,
-    "power_hp": 195,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-Marża zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Mercedes E 220d z polskiego salonu i z historią w ASO to interesująca propozycja dla poszukujących sedana z napędem 4-Matic. Sprzedaż na fakturę VAT-Marża może jednak utrudnić odliczenie podatku przez firmy.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T02:58:15"
   }
 ]
