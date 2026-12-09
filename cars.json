@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlZ5j.html",
+    "source": "otomoto",
+    "title": "Audi Q5 55 TFSI e Quattro S Line S tronic",
+    "price": 9690,
+    "year": 2020,
+    "mileage": 165262,
+    "power_hp": 367,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Błędna cena w nagłówku (9690 zł zamiast 96900 zł)",
+      "Pojazd sprowadzony z Niemiec",
+      "Brak bezpośredniej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Audi Q5 55 TFSI e z poliftową hybrydą plug-in o mocy 367 KM pochodzące z importu z Niemiec. Oferowane przez platformę Autohero z gwarancją i opcją zwrotu, lecz cena w nagłówku zawiera ewidentną pomyłkę.",
+    "added_at": "2026-12-09",
+    "last_seen": "2026-12-09T00:03:56"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlVJ1.html",
     "source": "otomoto",
     "title": "Audi Q5 40 TDI mHEV Quattro S Line S tronic",
@@ -930,48 +952,5 @@
     "summary": "Mercedes E 220d z polskiego salonu i z historią w ASO to interesująca propozycja dla poszukujących sedana z napędem 4-Matic. Sprzedaż na fakturę VAT-Marża może jednak utrudnić odliczenie podatku przez firmy.",
     "added_at": "2026-12-08",
     "last_seen": "2026-12-08T02:58:15"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gl-ID6IlTJ5.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GL",
-    "price": 89900,
-    "year": 2015,
-    "mileage": 298000,
-    "power_hp": 258,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT-marża",
-      "Wysoki przebieg (prawie 300 tys. km)"
-    ],
-    "summary": "Pojazd pochodzi z polskiego salonu, jest bezwypadkowy i bogato wyposażony, co stanowi duży atut. Przed zakupem należy jednak dokładnie zweryfikować stan techniczny zawieszenia i napędu ze względu na spory przebieg.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T23:08:37"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IlSmQ.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
-    "price": 65900,
-    "year": 2018,
-    "mileage": 197000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT-marża (brak pełnego VAT 23%)",
-      "Błędna data ostatniego serwisu w opisie (16 marca 2026 r.)",
-      "Rozbieżność rocznika (produkcja grudzień 2017 vs 2018 w tytule i parametrach)"
-    ],
-    "summary": "Atrakcyjnie wycenione Audi A6 C7 po liftingu w pakiecie S-Line z udokumentowaną historią serwisową ASO. Warto zweryfikować drobne niespójności w opisie dotyczące statusu rejestracji oraz daty ostatniego przeglądu.",
-    "added_at": "2026-12-07",
-    "last_seen": "2026-12-07T23:08:37"
   }
 ]
