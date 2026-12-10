@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Im3mL.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
+    "price": 49900,
+    "year": 2015,
+    "mileage": 208000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnej faktury VAT 23%",
+      "Auto świeżo sprowadzone"
+    ],
+    "summary": "Audi A6 Avant z 2015 roku jest oferowane na korzystnych warunkach finansowych z bogatym wyposażeniem. Sprzedaż odbywa się jednak na podstawie faktury VAT marża, a auto zostało niedawno sprowadzone do kraju.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T00:03:09"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Im4US.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI Quattro S tronic",
+    "price": 56999,
+    "year": 2016,
+    "mileage": 235000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A4 Avant z 2016 roku z silnikiem 2.0 TDI o mocy 190 KM i napędem Quattro prezentuje się jako bogato wyposażona i atrakcyjna oferta z gwarancją. Należy jednak pamiętać, że auto sprzedawane jest na fakturę VAT-marża oraz sprowadzono je z zagranicy, co wymaga dokładnego zweryfikowania historii pojazdu.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T00:03:09"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6Im3No.html",
     "source": "otomoto",
     "title": "Mercedes-Benz CLA 220 d AMG Line 8G-DCT",
@@ -1251,90 +1293,5 @@
     "summary": "Audi Q5 55 TFSI e z poliftową hybrydą plug-in o mocy 367 KM pochodzące z importu z Niemiec. Oferowane przez platformę Autohero z gwarancją i opcją zwrotu, lecz cena w nagłówku zawiera ewidentną pomyłkę.",
     "added_at": "2026-12-09",
     "last_seen": "2026-12-09T00:03:56"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlVJ1.html",
-    "source": "otomoto",
-    "title": "Audi Q5 40 TDI mHEV Quattro S Line S tronic",
-    "price": 0,
-    "year": 2024,
-    "mileage": 33000,
-    "power_hp": 204,
-    "score": 40,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cesja leasingu z podaną jedynie kwotą odstępnego (36 000 zł) zamiast pełnej ceny auta",
-      "Brak podanych szczegółów pozostałych rat leasingu oraz wykupu"
-    ],
-    "summary": "Ogłoszenie dotyczy cesji leasingu bogato wyposażonego Audi Q5 z polskiego salonu, na gwarancji fabrycznej. Podana niska cena to jedynie kwota odstępnego, a sprzedający nie sprecyzował wysokości i liczby pozostałych rat.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T23:01:31"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q8-ID6IlVIw.html",
-    "source": "otomoto",
-    "title": "Audi Q8 50 TDI mHEV Quattro Black Edition Tiptronic",
-    "price": 80000,
-    "year": 2023,
-    "mileage": 60000,
-    "power_hp": 286,
-    "score": 28,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena w tytule to tylko odstępne (całkowita cena to 280 000 zł)",
-      "Brak bezpośredniej wzmianki o wystawieniu faktury VAT 23%"
-    ],
-    "summary": "Podana w ogłoszeniu kwota 80 000 zł to jedynie odstępne leasingu, do którego należy doliczyć 200 000 zł pozostałych rat. Samochód pochodzi z polskiego salonu, jest bezwypadkowy i serwisowany w ASO.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T23:01:31"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc-60-ii-2-0-momentum-awd-116tys-km-CID5-ID1drnBj.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 82900,
-    "year": 2018,
-    "mileage": 116000,
-    "power_hp": 250,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na rocznik 2018 i napęd AWD",
-      "VIN sugeruje specyfikację rynku USA/Kanada mimo deklaracji o serwisie w ASO"
-    ],
-    "summary": "Oferta dotyczy bogato wyposażonego Volvo XC60 Momentum AWD w bardzo atrakcyjnej cenie, sprzedawanego prywatnie. Ze względu na format numeru VIN warto zweryfikować historię pod kątem importu ze Stanów Zjednoczonych.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T23:01:31"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlZ6N.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 300 de Avantgarde",
-    "price": 9390,
-    "year": 2020,
-    "mileage": 136057,
-    "power_hp": 306,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Zaniżona cena główna (9 390 zł to w rzeczywistości kwota wpłaty własnej, cena wynosi 93 900 zł)",
-      "Brak deklaracji o pełnej fakturze VAT 23%",
-      "Pojazd sprowadzony z zagranicy (Niemcy)"
-    ],
-    "summary": "Pojazd pochodzi z importu z Niemiec i jest oferowany przez sieć Autohero z deklaracją bezwypadkowości oraz gwarancją. W ogłoszeniu wprowadzono mylącą cenę główną odpowiadającą minimalnej wpłacie własnej zamiast pełnej kwocie 93 900 zł.",
-    "added_at": "2026-12-08",
-    "last_seen": "2026-12-08T23:01:31"
   }
 ]
