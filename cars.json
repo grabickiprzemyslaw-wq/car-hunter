@@ -1,5 +1,89 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Im10u.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5",
+    "price": 65900,
+    "year": 2017,
+    "mileage": 193000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "BMW Seria 5 z 2017 roku jest oferowane przez bezpośredniego importera z udokumentowanym przebiegiem i możliwością gwarancji technicznej. Pojazd sprzedawany jest na fakturę VAT-marża.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T09:13:01"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Im1aK.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d",
+    "price": 72900,
+    "year": 2019,
+    "mileage": 173000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Auto sprowadzone z zagranicy (brak polskiego salonu od nowości)"
+    ],
+    "summary": "BMW Seria 5 z 2019 roku z silnikiem 2.0d o mocy 190 KM oferowane jest w rozsądnej cenie z udokumentowanym przebiegiem 173 tys. km. Ogłoszenie wystawione jest na fakturę VAT-marża przez bezpośredniego importera.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T09:13:01"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Im5rE.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 3.0 TDI quattro S tronic",
+    "price": 60000,
+    "year": 2015,
+    "mileage": 286900,
+    "power_hp": 272,
+    "score": 8,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Do zrobienia kalibracja tylnego radarów",
+      "Brak numeru VIN w ogłoszeniu",
+      "Samochód sprowadzony z Niemiec od osoby prywatnej"
+    ],
+    "summary": "Audi A6 z mocnym silnikiem 3.0 TDI i bogatym wyposażeniem, sprzedawane przez osobę prywatną na umowę kupna-sprzedaży. Wymaga drobnych prac serwisowych, takich jak kalibracja tylnego radaru.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T09:13:01"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6Im2oi.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Avantgarde",
+    "price": 6220,
+    "year": 2020,
+    "mileage": 161904,
+    "power_hp": 194,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak jasnej informacji o pełnej fakturze VAT 23%",
+      "Pojazd sprowadzony z Niemiec"
+    ],
+    "summary": "Mercedes Klasy C z 2020 roku z przebiegiem ponad 161 tys. km oferowany jest przez salon Autohero. Samochód posiada bogate wyposażenie komfortowe i systemy wspomagania, jednak przed zakupem warto dokładnie zweryfikować jego stan techniczny i historię sprowadzenia z Niemiec.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T09:13:01"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6IjkrV.html",
     "source": "otomoto",
     "title": "Audi A4 Allroad 40 TDI Quattro S tronic",
