@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlVzY.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5",
+    "price": 45900,
+    "year": 2015,
+    "mileage": 259000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Używane BMW Seria 5 z 2015 roku z silnikiem diesla o mocy 190 KM oferowane jest przez komis samochodowy na zasadzie VAT marża. Samochód posiada bogate wyposażenie, w tym napęd xDrive oraz asystentów jazdy, jednak przed zakupem warto dokładnie zweryfikować jego stan techniczny i historię pojazdu.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T04:49:43"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6Im3SX.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 250 4Matic 7G-DCT AMG Line",
+    "price": 57999,
+    "year": 2015,
+    "mileage": 207000,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak numeru VIN w ogłoszeniu",
+      "sprzedaż na umowę lub brak pełnej faktury VAT 23%"
+    ],
+    "summary": "Mercedes CLA 250 w bogatej wersji AMG Line z napędem 4Matic prezentuje się atrakcyjnie, zwłaszcza przy zadeklarowanym bezwypadkowym stanie i serwisowaniu w ASO. Przed zakupem warto jednak dokładnie zweryfikować stan techniczny oraz historię pojazdu na podstawie udostępnionego przez sprzedawcę numeru VIN.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T04:49:43"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-xc60-2-0-d4-190-km-automat-salon-polska-ksenon-2-kpl-kol-CID5-ID1dxAIU.html?search_reason=search%7Cpromoted",
     "source": "olx",
     "title": "Powiadomienia",
@@ -1093,105 +1135,5 @@
     "summary": "Mercedes CLA 250 z 2017 roku prezentuje się atrakcyjnie wizualnie i oferuje bogate wyposażenie oraz mocny silnik. Auto jest świeżo sprowadzone ze Szwajcarii i opłacone, jednak przed zakupem warto dokładnie zweryfikować jego historię serwisową oraz stan techniczny.",
     "added_at": "2026-12-09",
     "last_seen": "2026-12-09T06:44:16"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IlX66.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
-    "price": 1250,
-    "year": 2022,
-    "mileage": 135600,
-    "power_hp": 204,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Atrakcyjna oferta Audi A4 Avant w bogatej wersji S-Line i z potwierdzoną historią serwisową w ASO. Pełna faktura VAT 23% oraz status samochodu bezwypadkowego zwiększają wiarygodność ogłoszenia.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T04:31:04"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlY0k.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 300 9G-TRONIC AMG Line",
-    "price": 65999,
-    "year": 2019,
-    "mileage": 89900,
-    "power_hp": 245,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na rocznik 2019 i wersję E 300 AMG Line",
-      "Brak jawnego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Oferta dotyczy atrakcyjnie wyposażonego Mercedesa E 300 z 2019 roku z napędem 4MATIC. Niska cena w stosunku do rocznika i przebiegu wymaga jednak weryfikacji stanu technicznego oraz historii pojazdu.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T04:31:04"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Im0uo.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
-    "price": 69900,
-    "year": 2018,
-    "mileage": 175500,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Auto świeżo sprowadzone z zagranicy (Niemcy)"
-    ],
-    "summary": "Audi A6 Avant z 2018 roku z bogatym wyposażeniem i potwierdzonym przebiegiem w rozsądnej cenie. Oferta wymaga jednak weryfikacji stanu technicznego na miejscu ze względu na sprowadzenie auta z Niemiec i sprzedaż w oparciu o marżę.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T04:31:04"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6IlY6e.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa A 220 7G-DCT Progressive",
-    "price": 7720,
-    "year": 2019,
-    "mileage": 125885,
-    "power_hp": 190,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Podejrzanie niska cena w stosunku do rocznika i modelu",
-      "Brak jawnie podanego numeru VIN w ogłoszeniu",
-      "Samochód sprowadzony z Niemiec (brak polskiego salonu)"
-    ],
-    "summary": "Mercedes Klasa A 220 z 2019 roku z bogatym wyposażeniem i mocnym silnikiem 190 KM. Oferta budzi jednak podejrzenia ze względu na bardzo niską cenę w zestawieniu z rynkową wartością tego modelu.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T04:31:04"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-s60-t6-4x4-warszawa-zamiana-na-ciezarowy-nowa-cena-CID5-ID14z3ep.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 69000,
-    "year": 2019,
-    "mileage": 115000,
-    "power_hp": 320,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T04:31:04"
   }
 ]
