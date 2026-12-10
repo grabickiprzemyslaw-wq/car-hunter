@@ -1,5 +1,85 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6Im7FD.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLE 300 d mHEV 4-Matic AMG Line",
+    "price": 55000,
+    "year": 2025,
+    "mileage": 28670,
+    "power_hp": 269,
+    "score": 38,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podana cena (55 000 zł) to jedynie kwota odstępnego za cesję leasingu, a nie całkowita cena auta"
+    ],
+    "summary": "Oferta dotyczy cesji leasingu z odstępnym 55 000 zł, wysokimi ratami i wykupem, a nie zakupu auta za podaną kwotę. Samochód pochodzi z polskiego salonu, jest bezwypadkowy i objęty przedłużoną gwarancją.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T21:14:58"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Im8RN.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 43 AMG 4Matic 9G-TRONIC",
+    "price": 99700,
+    "year": 2016,
+    "mileage": 135000,
+    "power_hp": 401,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena znacząco poniżej średniej rynkowej dla E43 AMG",
+      "Sprzedaż na fakturę VAT-marża"
+    ],
+    "summary": "Bogato wyposażony egzemplarz E43 AMG z deklarowaną historią serwisową w ASO oraz dołączoną gwarancją. Z uwagi na podejrzanie niską cenę jak na ten model, zalecana jest dokładna weryfikacja historii szkodowej i pochodzenia pojazdu.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T21:14:58"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Im8Cz.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d",
+    "price": 94900,
+    "year": 2020,
+    "mileage": 193000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż prywatna bez faktury VAT 23%",
+      "Pojazd świeżo sprowadzony z Niemiec na sprzedaż (anomalie w datach w opisie)"
+    ],
+    "summary": "Dobrze wyposażone BMW 520d Touring z deklarowaną historią serwisową ASO i aktywnym tempomatem. Przed zakupem warto zweryfikować niemiecką historię pojazdu oraz powód szybkiej odsprzedaży po sprowadzeniu.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T21:14:58"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Ima7I.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4Matic 9G-TRONIC Avantgarde",
+    "price": 15500,
+    "year": 2019,
+    "mileage": 206000,
+    "power_hp": 194,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T21:14:58"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Im5FT.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E",
@@ -862,68 +942,5 @@
     "summary": "Audi Q2 z mocnym silnikiem 2.0 TDI i napędem quattro oferuje dobre osiągi oraz bogate wyposażenie z 2017 roku. Przed zakupem warto jednak zweryfikować stan techniczny oraz historię pojazdu sprowadzonego z zagranicy.",
     "added_at": "2026-12-09",
     "last_seen": "2026-12-09T22:12:20"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Im2Zh.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI Quattro S tronic",
-    "price": 3000,
-    "year": 2018,
-    "mileage": 224095,
-    "power_hp": 190,
-    "score": 65,
-    "fv23": true,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Błędna cena główna w nagłówku (3 000 zł zamiast 69 900 zł)",
-      "Cena uzależniona od skorzystania z finansowania dealera (+3 000 zł przy gotówce)"
-    ],
-    "summary": "Bardzo bogato wyposażony egzemplarz z polskiej sieci dealerskiej (Audi Select :plus), regularnie serwisowany w ASO i z pełną fakturą VAT. Należy jednak uważać na sztuczkę cenową w ogłoszeniu oraz dopłatę 3000 zł przy zakupie za gotówkę.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T20:23:38"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Im4qp.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 530d Sport Line",
-    "price": 95900,
-    "year": 2017,
-    "mileage": 143000,
-    "power_hp": 265,
-    "score": 28,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT-marża",
-      "Sprzeczność w danych: pierwszy właściciel od nowości mimo sprowadzenia w 2023 roku"
-    ],
-    "summary": "Atrakcyjne BMW 530d z udokumentowanym serwisem w ASO i 3-miesięczną gwarancją w cenie. Przed zakupem zalecana jest weryfikacja zagranicznej historii pojazdu z uwagi na niedawny import.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T20:23:38"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Im4oB.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 40 TDI quattro S tronic S line",
-    "price": 89700,
-    "year": 2019,
-    "mileage": 208901,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT marża",
-      "Niespójność w opisie dotycząca sprzedawcy (ADAM 12 oraz UNIQE CARS)"
-    ],
-    "summary": "Pojazd pochodzi ze Szwajcarii, jest zarejestrowany w Polsce i deklarowany jako bezwypadkowy oraz serwisowany w ASO. Sprzedaż na fakturę VAT marża uniemożliwia pełne odliczenie podatku VAT przez przedsiębiorców.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T20:23:38"
   }
 ]
