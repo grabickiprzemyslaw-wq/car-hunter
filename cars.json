@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a8-ID6Im7Or.html",
+    "source": "otomoto",
+    "title": "Audi A8 3.0 TDI DPF clean quattro tiptronic",
+    "price": 79900,
+    "year": 2015,
+    "mileage": 291677,
+    "power_hp": 258,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A8 z 2015 roku jest zadbane, regularnie serwisowane w ASO i zarejestrowane w Polsce. Oferta wymaga jednak weryfikacji historii pojazdu ze względu na brak jawnego numeru VIN oraz sprzedaż w formule VAT marża.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T11:43:44"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Im6Jr.html",
+    "source": "otomoto",
+    "title": "Audi Q5 45 TFSI quattro S tronic",
+    "price": 75000,
+    "year": 2019,
+    "mileage": 215000,
+    "power_hp": 245,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T11:43:44"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Im10u.html",
     "source": "otomoto",
     "title": "BMW Seria 5",
