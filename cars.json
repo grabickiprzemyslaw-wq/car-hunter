@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2-0-d4-190-km-automat-salon-polska-ksenon-2-kpl-kol-CID5-ID1dxAIU.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 40000,
+    "year": 2015,
+    "mileage": 356000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "bardzo wysoki przebieg (356 000 km)"
+    ],
+    "summary": "Pojazd pochodzi z polskiego salonu i ma udokumentowaną wymianę rozrządu, co jest dużym plusem przy tej cenie. Z uwagi na wysoki przebieg przekraczający 350 tys. km konieczna jest wnikliwa weryfikacja stanu automatycznej skrzyni biegów oraz osprzętu silnika.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T02:56:11"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Im2e3.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant",
+    "price": 5990,
+    "year": 2019,
+    "mileage": 246074,
+    "power_hp": 190,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Błąd w cenie w nagłówku (5990 zł zamiast 59 900 zł)",
+      "Sprzedaż na fakturę VAT-marża",
+      "Spory przebieg (ponad 246 tys. km)"
+    ],
+    "summary": "Pojazd z polską rejestracją i bogatym wyposażeniem S line oferowany przez dealera, lecz sprzedawany na fakturę VAT-marża. Ze względu na przebieg rzędu 246 tys. km kluczowa będzie weryfikacja stanu technicznego oraz historii serwisowej skrzyni i silnika.",
+    "added_at": "2026-12-10",
+    "last_seen": "2026-12-10T02:56:11"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Im3mL.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
@@ -1151,147 +1193,5 @@
     "summary": "",
     "added_at": "2026-12-09",
     "last_seen": "2026-12-09T04:31:04"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlZOP.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Exclusive",
-    "price": 64900,
-    "year": 2019,
-    "mileage": 257000,
-    "power_hp": 194,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Mercedes C 220 d z 2019 roku po facelifcie sprowadzony z Belgii, z udokumentowanym przebiegiem i pełną historią serwisową w ASO. Oferta wydaje się bardzo atrakcyjna dzięki bogatemu wyposażeniu i fabrycznemu lakierowi.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T02:23:56"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6IlV08.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E",
-    "price": 62999,
-    "year": 2014,
-    "mileage": 167465,
-    "power_hp": 211,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Sprzedaż przez osobę prywatną bez pełnej faktury VAT 23%"
-    ],
-    "summary": "Mercedes E 250 Coupe z 2014 roku oferuje bogate wyposażenie oraz deklarowany bezwypadkowy stan i serwisowanie w ASO. Przed zakupem warto jednak zweryfikować historię pojazdu po numerze VIN oraz sprawdzić stan techniczny na stacji kontroli.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T02:23:56"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IlXjr.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLC 220 d 4-Matic",
-    "price": 89999,
-    "year": 2019,
-    "mileage": 198888,
-    "power_hp": 194,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Oferta od osoby prywatnej bez wzmianki o fakturze VAT",
-      "Brak widocznego numeru VIN w treści ogłoszenia"
-    ],
-    "summary": "Używany Mercedes-Benz GLC 220 d z 2019 roku z napędem 4MATIC i przebiegiem niespełna 200 tys. km wydaje się interesującą propozycją od osoby prywatnej. Pojazd ma potwierdzoną historię serwisową oraz deklarowany bezwypadkowy stan, co zwiększa jego atraktywność.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T02:23:56"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IlY6R.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 300 d 9G-TRONIC AMG Line",
-    "price": 8250,
-    "year": 2019,
-    "mileage": 153467,
-    "power_hp": 245,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak jasnej informacji o formie opodatkowania (faktura VAT 23% vs VAT marża)",
-      "Pojazd sprowadzony z Niemiec"
-    ],
-    "summary": "Mercedes klasy C z mocnym silnikiem diesla 300d i bogatym wyposażeniem AMG Line oferowany jest przez salon Autohero. Samochód posiada deklarowany bezwypadkowy stan oraz możliwość sprawdzenia przed zakupem.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T02:23:56"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6IkjkA.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa A 220 4-Matic AMG Line 7G-DCT",
-    "price": 94900,
-    "year": 2020,
-    "mileage": 106425,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnej faktury VAT 23%",
-      "Brak informacji o historii pojazdu z polskiego salonu lub ASO"
-    ],
-    "summary": "Mercedes-Benz Klasa A 220 4-Matic AMG Line z 2020 roku oferuje bardzo bogate wyposażenie oraz dynamiczny napęd. Oferta jest wystawiona na fakturę VAT-marża, co oznacza brak pełnego odliczenia podatku VAT dla firm.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T02:23:56"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlZtP.html",
-    "source": "otomoto",
-    "title": "Audi Q5 45 TFSI mHEV Quattro S Line S tronic",
-    "price": 42950,
-    "year": 2022,
-    "mileage": 66131,
-    "power_hp": 265,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T02:23:56"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IlZ5j.html",
-    "source": "otomoto",
-    "title": "Audi Q5 55 TFSI e Quattro S Line S tronic",
-    "price": 9690,
-    "year": 2020,
-    "mileage": 165262,
-    "power_hp": 367,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Błędna cena w nagłówku (9690 zł zamiast 96900 zł)",
-      "Pojazd sprowadzony z Niemiec",
-      "Brak bezpośredniej informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Audi Q5 55 TFSI e z poliftową hybrydą plug-in o mocy 367 KM pochodzące z importu z Niemiec. Oferowane przez platformę Autohero z gwarancją i opcją zwrotu, lecz cena w nagłówku zawiera ewidentną pomyłkę.",
-    "added_at": "2026-12-09",
-    "last_seen": "2026-12-09T00:03:56"
   }
 ]
