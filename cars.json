@@ -1,5 +1,190 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/bmw-530d-xdrive-m-pakiet-touring-2016-300km-wydech-kwasowka-CID5-ID1dv19X.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 54999,
+    "year": 2016,
+    "mileage": 301578,
+    "power_hp": 300,
+    "score": 80,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "BMW 530d xDrive z polskiego salonu z bogatym wyposażeniem M Pakiet i udokumentowanym serwisem. Atrakcyjna oferta z fakturą VAT i modyfikacjami zwiększającymi moc oraz wrażenia akustyczne.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T23:08:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6Ime73.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa A 35 AMG 4-Matic 7G-DCT",
+    "price": 49900,
+    "year": 2020,
+    "mileage": 20017,
+    "power_hp": 306,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Nietypowo niska cena jak na rocznik i przebieg",
+      "Kraj pochodzenia: Korea"
+    ],
+    "summary": "Oferta dotyczy sportowego Mercedesa A 35 AMG z 2020 roku o bardzo niskim przebiegu i bogatym wyposażeniu. Ze względu na wyjątkowo atrakcyjną cenę zaleca się szczegółową weryfikację historii pojazdu oraz stanu technicznego.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T23:08:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6Imc0D.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLE 350 d 4-Matic",
+    "price": 85999,
+    "year": 2016,
+    "mileage": 287497,
+    "power_hp": 258,
+    "score": 32,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o formie faktury (brak wzmianki o VAT 23%)"
+    ],
+    "summary": "Oferowany Mercedes-Benz GLE ma polskie pochodzenie, udokumentowaną historię i jest bezwypadkowy od pierwszego właściciela. Przebieg na poziomie blisko 288 tys. km jest dość wysoki, ale auto posiada bogate wyposażenie oraz pakiet AMG.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T23:08:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6ImcFH.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC AMG 63 S 4-Matic+",
+    "price": 83000,
+    "year": 2019,
+    "mileage": 38000,
+    "power_hp": 510,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Kraj pochodzenia Stany Zjednoczone",
+      "Podejrzanie niska cena jak na ten model i moc",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes GLC 63 S AMG z 2019 roku kusi mocą 510 KM oraz bardzo niskim przebiegiem za okazyjną cenę 83 000 zł. Jednak pochodzenie z USA oraz brak widocznego numeru VIN wymagają dokładnego sprawdzenia historii pojazdu przed zakupem.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T23:08:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6ImdNB.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLA 220 d 4Matic 8G-DCT",
+    "price": 99900,
+    "year": 2020,
+    "mileage": 104000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Mercedes GLA 220d z 2020 roku oferuje bogate wyposażenie, napęd 4Matic oraz udokumentowany przebieg 104 tys. km. Samochód jest zarejestrowany w Polsce i sprzedawany na podstawie faktury VAT-marża.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T23:08:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Imf6h.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D4 Geartronic Momentum",
+    "price": 65900,
+    "year": 2018,
+    "mileage": 219000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Volvo V90 z 2018 roku z przebiegiem 219 tys. km oferowane jest przez bezpośredniego importera z Niemiec z deklarowanym bezwypadkowym stanem. Pojazd posiada bogate wyposażenie oraz historię serwisową, jednak sprzedaż odbywa się na podstawie faktury VAT-marża.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T23:08:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6Imff2.html",
+    "source": "otomoto",
+    "title": "Jaguar XF 2.0 i4D AWD Portfolio",
+    "price": 65000,
+    "year": 2019,
+    "mileage": 156000,
+    "power_hp": 241,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Umowa kupna-sprzedaży od osoby prywatnej (brak pełnej faktury VAT 23%)"
+    ],
+    "summary": "Jaguar XF prezentuje się jako zadbany egzemplarz z polskiego salonu, bogatą wersją wyposażenia Portfolio oraz udokumentowanym serwisem. Atrakcyjna cena w połączeniu z informacjami o niedawnej wymianie rozrządu czyni ofertę wartą uwagi, choć wymaga standardowej weryfikacji stanu technicznego.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T23:08:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImeYD.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI Quattro S tronic",
+    "price": 5990,
+    "year": 2016,
+    "mileage": 242023,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Wysoki przebieg (ponad 240 tys. km)"
+    ],
+    "summary": "Audi A4 Avant z bogatym wyposażeniem (m.in. nagłośnienie Bang & Olufsen, napęd Quattro) oferowane przez autoryzowanego dealera. Oferta wymaga weryfikacji historii pojazdu ze względu na zagraniczne pochodzenie (Niemcy) i fakturę VAT marża.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T23:08:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImdxQ.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI S tronic",
+    "price": 73900,
+    "year": 2018,
+    "mileage": 210143,
+    "power_hp": 204,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Import z Danii",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A6 Avant z 2018 roku oferowane jest w rozsądnej cenie z przebiegiem ponad 210 tys. km. Pojazd sprzedawany jest na podstawie faktury VAT marża z możliwością finansowania.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T23:08:16"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImcJu.html",
     "source": "otomoto",
     "title": "Audi Q7 3.0 TFSI Quattro Tiptronic",
@@ -940,85 +1125,5 @@
     "summary": "",
     "added_at": "2026-12-10",
     "last_seen": "2026-12-10T23:20:35"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6Im7FD.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLE 300 d mHEV 4-Matic AMG Line",
-    "price": 55000,
-    "year": 2025,
-    "mileage": 28670,
-    "power_hp": 269,
-    "score": 38,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podana cena (55 000 zł) to jedynie kwota odstępnego za cesję leasingu, a nie całkowita cena auta"
-    ],
-    "summary": "Oferta dotyczy cesji leasingu z odstępnym 55 000 zł, wysokimi ratami i wykupem, a nie zakupu auta za podaną kwotę. Samochód pochodzi z polskiego salonu, jest bezwypadkowy i objęty przedłużoną gwarancją.",
-    "added_at": "2026-12-10",
-    "last_seen": "2026-12-10T21:14:58"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Im8RN.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 43 AMG 4Matic 9G-TRONIC",
-    "price": 99700,
-    "year": 2016,
-    "mileage": 135000,
-    "power_hp": 401,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena znacząco poniżej średniej rynkowej dla E43 AMG",
-      "Sprzedaż na fakturę VAT-marża"
-    ],
-    "summary": "Bogato wyposażony egzemplarz E43 AMG z deklarowaną historią serwisową w ASO oraz dołączoną gwarancją. Z uwagi na podejrzanie niską cenę jak na ten model, zalecana jest dokładna weryfikacja historii szkodowej i pochodzenia pojazdu.",
-    "added_at": "2026-12-10",
-    "last_seen": "2026-12-10T21:14:58"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Im8Cz.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d",
-    "price": 94900,
-    "year": 2020,
-    "mileage": 193000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż prywatna bez faktury VAT 23%",
-      "Pojazd świeżo sprowadzony z Niemiec na sprzedaż (anomalie w datach w opisie)"
-    ],
-    "summary": "Dobrze wyposażone BMW 520d Touring z deklarowaną historią serwisową ASO i aktywnym tempomatem. Przed zakupem warto zweryfikować niemiecką historię pojazdu oraz powód szybkiej odsprzedaży po sprowadzeniu.",
-    "added_at": "2026-12-10",
-    "last_seen": "2026-12-10T21:14:58"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Ima7I.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4Matic 9G-TRONIC Avantgarde",
-    "price": 15500,
-    "year": 2019,
-    "mileage": 206000,
-    "power_hp": 194,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-10",
-    "last_seen": "2026-12-10T21:14:58"
   }
 ]
