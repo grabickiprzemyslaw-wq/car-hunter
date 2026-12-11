@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Imf2b.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TFSI quattro tiptronic",
+    "price": 900,
+    "year": 2014,
+    "mileage": 180000,
+    "power_hp": 225,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Błędna cena w nagłówku ogłoszenia (900 zł zamiast 53 900 zł)",
+      "Samochód sprowadzony ze Szwajcarii, jeszcze niezarejestrowany w Polsce"
+    ],
+    "summary": "Dobrze wyposażone Audi Q5 z deklarowaną bezwypadkowością i pełną historią serwisową w ASO. Przed zakupem warto zweryfikować dokumentację celno-skarbową oraz stan techniczny silnika 2.0 TFSI.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T19:19:31"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkCZx.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TDI mHEV S tronic",
