@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6Ikkju.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 220 d 4Matic 9G-TRONIC AMG Line",
+    "price": 99999,
+    "year": 2021,
+    "mileage": 164000,
+    "power_hp": 194,
+    "score": 40,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Samochód sprowadzony z Niemiec",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes GLC z 2021 roku oferuje bogate wyposażenie AMG Line, napęd 4Matic oraz pełną fakturę VAT 23%. Sprzedający wyraża zgodę na sprawdzenie auta w ASO lub na stacji diagnostycznej.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T05:38:35"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6Im9ZQ.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 2.0 TDI Sport",
+    "price": 65000,
+    "year": 2018,
+    "mileage": 192000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A5 z polskiego salonu, serwisowane w ASO i deklarowane jako bezwypadkowe. Oferta wymaga jednak weryfikacji stanu technicznego oraz braku pełnej faktury VAT 23%.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T05:38:35"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImagC.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
+    "price": 85000,
+    "year": 2016,
+    "mileage": 173000,
+    "power_hp": 195,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Sprzedaż przez osobę prywatną bez wzmianki o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Mercedes E 220 d z 2016 roku z polskiego salonu, oferowany przez osobę prywatną w rozsądnej cenie. Pojazd ma bogate wyposażenie, napęd 4x4 oraz deklarowany bezwypadkowy stan.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T05:38:35"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-xc60-2014r-lift-2-4-215ps-zadbanyegzemplarz-CID5-ID1dzexp.html?search_reason=search%7Corganic",
     "source": "olx",
     "title": "Powiadomienia",
@@ -912,47 +975,5 @@
     "summary": "",
     "added_at": "2026-12-10",
     "last_seen": "2026-12-10T06:48:30"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlVzY.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5",
-    "price": 45900,
-    "year": 2015,
-    "mileage": 259000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak jawnego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Używane BMW Seria 5 z 2015 roku z silnikiem diesla o mocy 190 KM oferowane jest przez komis samochodowy na zasadzie VAT marża. Samochód posiada bogate wyposażenie, w tym napęd xDrive oraz asystentów jazdy, jednak przed zakupem warto dokładnie zweryfikować jego stan techniczny i historię pojazdu.",
-    "added_at": "2026-12-10",
-    "last_seen": "2026-12-10T04:49:43"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6Im3SX.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz CLA 250 4Matic 7G-DCT AMG Line",
-    "price": 57999,
-    "year": 2015,
-    "mileage": 207000,
-    "power_hp": 211,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "brak numeru VIN w ogłoszeniu",
-      "sprzedaż na umowę lub brak pełnej faktury VAT 23%"
-    ],
-    "summary": "Mercedes CLA 250 w bogatej wersji AMG Line z napędem 4Matic prezentuje się atrakcyjnie, zwłaszcza przy zadeklarowanym bezwypadkowym stanie i serwisowaniu w ASO. Przed zakupem warto jednak dokładnie zweryfikować stan techniczny oraz historię pojazdu na podstawie udostępnionego przez sprzedawcę numeru VIN.",
-    "added_at": "2026-12-10",
-    "last_seen": "2026-12-10T04:49:43"
   }
 ]
