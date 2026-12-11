@@ -1,5 +1,89 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImbBX.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C",
+    "price": 99900,
+    "year": 2023,
+    "mileage": 149558,
+    "power_hp": 190,
+    "score": 30,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Wysoki przebieg (blisko 150 tys. km w rok-dwa)",
+      "Pochodzenie z Francji"
+    ],
+    "summary": "Mercedes Klasa C z rocznika 2023 z silnikiem diesla i pełną fakturą VAT 23%. Pojazd ma jednak stosunkowo wysoki przebieg jak na swój wiek oraz pochodzi z Francji.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T11:34:38"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-sq5-ID6Ima3R.html",
+    "source": "otomoto",
+    "title": "Audi SQ5",
+    "price": 77000,
+    "year": 2016,
+    "mileage": 199682,
+    "power_hp": 326,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak numeru VIN w ogłoszeniu",
+      "oferta od osoby prywatnej bez pełnej faktury VAT 23%"
+    ],
+    "summary": "Audi SQ5 z 2016 roku z mocnym silnikiem diesla 3.0 TDI o mocy 326 KM. Samochód sprowadzony z Niemiec, oferowany przez osobę prywatną jako bezwypadkowy.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T11:34:38"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-seria-5-520d-xdrive-m-pakiet-komforty-head-up-harman-kardon-dociagi-stan-bdb-CID5-ID1d9n3F.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 89900,
+    "year": 2018,
+    "mileage": 153000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Ogłoszenie wystawione przez osobę prywatną (brak faktury VAT 23%)",
+      "Import z Niemiec"
+    ],
+    "summary": "BMW Seria 5 z 2018 roku prezentuje się jako bogato wyposażony egzemplarz z pełną historią serwisową. Oferta od osoby prywatnej z umową kupna-sprzedaży w dobrej specyfikacji z M Pakietem i nagłośnieniem Harman/Kardon.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T11:34:38"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v40-2-0-d4-190km-alum-skora-navi-full-CID5-ID1dG4KP.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 32500,
+    "year": 2014,
+    "mileage": 201213,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnej faktury 23%",
+      "Auto sprowadzone z zagranicy (Holandia)"
+    ],
+    "summary": "Volvo V40 z silnikiem 2.0 D4 o mocy 190 KM z 2014 roku oferowane jest w atrakcyjnej cenie 32 500 zł z bogatym wyposażeniem. Sprzedawca wystawia fakturę VAT-marża, a samochód został sprowadzony z Holandii i jest gotowy do rejestracji.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T11:34:38"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-xc60-t5-250-km-benzyna-CID5-ID1d40SG.html?search_reason=search%7Cpromoted",
     "source": "olx",
     "title": "Powiadomienia",
