@@ -1,5 +1,155 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImbVW.html",
+    "source": "otomoto",
+    "title": "Volvo V90",
+    "price": 96700,
+    "year": 2020,
+    "mileage": 154671,
+    "power_hp": 390,
+    "score": 50,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżność roku produkcji: w parametrach 2020, w opisie produkcja 2019",
+      "Błędny typ nadwozia wpisany w ogłoszeniu (SUV zamiast kombi)",
+      "Sprzeczne informacje o klimatyzacji (dwustrefowa vs czterostrefowa)"
+    ],
+    "summary": "Bogato wyposażona wersja hybrydowa T8 Inscription z polskiego salonu i z historią w ASO. Przed zakupem warto zweryfikować faktyczną formę sprzedaży oraz rozbieżności w specyfikacji rocznika.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T13:34:00"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6Imd8P.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C",
+    "price": 93900,
+    "year": 2017,
+    "mileage": 170000,
+    "power_hp": 380,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena znacząco poniżej średniej rynkowej dla C43 AMG",
+      "Brak informacji o fakturze VAT 23%",
+      "Błędnie oznaczony typ nadwozia (kompakt zamiast kombi)"
+    ],
+    "summary": "Atrakcyjnie wyceniony Mercedes C43 AMG z bogatym wyposażeniem i historią serwisową w ASO. Ze względu na cenę znacznie poniżej rynku warto dokładnie zweryfikować historię szkodową oraz stan techniczny.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T13:34:00"
+  },
+  {
+    "url": "https://vehis.pl/wyszukaj/oferta/toyota/yaris/2f9513c4-3e11-460c-aace-5d8c2b0f9866",
+    "source": "Vehis",
+    "title": "TOYOTA Yaris Yaris Hybrid 1.5 Comfort",
+    "price": 90000,
+    "year": 2022,
+    "mileage": 111512,
+    "power_hp": 116,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Ewidentny błąd w parametrach ogłoszenia (512 KM zamiast 116 KM)",
+      "Bardzo wysoki przebieg jak na rocznik 2022 (ponad 111 tys. km)"
+    ],
+    "summary": "Pojazd to standardowa hybrydowa Toyota Yaris o mocy 116 KM, obarczona rażącym błędem mocy w nagłówku oferty. Z uwagi na intensywną eksploatację flotową (ponad 111 tys. km w krótkim czasie) kluczowe jest sprawdzenie historii serwisowej.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T13:34:00"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImbDa.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
+    "price": 54800,
+    "year": 2016,
+    "mileage": 258689,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak widocznego numeru VIN w treści",
+      "brak informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Samochód sprowadzony z Belgii z udokumentowanym przebiegiem i regularnym serwisem w ASO. Oferuje bogate wyposażenie, w tym adaptacyjny tempomat i pakiet S-Line, jednak wymaga weryfikacji formy sprzedaży oraz dokładnej historii po numerze VIN.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T13:34:00"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Im9wf.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5",
+    "price": 79900,
+    "year": 2019,
+    "mileage": 189000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża",
+      "Prawdopodobnie błędnie zaznaczone bogate opcje wyposażenia (np. masaże z tyłu)"
+    ],
+    "summary": "BMW Seria 5 Touring z 2-litrowym dieslem, serwisowane w ASO i deklarowane jako bezwypadkowe. Sprzedaż odbywa się na fakturę VAT marża, co wyklucza pełne odliczenie podatku VAT.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T13:34:00"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6ImbHu.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback",
+    "price": 99700,
+    "year": 2019,
+    "mileage": 160646,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża",
+      "Brak bezpośrednio podanego numeru VIN w treści"
+    ],
+    "summary": "Samochód z bogatym wyposażeniem (Bang&Olufsen, Matrix LED, napęd Quattro), zarejestrowany w Polsce i z deklarowaną bezwypadkowością. Oferta pochodzi od komisu (VAT marża), dlatego warto zweryfikować historię serwisową i pochodzenie auta przed zakupem.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T13:34:00"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImbNo.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4Matic 9G-TRONIC AMG Line",
+    "price": 89910,
+    "year": 2019,
+    "mileage": 180420,
+    "power_hp": 194,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT Marża zamiast pełnej faktury VAT 23%",
+      "Rozbieżność: w tytule AMG Line, w specyfikacji pakiet Avantgarde",
+      "Podana cena obowiązuje wyłącznie przy finansowaniu wewnętrznym dealera"
+    ],
+    "summary": "Pojazd pochodzi z polskiego salonu, jest bezwypadkowy i oferowany przez autoryzowanego dealera z historią ASO. Warto jednak zweryfikować faktyczną linię stylistyczną (Avantgarde vs AMG Line) oraz warunki cenowe przy płatności gotówką.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T13:34:00"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImbBX.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C",
@@ -995,44 +1145,5 @@
     "summary": "BMW 520d z 2018 roku z przebiegiem 254 tys. km pochodzi z Niemiec i posiada serwis ASO. Oferta od osoby prywatnej w cenie 78 000 zł.",
     "added_at": "2026-12-10",
     "last_seen": "2026-12-10T13:46:20"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a8-ID6Im7Or.html",
-    "source": "otomoto",
-    "title": "Audi A8 3.0 TDI DPF clean quattro tiptronic",
-    "price": 79900,
-    "year": 2015,
-    "mileage": 291677,
-    "power_hp": 258,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak widocznego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A8 z 2015 roku jest zadbane, regularnie serwisowane w ASO i zarejestrowane w Polsce. Oferta wymaga jednak weryfikacji historii pojazdu ze względu na brak jawnego numeru VIN oraz sprzedaż w formule VAT marża.",
-    "added_at": "2026-12-10",
-    "last_seen": "2026-12-10T11:43:44"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Im6Jr.html",
-    "source": "otomoto",
-    "title": "Audi Q5 45 TFSI quattro S tronic",
-    "price": 75000,
-    "year": 2019,
-    "mileage": 215000,
-    "power_hp": 245,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-10",
-    "last_seen": "2026-12-10T11:43:44"
   }
 ]
