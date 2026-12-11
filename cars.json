@@ -1,5 +1,86 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Imaid.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d",
+    "price": 79800,
+    "year": 2017,
+    "mileage": 186000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżności między opisem a parametrami (kolor i rodzaj tapicerki)",
+      "Pojazd sprowadzony z Belgii"
+    ],
+    "summary": "Pojazd pochodzi od osoby prywatnej i posiada deklarowaną historię serwisową w ASO wraz ze świeżym serwisem olejowym skrzyni. Warto sprawdzić zagraniczną historię pojazdu z Belgii oraz wyjaśnić niespójności w parametrach wyposażenia.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T01:33:29"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-sprinter-ID6Im8SW.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Sprinter",
+    "price": 99900,
+    "year": 2020,
+    "mileage": 395000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnej faktury VAT 23%",
+      "Wysoki przebieg (395 000 km) w intensywnej eksploatacji jako laweta"
+    ],
+    "summary": "Pojazd z poszukiwanym silnikiem 3.0 V6 przystosowany do pracy jako autolaweta, regularnie serwisowany w ASO. Ze względu na charakter pracy i wysoki przebieg kluczowa będzie weryfikacja stanu ramy oraz układu napędowego.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T01:33:29"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6Im9zs.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLA 250 4Matic 7G-DCT AMG Line",
+    "price": 59900,
+    "year": 2014,
+    "mileage": 175000,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Oferta powrotu na kołach z tymczasowymi tablicami sugeruje świeży import",
+      "Brak sprecyzowanej formy sprzedaży (prawdopodobnie faktura VAT-marża)"
+    ],
+    "summary": "Bogato wyposażony egzemplarz w pakiecie AMG Line z napędem 4MATIC i deklarowaną historią serwisową ASO. Przed zakupem warto zweryfikować historię sprowadzenia pojazdu oraz stan skrzyni 7G-DCT przy tym przebiegu.",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T01:33:29"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-s3-ID6Im9Ez.html",
+    "source": "otomoto",
+    "title": "Audi S3 2.0 TFSI Quattro S tronic",
+    "price": 74999,
+    "year": 2016,
+    "mileage": 204000,
+    "power_hp": 300,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-11",
+    "last_seen": "2026-12-11T01:33:29"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImamE.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 2.0 TFSI Quattro Sport S tronic",
@@ -893,47 +974,5 @@
     "summary": "Pojazd z polską rejestracją i bogatym wyposażeniem S line oferowany przez dealera, lecz sprzedawany na fakturę VAT-marża. Ze względu na przebieg rzędu 246 tys. km kluczowa będzie weryfikacja stanu technicznego oraz historii serwisowej skrzyni i silnika.",
     "added_at": "2026-12-10",
     "last_seen": "2026-12-10T02:56:11"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Im3mL.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
-    "price": 49900,
-    "year": 2015,
-    "mileage": 208000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnej faktury VAT 23%",
-      "Auto świeżo sprowadzone"
-    ],
-    "summary": "Audi A6 Avant z 2015 roku jest oferowane na korzystnych warunkach finansowych z bogatym wyposażeniem. Sprzedaż odbywa się jednak na podstawie faktury VAT marża, a auto zostało niedawno sprowadzone do kraju.",
-    "added_at": "2026-12-10",
-    "last_seen": "2026-12-10T00:03:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Im4US.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI Quattro S tronic",
-    "price": 56999,
-    "year": 2016,
-    "mileage": 235000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A4 Avant z 2016 roku z silnikiem 2.0 TDI o mocy 190 KM i napędem Quattro prezentuje się jako bogato wyposażona i atrakcyjna oferta z gwarancją. Należy jednak pamiętać, że auto sprzedawane jest na fakturę VAT-marża oraz sprowadzono je z zagranicy, co wymaga dokładnego zweryfikowania historii pojazdu.",
-    "added_at": "2026-12-10",
-    "last_seen": "2026-12-10T00:03:09"
   }
 ]
