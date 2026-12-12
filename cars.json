@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImeqU.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC AMG Line",
+    "price": 72900,
+    "year": 2018,
+    "mileage": 239000,
+    "power_hp": 194,
+    "score": 40,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o rodzaju wystawianego dokumentu sprzedaży (faktura VAT-marża lub brak VAT 23%)",
+      "Samochód sprowadzony z zagranicy (Niemcy) przez handlarza"
+    ],
+    "summary": "Mercedes E 220d w bogatej wersji AMG Line z 2018 roku prezentuje się atrakcyjnie dzięki pełnej historii serwisowej w ASO oraz deklarowanemu bezwypadkowemu stanówi. Warto jednak zweryfikować dokument sprzedaży oraz stan techniczny przed sfinalizowaniem zakupu sprowadzonego auta.",
+    "added_at": "2026-12-12",
+    "last_seen": "2026-12-12T05:23:32"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-r-design-4x4-automat-CID5-ID1dGLqL.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 79500,
+    "year": 2017,
+    "mileage": 254000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak pełnej faktury VAT 23% (sprzedaż prywatna)",
+      "kraj pochodzenia Austria (potencjalny import)"
+    ],
+    "summary": "Volvo XC60 z 2017 roku oferuje bogate wyposażenie R-Design oraz potwierdzoną historię serwisową w ASO. Oferta od osoby prywatnej z możliwością finansowania i gotowym autem do rejestracji.",
+    "added_at": "2026-12-12",
+    "last_seen": "2026-12-12T05:23:32"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a3-sportback-ID6ImcJ5.html",
     "source": "otomoto",
     "title": "Audi A3 Sportback 40 TFSIe S tronic",
@@ -1131,27 +1173,5 @@
     "summary": "Mercedes E 220 d z 2016 roku z polskiego salonu, oferowany przez osobę prywatną w rozsądnej cenie. Pojazd ma bogate wyposażenie, napęd 4x4 oraz deklarowany bezwypadkowy stan.",
     "added_at": "2026-12-11",
     "last_seen": "2026-12-11T05:38:35"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2014r-lift-2-4-215ps-zadbanyegzemplarz-CID5-ID1dzexp.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 36900,
-    "year": 2014,
-    "mileage": 377000,
-    "power_hp": 215,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Bardzo wysoki przebieg (377 000 km)",
-      "Niespójność przebiegu w treści (377 tys. vs 375 tys. km)",
-      "Sprzedawca prywatny oferujący zwolnienie z PCC i zamianę (prawdopodobnie handlarz)"
-    ],
-    "summary": "Pojazd pochodzi z polskiego salonu i jest napędzany trwałym silnikiem 2.4 D5, jednak ze względu na przebieg blisko 380 tys. km wymaga drobiazgowej weryfikacji osprzętu i skrzyni. Forma sprzedaży sugeruje nieujawnionego pośrednika lub fakturę marżę zamiast bezpośredniej sprzedaży prywatnej.",
-    "added_at": "2026-12-11",
-    "last_seen": "2026-12-11T03:39:06"
   }
 ]
