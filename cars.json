@@ -1,5 +1,64 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc-60-2015-d5-220-km-CID5-ID1beY6w.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 47900,
+    "year": 2015,
+    "mileage": 278000,
+    "power_hp": 220,
+    "score": 32,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak pełnej faktury VAT 23%"
+    ],
+    "summary": "Volvo XC60 z polskiego salonu od drugiego właściciela, w posiadaniu od 6 lat. Auto w dobrym stanie technicznym po przeglądzie i bez konieczności wkładu finansowego.",
+    "added_at": "2026-12-12",
+    "last_seen": "2026-12-12T22:17:15"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-s90-t6-polestar-awd-CID5-ID1dHyMt.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 81000,
+    "year": 2017,
+    "mileage": 92000,
+    "power_hp": 327,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak informacji o pełnej fakturze VAT 23% (oferta od osoby prywatnej)",
+      "Brak informacji o pochodzeniu z polskiego salonu lub historii ASO"
+    ],
+    "summary": "Volvo S90 T6 Polestar z 2017 roku prezentuje się jako zadbany egzemplarz od osoby prywatnej z bogatym wyposażeniem. Przed zakupem warto jednak zweryfikować stan techniczny oraz historię pojazdu na podstawie podanego numeru VIN.",
+    "added_at": "2026-12-12",
+    "last_seen": "2026-12-12T22:17:15"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gl-ID6ImgYG.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GL 500 4Matic (BlueEFFICIENCY) 7G-TRONIC",
+    "price": 87700,
+    "year": 2014,
+    "mileage": 177757,
+    "power_hp": 435,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-12",
+    "last_seen": "2026-12-12T22:17:15"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Imi8x.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 2.0 TDI S tronic quattro sport",
@@ -1036,48 +1095,5 @@
     "summary": "Audi A6 Avant z 2018 roku oferowane jest w rozsądnej cenie z przebiegiem ponad 210 tys. km. Pojazd sprzedawany jest na podstawie faktury VAT marża z możliwością finansowania.",
     "added_at": "2026-12-11",
     "last_seen": "2026-12-11T23:08:16"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImcJu.html",
-    "source": "otomoto",
-    "title": "Audi Q7 3.0 TFSI Quattro Tiptronic",
-    "price": 88999,
-    "year": 2018,
-    "mileage": 240000,
-    "power_hp": 333,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Pochodzenie ze Stanów Zjednoczonych (import z USA)",
-      "Poważny remont silnika przy przebiegu 240 000 km",
-      "Brak faktury VAT 23% (sprzedaż od osoby prywatnej)"
-    ],
-    "summary": "Pojazd pochodzi z rynku amerykańskiego i ma spory przebieg, jednak przeszedł już kosztowny, kompleksowy serwis silnika oraz rozrządu. Przed zakupem kluczowa jest weryfikacja historii w Carfax pod kątem ewentualnych uszkodzeń przed sprowadzeniem.",
-    "added_at": "2026-12-11",
-    "last_seen": "2026-12-11T21:07:34"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-b-ID6ImeeJ.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa B 220 d 4-Matic Progressive 8G-DCT",
-    "price": 85900,
-    "year": 2023,
-    "mileage": 132000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzeczność w rodzaju napędu: 4-Matic w tytule vs napęd na przód w parametrach",
-      "Brak jednoznacznego potwierdzenia wystawienia faktury VAT 23% przez osobę prywatną"
-    ],
-    "summary": "Samochód z polskiego salonu ze szczegółowo rozpisaną historią serwisową i bogatym wyposażeniem. Przed zakupem należy zweryfikować faktyczny rodzaj napędu oraz formę dokumentu sprzedaży.",
-    "added_at": "2026-12-11",
-    "last_seen": "2026-12-11T21:07:34"
   }
 ]
