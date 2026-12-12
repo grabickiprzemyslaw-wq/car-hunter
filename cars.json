@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Imi8x.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI S tronic quattro sport",
+    "price": 71500,
+    "year": 2017,
+    "mileage": 199800,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "bardzo lakoniczny opis bez historii serwisowej",
+      "auto sprowadzone z Niemiec"
+    ],
+    "summary": "Pojazd pochodzi z importu z Niemiec i oferuje bogate wyposażenie z napędem quattro oraz asystentami jazdy. Ze względu na brak szczegółów serwisowych w opisie osoby prywatnej, zalecana jest dokładna weryfikacja historii i stanu technicznego.",
+    "added_at": "2026-12-12",
+    "last_seen": "2026-12-12T21:00:51"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImgXZ.html",
     "source": "otomoto",
     "title": "Volvo V90",
@@ -1058,26 +1079,5 @@
     "summary": "Samochód z polskiego salonu ze szczegółowo rozpisaną historią serwisową i bogatym wyposażeniem. Przed zakupem należy zweryfikować faktyczny rodzaj napędu oraz formę dokumentu sprzedaży.",
     "added_at": "2026-12-11",
     "last_seen": "2026-12-11T21:07:34"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Imf2b.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TFSI quattro tiptronic",
-    "price": 900,
-    "year": 2014,
-    "mileage": 180000,
-    "power_hp": 225,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Błędna cena w nagłówku ogłoszenia (900 zł zamiast 53 900 zł)",
-      "Samochód sprowadzony ze Szwajcarii, jeszcze niezarejestrowany w Polsce"
-    ],
-    "summary": "Dobrze wyposażone Audi Q5 z deklarowaną bezwypadkowością i pełną historią serwisową w ASO. Przed zakupem warto zweryfikować dokumentację celno-skarbową oraz stan techniczny silnika 2.0 TFSI.",
-    "added_at": "2026-12-11",
-    "last_seen": "2026-12-11T19:19:31"
   }
 ]
