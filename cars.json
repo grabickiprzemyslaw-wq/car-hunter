@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImkrP.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC",
+    "price": 88900,
+    "year": 2018,
+    "mileage": 178000,
+    "power_hp": 195,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak numeru VIN w treści ogłoszenia",
+      "Brak potwierdzenia pełnej faktury VAT 23% (prawdopodobnie faktura VAT-marża)",
+      "Błąd w dacie ostatniego serwisu w treści ogłoszenia (podano 04/2026r)"
+    ],
+    "summary": "Bogato wyposażone kombi w pakiecie AMG z deklarowanym fabrycznym lakierem i regularną historią serwisową w ASO. Przed zakupem warto zweryfikować historię w bazie Mercedesa po numerze VIN oraz potwierdzić formę sprzedaży.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T19:08:05"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImkFB.html",
     "source": "otomoto",
     "title": "Mercedes-Benz CLA AMG 45 4Matic AMG Speedshift DCT 7G",
@@ -353,64 +375,5 @@
     "summary": "Pojazd pochodzi z importu z Niemiec i oferuje bogate wyposażenie z napędem quattro oraz asystentami jazdy. Ze względu na brak szczegółów serwisowych w opisie osoby prywatnej, zalecana jest dokładna weryfikacja historii i stanu technicznego.",
     "added_at": "2026-12-12",
     "last_seen": "2026-12-12T21:00:51"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImgXZ.html",
-    "source": "otomoto",
-    "title": "Volvo V90",
-    "price": 94000,
-    "year": 2019,
-    "mileage": 101000,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "bardzo lakoniczny opis pojazdu"
-    ],
-    "summary": "Pojazd pochodzi z polskiego salonu od pierwszego właściciela i posiada napęd na cztery koła oraz optymalizację Polestar. Ze względu na oszczędny opis konieczna jest weryfikacja historii serwisowej i stanu faktycznego na miejscu.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T19:07:19"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6Imh4T.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa A 220 7G-DCT AMG Line",
-    "price": 74444,
-    "year": 2019,
-    "mileage": 153000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "faktura VAT marża zamiast VAT 23%",
-      "sprzedawca oznaczony jako osoba prywatna, mimo że to firma wystawiająca fakturę"
-    ],
-    "summary": "Bogato wyposażony egzemplarz w pakiecie AMG Line z historią serwisowania w ASO i deklarowaną bezwypadkowością. Samochód pochodzi z importu z Niemiec i jest sprzedawany na fakturę VAT marża, co wyklucza pełne odliczenie podatku.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T19:07:19"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-s3-ID6Imhcr.html",
-    "source": "otomoto",
-    "title": "Audi S3 S tronic",
-    "price": 69700,
-    "year": 2018,
-    "mileage": 173000,
-    "power_hp": 310,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T19:07:19"
   }
 ]
