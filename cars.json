@@ -1,5 +1,66 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Imlbf.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
+    "price": 76900,
+    "year": 2019,
+    "mileage": 183000,
+    "power_hp": 190,
+    "score": 50,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Audi A4 Avant z 2019 roku z bogatym wyposażeniem, napędem quattro i deklarowanym bezwypadkowym stanem. Oferta jest ciekawa, jednak sprzedający wystawia fakturę VAT-marża.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T20:56:15"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImjYr.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI S tronic",
+    "price": 99000,
+    "year": 2019,
+    "mileage": 84000,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w treści ogłoszenia",
+      "Sprzedaż przez osobę prywatną (brak pełnej faktury VAT 23%)"
+    ],
+    "summary": "Audi A6 Avant z 2019 roku z silnikiem 2.0 TDI o mocy 204 KM oferuje bogate wyposażenie z zakresu komfortu i bezpieczeństwa. Auto jest zarejestrowane w Polsce i ma przebieg 84 000 km.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T20:56:15"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-serii-5-f11-lci-CID5-ID1dBlOE.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 41000,
+    "year": 2014,
+    "mileage": 242800,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak informacji o wystawianiu faktury VAT 23%"
+    ],
+    "summary": "BMW serii 5 F11 LCI z 2014 roku z poszukiwanym, niezawodnym silnikiem B47 o mocy 190 KM. Oferta z rąk prywatnych za pośrednictwem firmy, z przebiegiem 242 800 km.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T20:56:15"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImkrP.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC",
