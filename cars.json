@@ -1,5 +1,70 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImjWk.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 300 de 4Matic 9G-TRONIC AMG Line",
+    "price": 99999,
+    "year": 2022,
+    "mileage": 183000,
+    "power_hp": 306,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Cena w nagłówku to kwota netto (brutto wynosi 122 999 zł)",
+      "Wysoki przebieg (183 tys. km) jak na rocznik 2022"
+    ],
+    "summary": "Bogato wyposażona hybryda plug-in z pełną fakturą VAT 23%, sprowadzona z Niemiec. Przed zakupem warto zweryfikować historię serwisową pod kątem intensywnej eksploatacji flotowej.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T11:20:12"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImhPe.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d mHEV",
+    "price": 75900,
+    "year": 2021,
+    "mileage": 162050,
+    "power_hp": 190,
+    "score": 30,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena podana jako 'na export' (prawdopodobnie kwota netto)",
+      "Podejrzanie niska cena jak na rocznik 2021",
+      "Sprzedawca oznaczony jako osoba prywatna oferująca fakturę VAT 23%"
+    ],
+    "summary": "Cena pojazdu jest rażąco niska jak na model z 2021 roku, co w połączeniu z dopiskiem „cena na export” sugeruje kwotę netto lub haczyk podatkowy. Konieczne jest dokładne zweryfikowanie finalnej ceny brutto oraz historii serwisowej z Francji.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T11:20:12"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc90-2-0-diesel-7miejsc-pl-rej-wersja-inscription-CID5-ID1cuNVW.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 77500,
+    "year": 2016,
+    "mileage": 208000,
+    "power_hp": 225,
+    "score": 2,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Nieokreślony typ faktury (prawdopodobnie FV-marża)",
+      "Brak numeru VIN w ogłoszeniu",
+      "Bardzo niska cena jak na model XC90 II Inscription"
+    ],
+    "summary": "Atrakcyjnie wycenione XC90 w bogatej wersji Inscription, sprowadzone z Francji i zarejestrowane w Polsce. Ze względu na podejrzanie niską cenę konieczna jest weryfikacja historii wypadkowej i stanu technicznego.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T11:20:12"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Imi6s.html",
     "source": "otomoto",
     "title": "Volvo V90 D4 Geartronic Momentum",
@@ -460,149 +525,5 @@
     "summary": "Pojazd z napędem quattro i wymienionym kołem dwumasowym, regularnie serwisowany w ASO wedle deklaracji. Wymaga jednak weryfikacji historii zagranicznej oraz stanu skrzyni S tronic i wtrysków przed zakupem.",
     "added_at": "2026-12-12",
     "last_seen": "2026-12-12T13:15:41"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Imd5B.html",
-    "source": "otomoto",
-    "title": "Volvo V90 D4 Geartronic Momentum Pro",
-    "price": 65600,
-    "year": 2017,
-    "mileage": 278500,
-    "power_hp": 190,
-    "score": 50,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wysoki przebieg (278 500 km)"
-    ],
-    "summary": "Pojazd z polskiego salonu od pierwszego właściciela z pełną fakturą VAT 23% i historią ASO. Z uwagi na wysoki przebieg warto dokładnie skontrolować stan osprzętu silnika oraz automatycznej skrzyni biegów.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T11:03:02"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImejZ.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d M Sport Edition",
-    "price": 59700,
-    "year": 2018,
-    "mileage": 244058,
-    "power_hp": 190,
-    "score": 40,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na BMW G31 z 2018 roku z pełnym VAT 23%",
-      "Sprzeczność w danych: zaznaczony pierwszy właściciel przy aucie sprowadzonym"
-    ],
-    "summary": "Oferta kusi bardzo niską ceną z pełną fakturą VAT 23% i deklarowaną bezwypadkowością. Ze względu na kwotę wyraźnie poniżej średniej rynkowej oraz przebieg 244 tys. km, konieczna jest dogłębna weryfikacja historii i stanu technicznego.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T11:03:02"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q2-ID6ImeXs.html",
-    "source": "otomoto",
-    "title": "Audi Q2 2.0 TDI Quattro S tronic design",
-    "price": 59900,
-    "year": 2017,
-    "mileage": 182000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnej faktury VAT 23%",
-      "Sprzedaż handlarska/importer ukryty pod profilem osoby prywatnej"
-    ],
-    "summary": "Samochód z poszukiwanym, mocnym dieslem 2.0 TDI 190 KM, napędem Quattro oraz bogatym pakietem S-Line i historią serwisową ASO. Oferta pochodzi jednak od importera/handlarza wystawiającego fakturę VAT-marża, co wymaga dokładnej weryfikacji dokumentów i stanu technicznego.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T11:03:02"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-g31-520d-automat-x-drive-polski-salon-bezwypadkowy-CID5-ID1dyF54.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 59900,
-    "year": 2017,
-    "mileage": 209000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wyłączony system AdBlue (możliwe problemy podczas przeglądu)",
-      "Podejrzanie niska cena jak na BMW G31 xDrive z 2017 roku"
-    ],
-    "summary": "Pojazd z polskiego salonu ze zrobionym rozrządem i udokumentowanym serwisem, oferowany na umowę kupna-sprzedaży. Przed zakupem należy zweryfikować stan prawny i techniczny ze względu na wykodowany system AdBlue.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T11:03:02"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Im8XO.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 528i xDrive Sport-Aut Luxury Line",
-    "price": 44700,
-    "year": 2016,
-    "mileage": 221432,
-    "power_hp": 245,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na rocznik 2016 po liftingu",
-      "Sprzedaż na fakturę VAT-marża",
-      "Auto sprowadzone (do pierwszej rejestracji w kraju)"
-    ],
-    "summary": "Atrakcyjnie wycenione poliftowe BMW Serii 5 z bogatym wyposażeniem, deklarowane jako bezwypadkowe i serwisowane w ASO. Ze względu na cenę znacznie poniżej średniej rynkowej zalecana jest dokładna weryfikacji historii pojazdu oraz stanu silnika 2.0 Turbo.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T11:03:02"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v40-r-design-2-0-diesel-190km-2014r-polift-bezwypadek-automat-CID5-ID18mv01.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 29900,
-    "year": 2014,
-    "mileage": 307000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Sprzedawca deklaruje auto prywatne, mimo że ogłoszenie wystawia firma/przedsiębiorca",
-      "Wysoki przebieg (307 000 km)"
-    ],
-    "summary": "Samochód z bogatym wyposażeniem R-Design i deklaracją bezwypadkowości, jednak ma spory przebieg przekraczający 300 tys. km. Podejrzenia budzi treść ogłoszenia sugerująca sprzedaż prywatną od pierwszego właściciela przy koncie zarejestrowanym na działalność gospodarczą.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T11:03:02"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-t6-304ps-CID5-ID1d8m2L.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 52000,
-    "year": 2014,
-    "mileage": 276000,
-    "power_hp": 304,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T11:03:02"
   }
 ]
