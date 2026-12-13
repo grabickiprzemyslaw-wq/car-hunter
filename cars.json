@@ -1,5 +1,67 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6Imk1q.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad",
+    "price": 49900,
+    "year": 2015,
+    "mileage": 182000,
+    "power_hp": 225,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża (brak pełnego VAT 23%)",
+      "Auto sprowadzone do rejestracji, a zaznaczono 'pierwszy właściciel'",
+      "Błędne parametry w ogłoszeniu (benzyna 2.0 TFSI opisana jako Common Rail)"
+    ],
+    "summary": "Dobrze wyposażone Audi A4 B8 Allroad 2.0 TFSI z historią serwisową ASO, sprzedawane przez komis po opłatach. Przed zakupem zalecana dokładna weryfikacja zagranicznej historii pojazdu oraz kondycji jednostki napędowej.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T15:06:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Imi29.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 45 TFSI quattro S tronic",
+    "price": 92900,
+    "year": 2021,
+    "mileage": 162028,
+    "power_hp": 265,
+    "score": 8,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Faktura VAT-marża zamiast VAT 23%",
+      "Auto sprowadzone z zagranicy bez podanego kraju pochodzenia",
+      "Brak numeru VIN w treści ogłoszenia"
+    ],
+    "summary": "Atrakcyjnie wycenione Audi A6 Avant z mocnym silnikiem benzynowym i napędem quattro, deklarowane jako bezwypadkowe w oryginalnym lakierze. Sprzedaż odbywa się na fakturę VAT-marża, dlatego warto zweryfikować zagraniczną historię serwisową oraz przebieg przed zakupem.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T15:06:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImhwU.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI S tronic",
+    "price": 82900,
+    "year": 2018,
+    "mileage": 128000,
+    "power_hp": 204,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T15:06:02"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/bmw-f11-m550d-lci-okazja-zamiana-bmw-audi-mercedes-quad-CID5-ID1cQrRh.html?search_reason=search%7Cpromoted",
     "source": "olx",
     "title": "Powiadomienia",
@@ -505,48 +567,5 @@
     "summary": "",
     "added_at": "2026-12-12",
     "last_seen": "2026-12-12T17:07:42"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImgOl.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant",
-    "price": 62700,
-    "year": 2017,
-    "mileage": 192000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT-marża",
-      "Pojazd sprowadzony, jeszcze niezarejestrowany w kraju"
-    ],
-    "summary": "Dobrze wyposażony egzemplarz z napędem quattro i historią serwisową w ASO. Oferta na fakturę VAT-marża, co uniemożliwia pełne odliczenie podatku VAT.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T15:04:21"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Imgyi.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI S tronic sport",
-    "price": 54999,
-    "year": 2015,
-    "mileage": 177000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT-marża",
-      "Nomenklatura '40 TDI' w tytule niezgodna z rocznikiem 2015",
-      "Wątpliwy status pierwszego właściciela przy sprzedaży komisowej"
-    ],
-    "summary": "Pojazd z dynamicznym silnikiem 2.0 TDI 190 KM i dobrym wyposażeniem, m.in. z wirtualnym kokpitem i reflektorami LED. Przed zakupem warto dokładnie zweryfikować historię ASO oraz faktyczną liczbę poprzednich właścicieli.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T15:04:21"
   }
 ]
