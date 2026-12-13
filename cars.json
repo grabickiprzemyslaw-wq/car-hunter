@@ -1,5 +1,69 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/bmw-f11-m550d-lci-okazja-zamiana-bmw-audi-mercedes-quad-CID5-ID1cQrRh.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 64898,
+    "year": 2015,
+    "mileage": 310980,
+    "power_hp": 381,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Samochód wzięty w rozliczeniu (sprzedający może nie znać jego historii)",
+      "Brak numeru VIN w treści ogłoszenia",
+      "Wysokie ryzyko kosztownych awarii przy silniku tri-turbo z przebiegiem ponad 310 tys. km"
+    ],
+    "summary": "Mocne i bogato wyposażone M550d pochodzące z Polski, oferowane w atrakcyjnej cenie, ale sprzedawane z 'rozliczenia'. Zakup wymaga bezwzględnej i dokładnej weryfikacji stanu skomplikowanego układu turbosprężarek i napędu.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T13:17:04"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Imk3a.html",
+    "source": "otomoto",
+    "title": "Audi Q5 40 TDI Quattro S tronic sport",
+    "price": 78999,
+    "year": 2017,
+    "mileage": 216000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Pojazd sprowadzony z Niemiec",
+      "Brak faktury VAT 23% (sprzedaż od osoby prywatnej)"
+    ],
+    "summary": "Atrakcyjnie wyceniony egzemplarz z deklarowaną bezwypadkowością i historią serwisową w ASO. Przy przebiegu ponad 210 tys. km kluczowa będzie weryfikacja stanu skrzyni S tronic oraz osprzętu silnika 2.0 TDI.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T13:17:04"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2023-2-0d-197-koni-pierwszy-wlasciciel-CID5-ID1dEIEP.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 99500,
+    "year": 2023,
+    "mileage": 179800,
+    "power_hp": 197,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Bardzo wysoki przebieg jak na rocznik 2023 (blisko 180 tys. km)",
+      "Brak napędu na cztery koła (napęd wyłącznie FWD)"
+    ],
+    "summary": "Auto z polskiego salonu od pierwszego właściciela z deklarowaną bezwypadkowością i udokumentowanym serwisem. Minusem jest bardzo intensywna eksploatacja w krótkim czasie oraz brak pełnej faktury VAT 23%.",
+    "added_at": "2026-12-13",
+    "last_seen": "2026-12-13T13:17:04"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImjWk.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 300 de 4Matic 9G-TRONIC AMG Line",
@@ -484,46 +548,5 @@
     "summary": "Pojazd z dynamicznym silnikiem 2.0 TDI 190 KM i dobrym wyposażeniem, m.in. z wirtualnym kokpitem i reflektorami LED. Przed zakupem warto dokładnie zweryfikować historię ASO oraz faktyczną liczbę poprzednich właścicieli.",
     "added_at": "2026-12-12",
     "last_seen": "2026-12-12T15:04:21"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Imfq3.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d",
-    "price": 49900,
-    "year": 2015,
-    "mileage": 244000,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "naprawiane obcierki parkingowe"
-    ],
-    "summary": "Zadbane auto z rąk prywatnych z silnikiem B47 i bardzo dobrą historią serwisową (wymieniony rozrząd oraz olej w skrzyni). Dobra propozycja dla osoby szukającej doinwestowanego egzemplarza po usunięciu typowych bolączek modelu.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T13:15:41"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImfS6.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI S tronic quattro",
-    "price": 39500,
-    "year": 2015,
-    "mileage": 227800,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Świeży import z Niemiec bez rejestracji w Polsce",
-      "Typowy handlarski opis pełen ogólników i zapewnień o perfekcyjnym stanie"
-    ],
-    "summary": "Pojazd z napędem quattro i wymienionym kołem dwumasowym, regularnie serwisowany w ASO wedle deklaracji. Wymaga jednak weryfikacji historii zagranicznej oraz stanu skrzyni S tronic i wtrysków przed zakupem.",
-    "added_at": "2026-12-12",
-    "last_seen": "2026-12-12T13:15:41"
   }
 ]
