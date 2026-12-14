@@ -1,5 +1,49 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a3-sportback-ID6Imqne.html",
+    "source": "otomoto",
+    "title": "Audi A3 Sportback 45 TFSIe S tronic S line",
+    "price": 93900,
+    "year": 2022,
+    "mileage": 169990,
+    "power_hp": 245,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Samochód sprowadzony (pierwszy właściciel w kraju)",
+      "Chaotyczny opis z błędami merytorycznymi (nazwanie auta 'RS 3', wzmianka o bi-xenonach w generacji 8Y)",
+      "Bardzo wysoki przebieg jak na rocznik 2022 (ok. 170 tys. km)"
+    ],
+    "summary": "Pojazd z dynamicznym napędem hybrydowym plug-in i deklarowanym serwisem w ASO, lecz eksploatowany bardzo intensywnie jak na swój wiek. Przed zakupem zalecana jest dokładna weryfikacja zagranicznej historii oraz kondycji baterii trakcyjnej.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T22:02:25"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImqPX.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 530d xDrive Luxury Line",
+    "price": 62999,
+    "year": 2016,
+    "mileage": 298848,
+    "power_hp": 258,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT-Marża",
+      "Brak numeru VIN w treści ogłoszenia",
+      "Wysoki przebieg zbliżający się do 300 tys. km"
+    ],
+    "summary": "Bogato wyposażone BMW 530d z deklarowaną historią serwisową w ASO, regularnie eksploatowane głównie na trasach. Ze względu na przebieg bliski 300 tys. km oraz sprzedaż na VAT-marżę, zalecana jest dokładna weryfikacja stanu osprzętu silnika i napędu xDrive.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T22:02:25"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6Imn0N.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C",
@@ -609,122 +653,5 @@
     "summary": "Bogato wyposażone BMW serii 5 z pakietem M Sport, deklarowane jako bezwypadkowe z oryginalnym lakierem i historią serwisową ASO. Pojazd pochodzi ze świeżego importu z Niemiec i sprzedawany jest na fakturę VAT-marża.",
     "added_at": "2026-12-14",
     "last_seen": "2026-12-14T00:00:14"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6ImhVn.html",
-    "source": "otomoto",
-    "title": "Audi A5 Sportback 2.0 TDI quattro S tronic sport",
-    "price": 78900,
-    "year": 2017,
-    "mileage": 217300,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż prywatna na umowę kupna-sprzedaży (brak faktury VAT 23%)"
-    ],
-    "summary": "Pojazd zarejestrowany w Polsce z deklarowaną historią serwisową ASO i bezwypadkowością. Przy przebiegu 217 tys. km warto zweryfikować historię serwisową skrzyni S tronic oraz osprzętu silnika.",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T22:03:48"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-ml-ID6Iml5U.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz ML 400 4-Matic",
-    "price": 46999,
-    "year": 2015,
-    "mileage": 220000,
-    "power_hp": 333,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T22:03:48"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/xc60-2-0-benzyna-jedyny-taki-full-CID5-ID1dBqQS.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 61000,
-    "year": 2015,
-    "mileage": 274000,
-    "power_hp": 254,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T22:03:48"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Imlbf.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
-    "price": 76900,
-    "year": 2019,
-    "mileage": 183000,
-    "power_hp": 190,
-    "score": 50,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Audi A4 Avant z 2019 roku z bogatym wyposażeniem, napędem quattro i deklarowanym bezwypadkowym stanem. Oferta jest ciekawa, jednak sprzedający wystawia fakturę VAT-marża.",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T20:56:15"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImjYr.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 40 TDI S tronic",
-    "price": 99000,
-    "year": 2019,
-    "mileage": 84000,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w treści ogłoszenia",
-      "Sprzedaż przez osobę prywatną (brak pełnej faktury VAT 23%)"
-    ],
-    "summary": "Audi A6 Avant z 2019 roku z silnikiem 2.0 TDI o mocy 204 KM oferuje bogate wyposażenie z zakresu komfortu i bezpieczeństwa. Auto jest zarejestrowane w Polsce i ma przebieg 84 000 km.",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T20:56:15"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-serii-5-f11-lci-CID5-ID1dBlOE.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 41000,
-    "year": 2014,
-    "mileage": 242800,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "brak informacji o wystawianiu faktury VAT 23%"
-    ],
-    "summary": "BMW serii 5 F11 LCI z 2014 roku z poszukiwanym, niezawodnym silnikiem B47 o mocy 190 KM. Oferta z rąk prywatnych za pośrednictwem firmy, z przebiegiem 242 800 km.",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T20:56:15"
   }
 ]
