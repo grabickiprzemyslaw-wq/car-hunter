@@ -1,5 +1,107 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6Imn0N.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C",
+    "price": 69999,
+    "year": 2021,
+    "mileage": 179739,
+    "power_hp": 317,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża",
+      "Podejrzanie niska cena jak na rocznik 2021 i napęd hybrydowy plug-in"
+    ],
+    "summary": "Atrakcyjnie wyceniony hybrydowy Mercedes C300de z Belgii z udokumentowaną historią i gwarancją w cenie. Sprzedaż odbywa się na fakturę VAT marża, co wyklucza pełne odliczenie podatku przez firmy.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T20:20:54"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImkTR.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI Quattro Design S tronic",
+    "price": 62000,
+    "year": 2016,
+    "mileage": 259335,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "Pojazd od prywatnego właściciela (w posiadaniu od 4 lat) ze znaną bieżącą historią serwisową, w tym wymianą oleju w skrzyni biegów. Przebieg jest autostradowy i adekwatny do wieku, a auto prezentuje się spójnie i uczciwie.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T20:20:54"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImoBH.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 250 e 8G-DCT AMG Line",
+    "price": 7650,
+    "year": 2020,
+    "mileage": 166427,
+    "power_hp": 218,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Prawdopodobnie błędna cena główna (7650 zł zamiast 76500 zł)"
+    ],
+    "summary": "Pojazd pochodzi z importu z Niemiec, oferowany przez sieć Autohero z deklaracją bezwypadkowości i 12-miesięczną gwarancją. W ogłoszeniu widoczna jest rozbieżność cenowa między nagłówkiem a treścią (7 650 zł vs 76 500 zł).",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T20:20:54"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImnR6.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 300 9G-TRONIC AMG Line",
+    "price": 45000,
+    "year": 2018,
+    "mileage": 40269,
+    "power_hp": 245,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena nie zawiera transportu, cła ani akcyzy (import z Korei na zamówienie)",
+      "Nierealnie niska cena jak na rocznik 2018 (45 000 zł)",
+      "Osoba prywatna oferująca usługę sprowadzenia auta na zamówienie"
+    ],
+    "summary": "Pojazd fizycznie znajduje się w Korei Południowej, a podana cena to jedynie koszt zakupu na miejscu bez uwzględnienia podatków, transportu i prowizji. Oferta ma charakter pośrednictwa importowego i wiąże się ze znacznym ryzykiem oraz dopłatami.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T20:20:54"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Imp7k.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro (clean diesel) S tronic",
+    "price": 59700,
+    "year": 2015,
+    "mileage": 224115,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT-marża",
+      "Samochód sprowadzony (opłacony, do rejestracji)"
+    ],
+    "summary": "Pojazd pochodzi z importu i jest sprzedawany przez komis z deklaracją bezwypadkowości oraz dobrym wyposażeniem. Przed zakupem zaleca się szczegółową weryfikację historii serwisowej za granicą oraz kondycji skrzyni S tronic.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T20:20:54"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImoQF.html",
     "source": "otomoto",
     "title": "Audi Q5 2.0 TDI Quattro Sport S tronic",
@@ -624,27 +726,5 @@
     "summary": "BMW serii 5 F11 LCI z 2014 roku z poszukiwanym, niezawodnym silnikiem B47 o mocy 190 KM. Oferta z rąk prywatnych za pośrednictwem firmy, z przebiegiem 242 800 km.",
     "added_at": "2026-12-13",
     "last_seen": "2026-12-13T20:56:15"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImkrP.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC",
-    "price": 88900,
-    "year": 2018,
-    "mileage": 178000,
-    "power_hp": 195,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak numeru VIN w treści ogłoszenia",
-      "Brak potwierdzenia pełnej faktury VAT 23% (prawdopodobnie faktura VAT-marża)",
-      "Błąd w dacie ostatniego serwisu w treści ogłoszenia (podano 04/2026r)"
-    ],
-    "summary": "Bogato wyposażone kombi w pakiecie AMG z deklarowanym fabrycznym lakierem i regularną historią serwisową w ASO. Przed zakupem warto zweryfikować historię w bazie Mercedesa po numerze VIN oraz potwierdzić formę sprzedaży.",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T19:08:05"
   }
 ]
