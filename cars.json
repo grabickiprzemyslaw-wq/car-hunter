@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/bmw-530d-xdrive-m-pakiet-touring-2016-300km-wydech-kwasowka-CID5-ID1dv19X.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 54999,
+    "year": 2016,
+    "mileage": 301578,
+    "power_hp": 300,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Modyfikowany układ wydechowy i mapa silnika",
+      "Wysoki przebieg (ponad 300 tys. km)"
+    ],
+    "summary": "BMW 530d z polskiego salonu z fakturą VAT i bogatym wyposażeniem M Pakiet. Warto dokładnie zweryfikować stan techniczny modyfikowanego wydechu oraz mapy silnika przed zakupem.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T01:41:37"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Imk8d.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TFSI mHEV S Line S tronic",
