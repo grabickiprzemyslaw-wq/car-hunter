@@ -1,5 +1,110 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImlY7.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TFSI Quattro Sport S tronic",
+    "price": 99900,
+    "year": 2017,
+    "mileage": 106981,
+    "power_hp": 252,
+    "score": 32,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak jednoznacznej informacji o formie sprzedaży (brak wzmianki o FV 23%)"
+    ],
+    "summary": "Egzemplarz z polskiego salonu, bezwypadkowy i serwisowany w ASO, oferowany przez autoryzowanego dealera. Oferta wygląda wiarygodnie, lecz przed zakupem warto potwierdzić rodzaj wystawianego dokumentu sprzedaży.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T10:54:46"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImltL.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 55 TFSI e quattro S tronic sport",
+    "price": 40000,
+    "year": 2020,
+    "mileage": 229000,
+    "power_hp": 367,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena 40 000 zł to jedynie kwota odstępnego cesji leasingu (łączny koszt 99 224 zł brutto)",
+      "Faktura zwolniona z VAT zamiast pełnej faktury VAT 23%",
+      "Wysoki przebieg (229 000 km)"
+    ],
+    "summary": "Ogłoszenie dotyczy cesji leasingu dobrze utrzymanego egzemplarza z polskiego salonu z wymienionym w ASO falownikiem. Podana cena to jedynie odstępne, a całkowity koszt wykupu pojazdu wynosi niemal 100 tys. zł brutto.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T10:54:46"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IhE8Q.html",
+    "source": "otomoto",
+    "title": "Audi Q5",
+    "price": 7790,
+    "year": 2017,
+    "mileage": 182691,
+    "power_hp": 252,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnej faktury VAT 23%",
+      "Błąd w cenie w tytule (7 790 zł zamiast 77 900 zł)"
+    ],
+    "summary": "Egzemplarz z polskiego salonu, serwisowany w ASO i oferowany przez autoryzowanego dealera. Samochód sprzedawany jest na fakturę VAT marża w cenie 77 900 zł.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T10:54:46"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-530d-f11-2014-2015-CID5-ID1dBc1O.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 59900,
+    "year": 2014,
+    "mileage": 258000,
+    "power_hp": 258,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak podanego numeru VIN w treści ogłoszenia",
+      "rozbieżność przebiegu w parametrach (258 000 km) i opisie (252 484 km)"
+    ],
+    "summary": "Prywatna oferta sprzedaży BMW serii 5 z poszukiwanym silnikiem 3.0d i napędem na tył. Samochód pochodzi z importu z Niemiec i wymaga weryfikacji historii po udostępnieniu numeru VIN.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T10:54:46"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v60-2-0d4-190km-r-design-alcantara-led-navi-xenon-gwarancja-CID5-ID19CoWE.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 39900,
+    "year": 2018,
+    "mileage": 264000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Podejrzanie niska cena jak na rocznik 2018",
+      "Faktura VAT-marża"
+    ],
+    "summary": "Pojazd kusi bogatym wyposażeniem R-Design i gwarancją w cenie, lecz wyjątkowo niska kwota zakupu wymaga wzmożonej czujności. Przed zakupem koniecznie należy zweryfikować historię powypadkową oraz stan techniczny przy przebiegu ponad 260 tys. km.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T10:54:46"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImlxG.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC",
