@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImlxG.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC",
+    "price": 74900,
+    "year": 2016,
+    "mileage": 271000,
+    "power_hp": 195,
+    "score": 40,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "wysoki przebieg (271 000 km)",
+      "przeszłość lakiernicza (naprawy po otarciach parkingowych)"
+    ],
+    "summary": "Bardzo dobrze wyposażony egzemplarz z polskiego rynku wtórnego, sprzedawany na pełną fakturę VAT 23% i regularnie serwisowany. Ze względu na przebieg 271 tys. km warto zweryfikować stan osprzętu silnika i zawieszenia w ASO.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T03:38:24"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImjSi.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro S tronic",
+    "price": 73000,
+    "year": 2015,
+    "mileage": 215000,
+    "power_hp": 190,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Bardzo dobrze wyposażony egzemplarz z napędem Quattro, deklarowaną bezwypadkowością oraz historią serwisową w ASO. Warto zweryfikować historię przebiegu i stan pojazdu w szwedzkich rejestrach państwowych przed zakupem.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T03:38:24"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Imlwg.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI Design S tronic",
+    "price": 57000,
+    "year": 2016,
+    "mileage": 220000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak faktury VAT 23% (prawdopodobnie umowa kupna-sprzedaży)",
+      "Pojazd sprowadzony z zagranicy (pierwszy właściciel w kraju)"
+    ],
+    "summary": "Egzemplarz z poszukiwanym silnikiem 2.0 TDI i dobrym wyposażeniem (m.in. Virtual Cockpit), po dużym bieżącym serwisie obejmującym rozrząd i hamulce. Warto zweryfikować historię zagraniczną pojazdu przed zakupem.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T03:38:24"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/bmw-530d-xdrive-m-pakiet-touring-2016-300km-wydech-kwasowka-CID5-ID1dv19X.html?search_reason=search%7Corganic",
     "source": "olx",
     "title": "Powiadomienia",
@@ -455,25 +515,5 @@
     "summary": "Pojazd pochodzi z importu z Belgii, jednak posiada udokumentowaną historię w ASO oraz wymieniony rozrząd. Oferta jest atrakcyjna pod kątem wyposażenia, lecz sprzedaż na fakturę VAT marża wyklucza pełne odliczenie podatku.",
     "added_at": "2026-12-13",
     "last_seen": "2026-12-13T08:00:59"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImhlF.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 40 TDI mHEV S tronic",
-    "price": 99999,
-    "year": 2022,
-    "mileage": 125000,
-    "power_hp": 204,
-    "score": 50,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na rocznik 2022 i polski salon (możliwa manipulacja ceną netto/odstępnym)"
-    ],
-    "summary": "Bardzo atrakcyjna oferta z polskiego salonu z pełną fakturą VAT 23% i historią ASO. Należy jednak zachować ostrożność, gdyż cena 99 999 zł za rocznik 2022 wydaje się znacznie poniżej wartości rynkowej.",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T01:47:15"
   }
 ]
