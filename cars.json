@@ -1,5 +1,66 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImhqZ.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 220 d 4MATIC 9G-TRONIC",
+    "price": 92990,
+    "year": 2018,
+    "mileage": 129120,
+    "power_hp": 194,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "Atrakcyjnie wyceniony poliftowy Mercedes Klasy C Coupé z napędem 4MATIC i silnikiem diesla od osoby prywatnej. Ogłoszenie zawiera pełny numer VIN i deklarację bezwypadkowości, jednak wymaga weryfikacji historii serwisowej i pochodzenia.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T12:42:49"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Immap.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro Sport S tronic",
+    "price": 86900,
+    "year": 2018,
+    "mileage": 170000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "cena zauważalnie poniżej średniej rynkowej dla generacji FY",
+      "brak jednoznacznej informacji o formie sprzedaży i fakturze VAT"
+    ],
+    "summary": "Krajowy egzemplarz od pierwszego właściciela z serwisem w ASO i napędem quattro. Z uwagi na cenę wyraźnie poniżej średniej rynkowej warto dokładnie zweryfikować historię szkodowości i stan techniczny.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T12:42:49"
+  },
+  {
+    "url": "https://www.superauto.pl/samochody-uzywane/osobowe/land-rover?financing=rent",
+    "source": "Superauto",
+    "title": "Używane samochody osobowe Land Rover w wynajmie długoterminowym - 1 oferta",
+    "price": 738,
+    "year": 0,
+    "mileage": 200,
+    "power_hp": 200,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Treść ogłoszenia zawiera jedynie baner RODO i marketingowy",
+      "Podana cena (738 zł) to rata miesięczna leasingu, a nie cena auta",
+      "Błędne dane pojazdu (rocznik 0, brak specyfikacji)"
+    ],
+    "summary": "Ogłoszenie jest błędem scrapowania – zamiast danych pojazdu zawiera politykę prywatności serwisu. Podana kwota 738 zł stanowi jedynie przykładową ratę leasingową.",
+    "added_at": "2026-12-14",
+    "last_seen": "2026-12-14T12:42:49"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImlY7.html",
     "source": "otomoto",
     "title": "Audi Q5 2.0 TFSI Quattro Sport S tronic",
@@ -534,70 +595,5 @@
     "summary": "Auto z polskiego salonu od pierwszego właściciela z deklarowaną bezwypadkowością i udokumentowanym serwisem. Minusem jest bardzo intensywna eksploatacja w krótkim czasie oraz brak pełnej faktury VAT 23%.",
     "added_at": "2026-12-13",
     "last_seen": "2026-12-13T13:17:04"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImjWk.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 300 de 4Matic 9G-TRONIC AMG Line",
-    "price": 99999,
-    "year": 2022,
-    "mileage": 183000,
-    "power_hp": 306,
-    "score": 50,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Cena w nagłówku to kwota netto (brutto wynosi 122 999 zł)",
-      "Wysoki przebieg (183 tys. km) jak na rocznik 2022"
-    ],
-    "summary": "Bogato wyposażona hybryda plug-in z pełną fakturą VAT 23%, sprowadzona z Niemiec. Przed zakupem warto zweryfikować historię serwisową pod kątem intensywnej eksploatacji flotowej.",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T11:20:12"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImhPe.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d mHEV",
-    "price": 75900,
-    "year": 2021,
-    "mileage": 162050,
-    "power_hp": 190,
-    "score": 30,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena podana jako 'na export' (prawdopodobnie kwota netto)",
-      "Podejrzanie niska cena jak na rocznik 2021",
-      "Sprzedawca oznaczony jako osoba prywatna oferująca fakturę VAT 23%"
-    ],
-    "summary": "Cena pojazdu jest rażąco niska jak na model z 2021 roku, co w połączeniu z dopiskiem „cena na export” sugeruje kwotę netto lub haczyk podatkowy. Konieczne jest dokładne zweryfikowanie finalnej ceny brutto oraz historii serwisowej z Francji.",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T11:20:12"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-2-0-diesel-7miejsc-pl-rej-wersja-inscription-CID5-ID1cuNVW.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 77500,
-    "year": 2016,
-    "mileage": 208000,
-    "power_hp": 225,
-    "score": 2,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Nieokreślony typ faktury (prawdopodobnie FV-marża)",
-      "Brak numeru VIN w ogłoszeniu",
-      "Bardzo niska cena jak na model XC90 II Inscription"
-    ],
-    "summary": "Atrakcyjnie wycenione XC90 w bogatej wersji Inscription, sprowadzone z Francji i zarejestrowane w Polsce. Ze względu na podejrzanie niską cenę konieczna jest weryfikacja historii wypadkowej i stanu technicznego.",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T11:20:12"
   }
 ]
