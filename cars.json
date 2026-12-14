@@ -494,26 +494,5 @@
     "summary": "Atrakcyjnie wycenione XC90 w bogatej wersji Inscription, sprowadzone z Francji i zarejestrowane w Polsce. Ze względu na podejrzanie niską cenę konieczna jest weryfikacja historii wypadkowej i stanu technicznego.",
     "added_at": "2026-12-13",
     "last_seen": "2026-12-13T11:20:12"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Imi6s.html",
-    "source": "otomoto",
-    "title": "Volvo V90 D4 Geartronic Momentum",
-    "price": 61000,
-    "year": 2016,
-    "mileage": 195000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT marża",
-      "Pojazd sprowadzony z Belgii"
-    ],
-    "summary": "Pojazd pochodzi z importu z Belgii, jednak posiada udokumentowaną historię w ASO oraz wymieniony rozrząd. Oferta jest atrakcyjna pod kątem wyposażenia, lecz sprzedaż na fakturę VAT marża wyklucza pełne odliczenie podatku.",
-    "added_at": "2026-12-13",
-    "last_seen": "2026-12-13T08:00:59"
   }
 ]
