@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Imt8L.html",
+    "source": "otomoto",
+    "title": "Audi Q5 40 TDI Quattro S tronic",
+    "price": 82900,
+    "year": 2017,
+    "mileage": 172516,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzeczności między opisem a listą wyposażenia (np. ksenony vs LED, tapicerka materiałowa vs skórzana)",
+      "Brak faktury VAT 23% (ogłoszenie od osoby prywatnej)"
+    ],
+    "summary": "Pojazd zarejestrowany w Polsce i serwisowany w ASO z popularnym napędem quattro oraz silnikiem 2.0 TDI. Przed zakupem warto zweryfikować faktyczne wyposażenie ze względu na rozbieżności między treścią opisu a zaznaczonymi opcjami.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T12:31:26"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6ImsWc.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 300 4Matic 9G-TRONIC",
+    "price": 69900,
+    "year": 2016,
+    "mileage": 140088,
+    "power_hp": 245,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T12:31:26"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImlXv.html",
     "source": "otomoto",
     "title": "BMW Seria 5 520d",
