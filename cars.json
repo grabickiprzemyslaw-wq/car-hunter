@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Imp89.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d xDrive mHEV M Sport sport",
+    "price": 83900,
+    "year": 2017,
+    "mileage": 139872,
+    "power_hp": 190,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Oferowany samochód pochodzi z polskiego salonu, jest sprzedawany na pełną fakturę VAT 23% i posiada jasną historię serwisową. To dobra propozycja dla firm szukających auta w leasingu.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T00:09:35"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Imq1R.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI quattro S tronic",
+    "price": 63900,
+    "year": 2018,
+    "mileage": 210000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak pełnej faktury VAT 23% (sprzedaż przez osobę prywatną)"
+    ],
+    "summary": "Audi A6 Avant z 2018 roku z silnikiem 2.0 TDI i napędem quattro prezentuje się jako zadbany, bezwypadkowy egzemplarz z bogatym wyposażeniem. Atutem jest przeprowadzony serwis olejowy i nowe tarcze z klockami.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T00:09:35"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a3-sportback-ID6ImowU.html",
+    "source": "otomoto",
+    "title": "Audi A3 Sportback 40 TFSIe S tronic",
+    "price": 6810,
+    "year": 2021,
+    "mileage": 143481,
+    "power_hp": 204,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Pojazd sprowadzony z Niemiec (brak polskiego salonu)",
+      "Brak informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Audi A3 Sportback z hybrydowym napędem Plug-in oferowane jest przez komitent z możliwością inspekcji. Przebieg 143 tys. km jest relatywnie wysoki jak na rocznik 2021, ale sprzedawca oferuje gwarancję oraz opcję zwrotu.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T00:09:35"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a3-sportback-ID6Imqne.html",
     "source": "otomoto",
     "title": "Audi A3 Sportback 45 TFSIe S tronic S line",
@@ -611,47 +671,5 @@
     "summary": "BMW 530d z polskiego salonu z fakturą VAT i bogatym wyposażeniem M Pakiet. Warto dokładnie zweryfikować stan techniczny modyfikowanego wydechu oraz mapy silnika przed zakupem.",
     "added_at": "2026-12-14",
     "last_seen": "2026-12-14T01:41:37"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Imk8d.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TFSI mHEV S Line S tronic",
-    "price": 75000,
-    "year": 2020,
-    "mileage": 262110,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wysoki przebieg (ponad 262 tys. km w ~4 lata)",
-      "Felgi 20-calowe widoczne na zdjęciach wymagają dopłaty"
-    ],
-    "summary": "Bardzo bogato wyposażony egzemplarz z polskiego salonu, regularnie serwisowany w ASO i deklarowany jako w pełni bezwypadkowy. Z uwagi na wysoki przebieg należy jednak dokładnie sprawdzić stan skrzyni S tronic oraz osprzętu silnika.",
-    "added_at": "2026-12-14",
-    "last_seen": "2026-12-14T00:00:14"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImlbF.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d M Sport Edition",
-    "price": 87900,
-    "year": 2017,
-    "mileage": 150500,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnej faktury VAT 23%",
-      "Komis/handlarz (Car4U) wystawiający ogłoszenie jako osoba prywatna"
-    ],
-    "summary": "Bogato wyposażone BMW serii 5 z pakietem M Sport, deklarowane jako bezwypadkowe z oryginalnym lakierem i historią serwisową ASO. Pojazd pochodzi ze świeżego importu z Niemiec i sprzedawany jest na fakturę VAT-marża.",
-    "added_at": "2026-12-14",
-    "last_seen": "2026-12-14T00:00:14"
   }
 ]
