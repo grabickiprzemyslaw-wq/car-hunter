@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-sportback-ID6IksNZ.html",
+    "source": "otomoto",
+    "title": "Audi Q3 Sportback",
+    "price": 9990,
+    "year": 2021,
+    "mileage": 89571,
+    "power_hp": 245,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena w tytule (9990 zł) nie odpowiada pełnej kwocie pojazdu",
+      "Brak jasnej informacji o rodzaju wystawianej faktury"
+    ],
+    "summary": "Audi Q3 Sportback z 2021 roku pochodzi z polskiego salonu i jest bezwypadkowe. Pojazd oferowany jest przez autoryzowanego dealera z możliwością finansowania.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T06:38:40"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/luksusowe-volvo-v90-inscription-100-bezwypadkowe-oryginalny-lakier-CID5-ID1cXsSF.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 59900,
+    "year": 2019,
+    "mileage": 285000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak pełnej faktury VAT 23% (umowa kupna-sprzedaży)",
+      "import z Holandii"
+    ],
+    "summary": "Volvo V90 z 2019 roku w wersji Inscription oferowane jest przez osobę prywatną w atrakcyjnej cenie. Samochód ma przebieg 285 000 km i pochodzi z Holandii, jednak sprzedający deklaruje brak wypadków oraz oryginalny lakier.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T06:38:40"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImqRE.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 3.0 TDI DPF clean diesel quattro S tronic sport selection",
