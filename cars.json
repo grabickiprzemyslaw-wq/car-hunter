@@ -1,5 +1,152 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImuN7.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4Matic 9G-TRONIC Avantgarde",
+    "price": 75650,
+    "year": 2018,
+    "mileage": 277824,
+    "power_hp": 194,
+    "score": 30,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Wysoki przebieg (ponad 277 tys. km)",
+      "Samochód sprowadzony ze Szwecji"
+    ],
+    "summary": "Mercedes E 220d z 2018 roku jest bogato wyposażony i po dużym serwisie eksploatacyjnym, co zmniejsza ryzyko natychmiastowych inwestycji. Sprzedawany jest na fakturę VAT 23%, jednak wysoki przebieg wymaga dokładnego sprawdzenia stanu technicznego przed zakupem.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T16:38:47"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-allroad-ID6ImtEJ.html",
+    "source": "otomoto",
+    "title": "Audi A6 Allroad 3.0 TDI Quattro S tronic",
+    "price": 61900,
+    "year": 2015,
+    "mileage": 235600,
+    "power_hp": 272,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na umowę (brak faktury)",
+      "Auto sprowadzone z Niemiec"
+    ],
+    "summary": "Audi A6 Allroad z mocnym silnikiem 3.0 TDI i bogatym wyposażeniem, sprzedawane przez osobę prywatną na umowę. Pojazd ma po wymianie rozrządu i jest bezwypadkowy, jednak wymaga dokładnego sprawdzenia stanu technicznego przed zakupem.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T16:38:47"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6ImrrY.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa A 45 AMG 4Matic AMG Speedshift 7G-DCT",
+    "price": 70000,
+    "year": 2014,
+    "mileage": 147000,
+    "power_hp": 360,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Import ze Szwajcarii (potencjalnie wyższe koszty sprowadzenia i napraw)"
+    ],
+    "summary": "Mercedes A45 AMG o mocy 360 KM z 2014 roku sprowadzony ze Szwajcarii oferuje bardzo bogate wyposażenie oraz sportowe dodatki. Przed zakupem warto dokładnie zweryfikować stan techniczny oraz historię pojazdu.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T16:38:47"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6Imtsl.html",
+    "source": "otomoto",
+    "title": "Audi Q3 45 TFSI Quattro S tronic S line",
+    "price": 99900,
+    "year": 2019,
+    "mileage": 58000,
+    "power_hp": 230,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Auto sprowadzone z zagranicy (Włochy)"
+    ],
+    "summary": "Audi Q3 z 2019 roku ma bogate wyposażenie (S-line, nagłośnienie Bang & Olufsen) i udokumentowany przebieg 58 000 km. Oferta sprzedawana jest na podstawie faktury VAT marża.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T16:38:47"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6Imu32.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 250 E AMG Line 8G-DCT",
+    "price": 94900,
+    "year": 2021,
+    "mileage": 86200,
+    "power_hp": 218,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o rodzaju wystawianej faktury lub umowy",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes CLA 250e z 2021 roku oferuje bogate wyposażenie z pakietem AMG Line oraz potwierdzoną historię serwisową w ASO. Auto sprowadzone z Niemiec, zarejestrowane w Polsce i bezwypadkowe, z bardzo dobrym stanem baterii hybrydowej.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T16:38:47"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-g31-520d-automat-x-drive-polski-salon-bezwypadkowy-CID5-ID1dyF54.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 59900,
+    "year": 2017,
+    "mileage": 209000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Umowa kupna-sprzedaży zamiast faktury",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "BMW G31 z polskiego salonu, bezwypadkowe z udokumentowaną historią serwisową i wymienionym rozrządem. Sprzedaż na umowę kupna-sprzedaży przez osobę prywatną.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T16:38:47"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc40-t4-momentum-aut-CID5-ID1dhcVz.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 54000,
+    "year": 2019,
+    "mileage": 123000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cesja leasingu operacyjnego (koszty dodatkowe jak odstępne i raty netto)",
+      "Brak pełnej faktury VAT 23%"
+    ],
+    "summary": "Oferta dotyczy cesji leasingu operacyjnego Volvo XC40 z polskiego salonu i ASO. Cena w ogłoszeniu to suma pozostałych rat oraz wykupu.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T16:38:47"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6Imue5.html",
     "source": "otomoto",
     "title": "Jaguar XF 25d AWD Prestige",
@@ -487,49 +634,5 @@
     "summary": "Oferta dotyczy sprowadzenia Audi Q5 z 2018 roku o mocy 252 KM w atrakcyjnej cenie. Należy pamiętać, że ogłoszenie ma charakter poglądowy i dotyczy usługi importu na indywidualne zamówienie.",
     "added_at": "2026-12-14",
     "last_seen": "2026-12-14T18:19:38"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6Imkrs.html",
-    "source": "otomoto",
-    "title": "Audi A5 Sportback",
-    "price": 76900,
-    "year": 2017,
-    "mileage": 242000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT-marża",
-      "Sprzeczność w parametrach: oznaczony jako pierwszy właściciel od nowości mimo importu ze Szwajcarii",
-      "Stosunkowo wysoki przebieg (242 000 km)"
-    ],
-    "summary": "Pojazd z poliftowej generacji z napędem Quattro i pakietem S-Line, sprowadzony ze Szwajcarii i serwisowany w ASO. Sprzedaż odbywa się na fakturę VAT-marża, co przy przebiegu ponad 240 tys. km wymaga dokładnej weryfikacji historii serwisowej skrzyni i napędu.",
-    "added_at": "2026-12-14",
-    "last_seen": "2026-12-14T16:39:05"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Imovg.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 40 TDI mHEV Sport S tronic",
-    "price": 7850,
-    "year": 2018,
-    "mileage": 168497,
-    "power_hp": 204,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Błędna cena główna (7 850 zł zamiast 78 500 zł - wpisana minimalna wpłata własna)",
-      "Pojazd sprowadzony z Włoch",
-      "Brak jednoznacznej informacji o fakturze VAT 23%"
-    ],
-    "summary": "Pojazd pochodzi z rynku włoskiego i jest oferowany przez Autohero z deklarowaną gwarancją oraz bezwypadkowością. Należy uważać na błędnie wprowadzoną cenę w nagłówku, która w rzeczywistości wynosi 78 500 zł.",
-    "added_at": "2026-12-14",
-    "last_seen": "2026-12-14T16:39:05"
   }
 ]
