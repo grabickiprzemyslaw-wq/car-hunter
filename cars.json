@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6Imwjg.html",
+    "source": "otomoto",
+    "title": "Audi Q3",
+    "price": 97666,
+    "year": 2019,
+    "mileage": 107120,
+    "power_hp": 230,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża (brak pełnego VAT 23%)",
+      "Samochód sprowadzony ze Szwajcarii, jeszcze niezarejestrowany w Polsce"
+    ],
+    "summary": "Bogato wyposażone Audi Q3 45 TFSI z napędem quattro i potwierdzoną historią serwisowania w ASO. Przed zakupem warto dokładnie zweryfikować historię ubezpieczeniową ze Szwajcarii oraz kwestię opłat celno-skarbowych.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T22:15:21"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImtvJ.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant",
+    "price": 49900,
+    "year": 2017,
+    "mileage": 283000,
+    "power_hp": 218,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena do opłat (wysoki koszt akcyzy 18,6% dla silnika 3.0)",
+      "Podejrzanie niska cena rynkowa jak na Audi A6 C7 z 2017 roku"
+    ],
+    "summary": "Pojazd kusi bogatym wyposażeniem oraz niską ceną, jednak wymaga opłacenia wysokiej akcyzy ze względu na pojemność 3.0 l. Z powodu ceny znacznie odbiegającej od średniej rynkowej zalecana jest ostrożność i weryfikacja faktycznego stanu technicznego.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T22:15:21"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IhIts.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TDI mHEV Quattro Advanced S tronic",
@@ -650,49 +692,5 @@
     "summary": "Audi A3 Sportback z hybrydowym napędem Plug-in oferowane jest przez komitent z możliwością inspekcji. Przebieg 143 tys. km jest relatywnie wysoki jak na rocznik 2021, ale sprzedawca oferuje gwarancję oraz opcję zwrotu.",
     "added_at": "2026-12-15",
     "last_seen": "2026-12-15T00:09:35"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a3-sportback-ID6Imqne.html",
-    "source": "otomoto",
-    "title": "Audi A3 Sportback 45 TFSIe S tronic S line",
-    "price": 93900,
-    "year": 2022,
-    "mileage": 169990,
-    "power_hp": 245,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Samochód sprowadzony (pierwszy właściciel w kraju)",
-      "Chaotyczny opis z błędami merytorycznymi (nazwanie auta 'RS 3', wzmianka o bi-xenonach w generacji 8Y)",
-      "Bardzo wysoki przebieg jak na rocznik 2022 (ok. 170 tys. km)"
-    ],
-    "summary": "Pojazd z dynamicznym napędem hybrydowym plug-in i deklarowanym serwisem w ASO, lecz eksploatowany bardzo intensywnie jak na swój wiek. Przed zakupem zalecana jest dokładna weryfikacja zagranicznej historii oraz kondycji baterii trakcyjnej.",
-    "added_at": "2026-12-14",
-    "last_seen": "2026-12-14T22:02:25"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImqPX.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 530d xDrive Luxury Line",
-    "price": 62999,
-    "year": 2016,
-    "mileage": 298848,
-    "power_hp": 258,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT-Marża",
-      "Brak numeru VIN w treści ogłoszenia",
-      "Wysoki przebieg zbliżający się do 300 tys. km"
-    ],
-    "summary": "Bogato wyposażone BMW 530d z deklarowaną historią serwisową w ASO, regularnie eksploatowane głównie na trasach. Ze względu na przebieg bliski 300 tys. km oraz sprzedaż na VAT-marżę, zalecana jest dokładna weryfikacja stanu osprzętu silnika i napędu xDrive.",
-    "added_at": "2026-12-14",
-    "last_seen": "2026-12-14T22:02:25"
   }
 ]
