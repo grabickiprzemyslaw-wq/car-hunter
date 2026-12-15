@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImtZG.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d M Sport sport",
+    "price": 80000,
+    "year": 2019,
+    "mileage": 182896,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena jak na rocznik 2019 i bogate wyposażenie M Pakiet",
+      "Brak precyzyjnej informacji o typie faktury (prawdopodobnie VAT-marża)",
+      "Błąd w opisie dotyczący daty przeglądu (grudzień 2025)"
+    ],
+    "summary": "Bogato skonfigurowana Seria 5 z poliftową specyfikacją, napędem xDrive oraz historią serwisowania w ASO. Wyjątkowo niska cena w stosunku do rocznika i wersji wymaga jednak wnikliwego sprawdzenia przeszłości powypadkowej auta sprowadzonego z Niemiec.",
+    "added_at": "2026-12-15",
+    "last_seen": "2026-12-15T18:20:24"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImuN7.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 4Matic 9G-TRONIC Avantgarde",
@@ -595,44 +617,5 @@
     "summary": "Pojazd pochodzi z importu i jest sprzedawany przez komis z deklaracją bezwypadkowości oraz dobrym wyposażeniem. Przed zakupem zaleca się szczegółową weryfikację historii serwisowej za granicą oraz kondycji skrzyni S tronic.",
     "added_at": "2026-12-14",
     "last_seen": "2026-12-14T20:20:54"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImoQF.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TDI Quattro Sport S tronic",
-    "price": 7990,
-    "year": 2017,
-    "mileage": 173586,
-    "power_hp": 190,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Audi Q5 pochodzi z polskiego salonu, ma udokumentowany przebieg oraz pełną historię serwisową w ASO. Oferta jest w pełni transparentna, a sprzedający wystawia fakturę VAT 23%.",
-    "added_at": "2026-12-14",
-    "last_seen": "2026-12-14T18:19:38"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Imohd.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TFSI Quattro S tronic",
-    "price": 29950,
-    "year": 2018,
-    "mileage": 98763,
-    "power_hp": 252,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Ogłoszenie dotyczy usługi importu pojazdu na zamówienie",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Oferta dotyczy sprowadzenia Audi Q5 z 2018 roku o mocy 252 KM w atrakcyjnej cenie. Należy pamiętać, że ogłoszenie ma charakter poglądowy i dotyczy usługi importu na indywidualne zamówienie.",
-    "added_at": "2026-12-14",
-    "last_seen": "2026-12-14T18:19:38"
   }
 ]
