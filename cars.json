@@ -1,5 +1,48 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImqGZ.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4-Matic AMG",
+    "price": 76000,
+    "year": 2019,
+    "mileage": 210000,
+    "power_hp": 195,
+    "score": 30,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena jak na rocznik 2019 i pakiet AMG",
+      "Sprzedaż jako osoba prywatna przy deklaracji faktury VAT 23%",
+      "Nierealny termin ważności badania technicznego i OC"
+    ],
+    "summary": "Cena pojazdu jest drastycznie zaniżona w stosunku do rocznika i bogatego wyposażenia, co wskazuje na wysokie ryzyko oszustwa. Wymagana jest szczególna ostrożność i weryfikacja pojazdu przed podejmowaniem jakichkolwiek kroków.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T08:56:35"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImAbr.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D4 Geartronic Inscription",
+    "price": 93900,
+    "year": 2021,
+    "mileage": 180000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT-marża",
+      "Rozbieżność rocznika: w parametrach 2021, w opisie produkcja 2020"
+    ],
+    "summary": "Pojazd z importu w bogatej wersji wyposażenia Inscription z deklarowaną pełną historią serwisową w ASO Volvo. Sprzedaż odbywa się w oparciu o procedurę VAT marża, a faktyczny rok produkcji to 2020.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T08:56:35"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Imw4b.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 300 de 4Matic 9G-TRONIC AMG Line",
