@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Imw4b.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 300 de 4Matic 9G-TRONIC AMG Line",
+    "price": 9990,
+    "year": 2022,
+    "mileage": 149000,
+    "power_hp": 306,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Bardzo niska cena w stosunku do rocznika i wersji (potencjalna pomyłka w ogłoszeniu)",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes E 300 de z rocznika 2022 oferuje bogate wyposażenie, napęd 4Matic i możliwość odliczenia VAT 23%. Należy jednak dokładnie zweryfikować stan techniczny oraz powód niezwykle niskiej ceny podanej w ogłoszeniu.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T07:57:32"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImpjH.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 2.0 TDI S tronic",
