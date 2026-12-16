@@ -1,5 +1,43 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImBOK.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D4 SCR Kinetic",
+    "price": 64900,
+    "year": 2018,
+    "mileage": 260000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Oferta prywatna bez wzmianki o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Volvo V90 z 2018 roku z silnikiem diesla 2.0 o mocy 190 KM i przebiegiem 260 tys. km prezentuje się interesująco dzięki serwisowaniu w ASO oraz bogatemu wyposażeniu z zakresu bezpieczeństwa. Samochód ma jednak spory przebieg, co wymaga dokładnej weryfikacji stanu technicznego przed zakupem.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T19:38:40"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImEoY.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 45 AMG 4-Matic",
+    "price": 2900,
+    "year": 2014,
+    "mileage": 139000,
+    "power_hp": 360,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T19:38:40"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImCpq.html",
     "source": "otomoto",
     "title": "BMW Seria 5",
