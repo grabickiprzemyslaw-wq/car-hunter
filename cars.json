@@ -1,5 +1,71 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImEzx.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
+    "price": 47900,
+    "year": 2016,
+    "mileage": 241121,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena jak na poliftowe Audi A6 z 2016 roku",
+      "Sprzedaż na fakturę VAT-marża",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Pojazd pochodzi z Niemiec, jest zarejestrowany w Polsce i według deklaracji w pełni bezwypadkowy oraz serwisowany w ASO. Ze względu na cenę znacznie poniżej średniej rynkowej dla tego rocznika zalecana jest szczegółowa weryfikacja historii i stanu technicznego.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T20:40:54"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImBad.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI Quattro Advanced S tronic",
+    "price": 9490,
+    "year": 2020,
+    "mileage": 134243,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena w nagłówku (9 490 zł) to oczywista pomyłka względem opisu (94 900 zł)",
+      "Brak jednoznacznego potwierdzenia pełnej faktury VAT 23%",
+      "Część kluczowego wyposażenia oznaczona jako 'do potwierdzenia'"
+    ],
+    "summary": "Samochód z polskiego rynku oferowany przez autoryzowany salon po przeglądzie przedsprzedażowym. Oferta wymaga weryfikacji formy sprzedaży (faktura VAT czy marża) oraz wyposażenia oznaczonego jako niepewne.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T20:40:54"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImDVY.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TFSI ultra S tronic",
+    "price": 5790,
+    "year": 2016,
+    "mileage": 154412,
+    "power_hp": 190,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Błąd w cenie w nagłówku (5 790 zł zamiast 57 900 zł)",
+      "Brak jednoznacznego potwierdzenia faktury VAT 23%",
+      "Pojazd sprowadzony z Danii"
+    ],
+    "summary": "Audi A4 B9 z silnikiem 2.0 TFSI sprowadzone z Danii, oferowane przez Autohero z roczną gwarancją. Przed zakupem warto zweryfikować duńską historię przebiegu w publicznych rejestrach oraz formę sprzedaży.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T20:40:54"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImBOK.html",
     "source": "otomoto",
     "title": "Volvo V90 D4 SCR Kinetic",
@@ -1455,184 +1521,5 @@
     "summary": "Pojazd kusi bogatym wyposażeniem oraz niską ceną, jednak wymaga opłacenia wysokiej akcyzy ze względu na pojemność 3.0 l. Z powodu ceny znacznie odbiegającej od średniej rynkowej zalecana jest ostrożność i weryfikacja faktycznego stanu technicznego.",
     "added_at": "2026-12-15",
     "last_seen": "2026-12-15T22:15:21"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IhIts.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI mHEV Quattro Advanced S tronic",
-    "price": 98449,
-    "year": 2022,
-    "mileage": 87117,
-    "power_hp": 204,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Oferowany samochód pochodzi z polskiego salonu, ma udokumentowaną historię serwisową i jest sprzedawany na pełną fakturę VAT 23%. To pewna i dobrze wyposażona oferta z pewnego źródła flotowego.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T20:21:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImqZx.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d Avantgarde",
-    "price": 95817,
-    "year": 2022,
-    "mileage": 254908,
-    "power_hp": 195,
-    "score": 50,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wysoki przebieg jak na rocznik 2022 (254 908 km)"
-    ],
-    "summary": "Mercedes E 220 d z 2022 roku z bogatym wyposażeniem i pełną fakturą VAT 23%. Głównym mankamentem jest bardzo wysoki przebieg, jednak pojazd posiada historię serwisową w ASO oraz deklarację bezwypadkowości.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T20:21:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImsEx.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 40 TDI S tronic sport",
-    "price": 96900,
-    "year": 2019,
-    "mileage": 186000,
-    "power_hp": 204,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Audi A6 Avant z 2019 roku z bogatym wyposażeniem, w tym reflektorami Matrix i Webasto. Oferta wygląda obiecująco ze względu na deklarowany bezwypadkowy stan i serwisowanie, jednak sprzedaż odbywa się na podstawie faktury VAT marża.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T20:21:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImsRC.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 40 TDI mHEV Quattro Sport S tronic",
-    "price": 97000,
-    "year": 2021,
-    "mileage": 139000,
-    "power_hp": 204,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Przetarcie tylnego zderzaka po lewej stronie"
-    ],
-    "summary": "Audi A6 Avant z polskiego salonu, bezwypadkowe i regularnie serwisowane z bogatym wyposażeniem. Jedynym mankamentem jest drobne przetarcie tylnego zderzaka widoczne na zdjęciach.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T20:21:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImuvJ.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 300 de 9G-TRONIC Avantgarde",
-    "price": 6870,
-    "year": 2020,
-    "mileage": 118966,
-    "power_hp": 306,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Import z Niemiec (brak polskiego salonu lub historii ASO potwierdzonej w kraju)"
-    ],
-    "summary": "Mercedes C 300 de to oszczędna hybryda Plug-in z bogatym wyposażeniem, oferowana przez duży komis z opcją zwrotu. Należy jednak pamiętać o zakupie na podstawie faktury VAT marża oraz zagranicznym pochodzeniu pojazdu.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T20:21:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6Imu5Y.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLC 250 4-Matic",
-    "price": 99000,
-    "year": 2019,
-    "mileage": 95000,
-    "power_hp": 211,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Oferta od osoby prywatnej bez informacji o wystawianiu faktury VAT"
-    ],
-    "summary": "Mercedes GLC 250 4-Matic od pierwszego właściciela z polskiego salonu i pełną historią serwisową w ASO. Auto bezwypadkowe, z bogatym wyposażeniem AMG i po dużym serwisie.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T20:21:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Imu3m.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
-    "price": 56900,
-    "year": 2015,
-    "mileage": 263000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Sprzedaż przez osobę prywatną (brak pełnej faktury VAT 23%)"
-    ],
-    "summary": "Audi A6 Avant z 2015 roku oferuje bogate wyposażenie, w tym reflektory Matrix i fotele S-line, a także deklarowany bezwypadkowy stan i serwisowanie. Atrakcyjna cena 56 900 zł za wersję 2.0 TDI 190 KM z automatyczną skrzynią S tronic wymaga jednak weryfikacji historii pojazdu oraz stanu technicznego na miejscu.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T20:21:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImoJh.html",
-    "source": "otomoto",
-    "title": "Volvo V90 D4",
-    "price": 65900,
-    "year": 2017,
-    "mileage": 303600,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Auto sprowadzone z zagranicy (Niemcy)"
-    ],
-    "summary": "Volvo V90 z bogatym wyposażeniem Cross Country, napędem AWD i manualną skrzynią biegów. Oferta zawiera raport DEKRA oraz potwierdzony serwis, jednak sprzedaż odbywa się na podstawie faktury VAT-marża.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T20:21:09"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-2-0-cm-benzyna-t6-2017-r-4x4-super-stan-okazja-gwarancja-na-rok-CID5-ID1dcjko.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 990,
-    "year": 2017,
-    "mileage": 220000,
-    "power_hp": 320,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T20:21:09"
   }
 ]
