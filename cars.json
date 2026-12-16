@@ -1,5 +1,84 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6ImvtH.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 200 4-Matic",
+    "price": 81900,
+    "year": 2021,
+    "mileage": 238650,
+    "power_hp": 197,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Mercedes GLC 200 4-Matic z 2021 roku oferowany jest przez polski salon, z pełną fakturą VAT oraz deklaracją o bezwypadkowości i serwisowaniu w ASO. Głównym czynnikiem do rozważenia pozostaje stosunkowo wysoki przebieg (ponad 238 tys. km) jak na rocznik auta.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T04:44:56"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2-0-diesel-mild-hybrid-inscription-box-dachowy-thule-stan-idealny-po-serwisie-bez-wkladu-finansowego-CID5-ID1cOHYS.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 84100,
+    "year": 2020,
+    "mileage": 215000,
+    "power_hp": 0,
+    "score": 40,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Błędna moc w parametrach (1 969 KM)",
+      "Brak jasnej informacji o fabrycznym pochodzeniu z polskiego salonu (wzmianka o kraju pochodzenia: Polska)"
+    ],
+    "summary": "Volvo XC60 z 2020 roku w bogatej wersji Inscription, sprzedawane na fakturę VAT 23%. Samochód jest po serwisie w ASO, z przebiegiem 215 tys. km i dodatkowym wyposażeniem (box Thule).",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T04:44:56"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-seria-520d-xdrive-CID5-ID1dC1sb.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 2000,
+    "year": 2017,
+    "mileage": 343309,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Bardzo duży przebieg powyżej 340 tys. km",
+      "Umowa kupna-sprzedaży (brak FV23)",
+      "Uszkodzona tylna lampa"
+    ],
+    "summary": "BMW 520d z dużym przebiegiem, ale z bardzo bogatą i udokumentowaną historią serwisową w ASO oraz u mechaników. Samochód wymagał wielu kosztownych napraw w ostatnich latach, co warto wziąć pod uwagę przed zakupem.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T04:44:56"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6ImuYH.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 300 4Matic 9G-TRONIC AMG Line",
+    "price": 86400,
+    "year": 2021,
+    "mileage": 89342,
+    "power_hp": 258,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T04:44:56"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImrgM.html",
     "source": "otomoto",
     "title": "BMW Seria 5",
@@ -1153,68 +1232,5 @@
     "summary": "Volvo V90 z 2019 roku w wersji Inscription oferowane jest przez osobę prywatną w atrakcyjnej cenie. Samochód ma przebieg 285 000 km i pochodzi z Holandii, jednak sprzedający deklaruje brak wypadków oraz oryginalny lakier.",
     "added_at": "2026-12-15",
     "last_seen": "2026-12-15T06:38:40"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImqRE.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI DPF clean diesel quattro S tronic sport selection",
-    "price": 49900,
-    "year": 2014,
-    "mileage": 229688,
-    "power_hp": 245,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Import ze Szwajcarii (koszty dodatkowe i potencjalna historia zagraniczna)"
-    ],
-    "summary": "Audi A6 Avant 3.0 TDI z 2014 roku to dobrze wyposażona wersja z pakietem S Line i napędem quattro z pewnego źródła szwajcarskiego. Samochód jest gotowy do rejestracji, jednak przed zakupem warto zweryfikować jego historię za pomocą numeru VIN.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T04:38:05"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6ImpVU.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLA 220 d 8G-DCT AMG Line",
-    "price": 99900,
-    "year": 2020,
-    "mileage": 148700,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Mercedes-Benz GLA 220 d z 2020 roku oferowany jest z bogatym wyposażeniem oraz deklarowanym bezwypadkowym stanem i historią w ASO. Przed zakupem warto jednak zweryfikować stan techniczny pojazdu na niezależnej stacji diagnostycznej.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T04:38:05"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImoDH.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TDI quattro sport",
-    "price": 49999,
-    "year": 2015,
-    "mileage": 270000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "brak numeru VIN w ogłoszeniu",
-      "samochód sprowadzony z zagranicy"
-    ],
-    "summary": "Audi Q5 z 2015 roku w wersji z silnikiem 2.0 TDI o mocy 190 KM i napędem quattro oferuje bogate wyposażenie oraz atrakcyjną cenę. Przed zakupem warto jednak dokładnie zweryfikować stan techniczny oraz historię pojazdu sprowadzonego z zagranicy.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T04:38:05"
   }
 ]
