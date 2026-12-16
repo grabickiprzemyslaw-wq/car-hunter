@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6ImvfA.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad 2.0 TFSI Quattro",
+    "price": 38900,
+    "year": 2014,
+    "mileage": 181100,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A4 Allroad z 2014 roku oferuje bogate wyposażenie, stały napęd quattro oraz serwis w ASO, jednak sprzedawane jest na podstawie faktury VAT-marża. Przed zakupem warto zweryfikować stan techniczny oraz historię pojazdu na podstawie numeru VIN.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T09:52:31"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImqGZ.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 4-Matic AMG",
@@ -1273,66 +1294,5 @@
     "summary": "",
     "added_at": "2026-12-15",
     "last_seen": "2026-12-15T12:31:26"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImlXv.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d",
-    "price": 65900,
-    "year": 2018,
-    "mileage": 174000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Rozbieżność roku produkcji (w parametrach 2018, w opisie 2017)",
-      "Sprzedaż na fakturę VAT-marża"
-    ],
-    "summary": "Egzemplarz sprowadzony, zarejestrowany w Polsce i deklarowany jako bezwypadkowy oraz serwisowany w ASO. Warto jednak zweryfikować faktyczny rok produkcji z uwagi na sprzeczne informacje w treści ogłoszenia.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T09:01:57"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImsfZ.html",
-    "source": "otomoto",
-    "title": "Volvo V90",
-    "price": 99850,
-    "year": 2020,
-    "mileage": 127000,
-    "power_hp": 235,
-    "score": 2,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Podejrzanie niska cena jak na rocznik 2020 i tak bogatą wersję",
-      "Brak faktury VAT 23% (sprzedaż prywatna)",
-      "Anomalie w datach ogłoszenia (rok 2026) oraz tylko 5 zdjęć"
-    ],
-    "summary": "Bardzo bogato wyposażony egzemplarz Cross Country PRO z pneumatyką, HUD i masażami. Z uwagi na podejrzanie okazyjną cenę i nietypowe daty w ogłoszeniu, zalecana jest ostrożność i weryfikacja VIN.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T09:01:57"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-2-0-cm-benzyna-t6-2017-r-4x4-super-stan-okazja-gwarancja-na-rok-CID5-ID1dcjko.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 990,
-    "year": 2017,
-    "mileage": 220000,
-    "power_hp": 320,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T09:01:57"
   }
 ]
