@@ -1,5 +1,66 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImuO7.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Quattro S tronic",
+    "price": 64900,
+    "year": 2016,
+    "mileage": 193893,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża (brak pełnego VAT 23%)",
+      "Samochód sprowadzony ze Szwecji (wymaga weryfikacji w szwedzkim rejestrze)"
+    ],
+    "summary": "Dobrze wyposażony egzemplarz z napędem Quattro i reflektorami Matrix LED, deklarowany jako bezwypadkowy i serwisowany w ASO. Przed zakupem warto bezpłatnie zweryfikować przebieg oraz historię w szwedzkiej bazie pojazdów.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T12:52:20"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImASR.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 45 AMG 4-Matic",
+    "price": 99000,
+    "year": 2015,
+    "mileage": 151000,
+    "power_hp": 360,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Trzeci właściciel pojazdu",
+      "Letnie opony 19 cali do wymiany",
+      "Aktywna kontrolka błędu na desce (brak czujników TPMS w kołach zimowych)"
+    ],
+    "summary": "Pojazd od osoby prywatnej w charakterystycznej konfiguracji z deklarowaną bezwypadkowością i garażowaniem. Wymaga jednak zakupu nowych opon letnich oraz dokupienia czujników ciśnienia do kół zimowych.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T12:52:20"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6Imvfo.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad 40 TDI mHEV Quattro S tronic",
+    "price": 69900,
+    "year": 2021,
+    "mileage": 215000,
+    "power_hp": 204,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T12:52:20"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImssC.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C",
@@ -1380,44 +1441,5 @@
     "summary": "Atrakcyjnie wyceniony Jaguar XF z bogatym wyposażeniem, napędem AWD i deklarowanym bezwypadkowym stanem. Warto jednak zweryfikować historię pojazdu za pomocą numeru VIN oraz sprawdzić oferowaną formę sprzedaży.",
     "added_at": "2026-12-15",
     "last_seen": "2026-12-15T14:54:40"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Imt8L.html",
-    "source": "otomoto",
-    "title": "Audi Q5 40 TDI Quattro S tronic",
-    "price": 82900,
-    "year": 2017,
-    "mileage": 172516,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzeczności między opisem a listą wyposażenia (np. ksenony vs LED, tapicerka materiałowa vs skórzana)",
-      "Brak faktury VAT 23% (ogłoszenie od osoby prywatnej)"
-    ],
-    "summary": "Pojazd zarejestrowany w Polsce i serwisowany w ASO z popularnym napędem quattro oraz silnikiem 2.0 TDI. Przed zakupem warto zweryfikować faktyczne wyposażenie ze względu na rozbieżności między treścią opisu a zaznaczonymi opcjami.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T12:31:26"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6ImsWc.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLC 300 4Matic 9G-TRONIC",
-    "price": 69900,
-    "year": 2016,
-    "mileage": 140088,
-    "power_hp": 245,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T12:31:26"
   }
 ]
