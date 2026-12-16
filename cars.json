@@ -1,5 +1,64 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImDMi.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI mHEV S Line S tronic",
+    "price": 93480,
+    "year": 2021,
+    "mileage": 150000,
+    "power_hp": 204,
+    "score": 85,
+    "fv23": true,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Atrakcyjna oferta dobrze wyposażonego Audi A4 Avant z pewną historią i pełnym serwisem ASO. Pojazd bezwypadkowy, z polską rejestracją i możliwością odliczenia VAT.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T15:41:38"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImCF7.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant",
+    "price": 57900,
+    "year": 2017,
+    "mileage": 149122,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Audi A4 Avant z 2017 roku z silnikiem 2.0 TDI o mocy 190 KM jest bezwypadkowe, sprowadzone z Niemiec i posiada udokumentowaną historię ASO. Pojazd oferuje bogate wyposażenie, w tym nawigację, fotele z masażem oraz pełną gotowość do rejestracji.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T15:41:38"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6ImDJt.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa A 250 E AMG Line 8G-DCT",
+    "price": 99900,
+    "year": 2021,
+    "mileage": 53100,
+    "power_hp": 218,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT Marża zamiast pełnego VAT 23%",
+      "Cena zależna od finansowania oferowanego przez sprzedawcę"
+    ],
+    "summary": "Mercedes A250e pochodzi z polskiego salonu, jest bezwypadkowy i regularnie serwisowany w ASO. Atrakcyjna oferta z pakietem AMG Line, choć sprzedaż odbywa się na podstawie faktury VAT marża.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T15:41:38"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/bmw-535d-f11-xd-luxury-kamery-360-panorama-akty-temp-full-opcja-CID5-IDWasEU.html?search_reason=search%7Corganic",
     "source": "olx",
     "title": "Powiadomienia",
@@ -1518,26 +1577,5 @@
     "summary": "Oferta dotyczy cesji leasingu operacyjnego Volvo XC40 z polskiego salonu i ASO. Cena w ogłoszeniu to suma pozostałych rat oraz wykupu.",
     "added_at": "2026-12-15",
     "last_seen": "2026-12-15T16:38:47"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6Imue5.html",
-    "source": "otomoto",
-    "title": "Jaguar XF 25d AWD Prestige",
-    "price": 56500,
-    "year": 2018,
-    "mileage": 111000,
-    "power_hp": 240,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak jasnej informacji o pełnej fakturze VAT 23%",
-      "Import z Niemiec"
-    ],
-    "summary": "Atrakcyjnie wyceniony Jaguar XF z bogatym wyposażeniem, napędem AWD i deklarowanym bezwypadkowym stanem. Warto jednak zweryfikować historię pojazdu za pomocą numeru VIN oraz sprawdzić oferowaną formę sprzedaży.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T14:54:40"
   }
 ]
