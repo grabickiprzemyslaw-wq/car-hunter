@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImEae.html",
+    "source": "otomoto",
+    "title": "Audi Q5 40 TDI mHEV Quattro Advanced S tronic",
+    "price": 98800,
+    "year": 2021,
+    "mileage": 145310,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Auto sprowadzone (brak polskiego salonu)"
+    ],
+    "summary": "Audi Q5 z 2021 roku oferuje bogate wyposażenie oraz napęd Quattro, a sprzedający deklaruje bezwypadkowość i serwisowanie. Należy jednak pamiętać, że pojazd jest sprowadzony i sprzedawany na fakturę VAT marża.",
+    "added_at": "2026-12-16",
+    "last_seen": "2026-12-16T22:34:46"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImEzx.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
@@ -1479,47 +1500,5 @@
     "summary": "",
     "added_at": "2026-12-16",
     "last_seen": "2026-12-16T00:17:18"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6Imwjg.html",
-    "source": "otomoto",
-    "title": "Audi Q3",
-    "price": 97666,
-    "year": 2019,
-    "mileage": 107120,
-    "power_hp": 230,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża (brak pełnego VAT 23%)",
-      "Samochód sprowadzony ze Szwajcarii, jeszcze niezarejestrowany w Polsce"
-    ],
-    "summary": "Bogato wyposażone Audi Q3 45 TFSI z napędem quattro i potwierdzoną historią serwisowania w ASO. Przed zakupem warto dokładnie zweryfikować historię ubezpieczeniową ze Szwajcarii oraz kwestię opłat celno-skarbowych.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T22:15:21"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImtvJ.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant",
-    "price": 49900,
-    "year": 2017,
-    "mileage": 283000,
-    "power_hp": 218,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena do opłat (wysoki koszt akcyzy 18,6% dla silnika 3.0)",
-      "Podejrzanie niska cena rynkowa jak na Audi A6 C7 z 2017 roku"
-    ],
-    "summary": "Pojazd kusi bogatym wyposażeniem oraz niską ceną, jednak wymaga opłacenia wysokiej akcyzy ze względu na pojemność 3.0 l. Z powodu ceny znacznie odbiegającej od średniej rynkowej zalecana jest ostrożność i weryfikacja faktycznego stanu technicznego.",
-    "added_at": "2026-12-15",
-    "last_seen": "2026-12-15T22:15:21"
   }
 ]
