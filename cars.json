@@ -1,5 +1,89 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6ImGFe.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 2.0 TFSI quattro S tronic sport",
+    "price": 42990,
+    "year": 2019,
+    "mileage": 89330,
+    "power_hp": 252,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Ekstremalnie zaniżona cena (prawdopodobnie odstępne leasingu lub oszustwo)",
+      "Podejrzenie importu z USA (adres e-mail artamerica)"
+    ],
+    "summary": "Cena 42 990 zł za Audi A5 z 2019 roku jest rażąco zaniżona względem rynku, co sugeruje ukryte koszty leasingu, auto powypadkowe lub próbę wyłudzenia. Oferta wymaga zachowania najwyższej ostrożności i dokładnego prześwietlenia historii pojazdu.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T12:49:09"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a3-sportback-ID6ImG2y.html",
+    "source": "otomoto",
+    "title": "Audi A3 Sportback 40 e-tron S tronic design",
+    "price": 68999,
+    "year": 2020,
+    "mileage": 62000,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT-Marża (brak pełnego odliczenia VAT 23%)",
+      "Niespójności w opisie wyposażenia (jednoczesne wskazanie reflektorów ksenonowych i LED)"
+    ],
+    "summary": "Atrakcyjna hybryda plug-in z udokumentowanym, niskim przebiegiem sprowadzona z Niemiec i sprzedawana przez komis. Przed zakupem warto dokładnie zweryfikować stan degradacji baterii trakcyjnej oraz historię szkodową w bazach zagranicznych.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T12:49:09"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImG3E.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA",
+    "price": 69800,
+    "year": 2019,
+    "mileage": 170000,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak sprecyzowania czy faktura to pełny VAT 23% czy procedura marży",
+      "Sprzeczność: zaznaczony pierwszy właściciel w parametrach, a auto jest sprowadzone przez komis"
+    ],
+    "summary": "Atrakcyjnie skonfigurowany CLA 250 z deklaracją bezwypadkowości i serwisowania w ASO. Przed zakupem warto potwierdzić historię zagraniczną pojazdu oraz dokładny rodzaj wystawianej faktury.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T12:49:09"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v40-momentum-2-0-diesel-190-km-268-tkm-przebiegu-bezwypadkowy-bardzo-zadbany-egzemplarz-CID5-ID1dyRlL.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 22500,
+    "year": 2014,
+    "mileage": 268590,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Podejrzanie niska cena jak na rocznik 2014 i silnik 190 KM",
+      "Nazwa sugerująca komis (Best Cars Poznań), a sprzedaż na umowę k-s jako osoba prywatna"
+    ],
+    "summary": "Cena pojazdu jest znacznie poniżej wartości rynkowej dla modelu V40 z 2014 roku z mocnym silnikiem D4. Dodatkowo profil firmowy sprzedający auto na umowę kupna-sprzedaży wymaga zachowania dużej ostrożności i weryfikacji historii.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T12:49:09"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImFPw.html",
     "source": "otomoto",
     "title": "BMW Seria 5 530e",
@@ -814,66 +898,5 @@
     "summary": "Mercedes E 220 d z 2019 roku w bogatej wersji wyposażenia z polskim ASO i deklarowanym bezwypadkowym stanem. Atrakcyjna cena 75 800 zł przy przebiegu 239 tys. km, sprzedawany na podstawie faktury VAT marża.",
     "added_at": "2026-12-16",
     "last_seen": "2026-12-16T13:56:07"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImuO7.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Quattro S tronic",
-    "price": 64900,
-    "year": 2016,
-    "mileage": 193893,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża (brak pełnego VAT 23%)",
-      "Samochód sprowadzony ze Szwecji (wymaga weryfikacji w szwedzkim rejestrze)"
-    ],
-    "summary": "Dobrze wyposażony egzemplarz z napędem Quattro i reflektorami Matrix LED, deklarowany jako bezwypadkowy i serwisowany w ASO. Przed zakupem warto bezpłatnie zweryfikować przebieg oraz historię w szwedzkiej bazie pojazdów.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T12:52:20"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImASR.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz CLA 45 AMG 4-Matic",
-    "price": 99000,
-    "year": 2015,
-    "mileage": 151000,
-    "power_hp": 360,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Trzeci właściciel pojazdu",
-      "Letnie opony 19 cali do wymiany",
-      "Aktywna kontrolka błędu na desce (brak czujników TPMS w kołach zimowych)"
-    ],
-    "summary": "Pojazd od osoby prywatnej w charakterystycznej konfiguracji z deklarowaną bezwypadkowością i garażowaniem. Wymaga jednak zakupu nowych opon letnich oraz dokupienia czujników ciśnienia do kół zimowych.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T12:52:20"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6Imvfo.html",
-    "source": "otomoto",
-    "title": "Audi A4 Allroad 40 TDI mHEV Quattro S tronic",
-    "price": 69900,
-    "year": 2021,
-    "mileage": 215000,
-    "power_hp": 204,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T12:52:20"
   }
 ]
