@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6ImHek.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 45 TFSI Quattro S tronic",
+    "price": 99900,
+    "year": 2019,
+    "mileage": 59345,
+    "power_hp": 245,
+    "score": 67,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Bardzo atrakcyjna oferta na krajowe Audi A5 z niskim przebiegiem, fabrycznym lakierem i pełną fakturą VAT 23%. Egzemplarz jest bogato wyposażony (nagłośnienie Bang & Olufsen, pakiet S line) oraz regularnie serwisowany w ASO.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T20:37:53"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImFYu.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
+    "price": 48900,
+    "year": 2016,
+    "mileage": 281000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT-marża",
+      "Wysoki przebieg (281 000 km)"
+    ],
+    "summary": "Pojazd sprowadzony, jednak z udokumentowanym przebiegiem w ASO i deklaracją pełnej bezwypadkowości. Ze względu na przebieg oraz skrzynię S tronic zalecana jest wnikliwa diagnostyka stanu technicznego napędu.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T20:37:53"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImIpU.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 250 4Matic 7G-DCT Sport",
+    "price": 58900,
+    "year": 2015,
+    "mileage": 198000,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża (brak pełnego odliczenia VAT 23%)",
+      "Auto sprowadzone ze Szwajcarii (wymaga weryfikacji opłat celno-skarbowych)"
+    ],
+    "summary": "Atrakcyjnie skonfigurowany egzemplarz z napędem 4Matic i deklarowanym serwisem ASO. Przed zakupem warto potwierdzić bezwypadkowość z szwajcarskich rejestrów oraz stan skrzyni 7G-DCT przy przebiegu blisko 200 tys. km.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T20:37:53"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImIgu.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 2.0 TDI ultra S tronic",
