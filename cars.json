@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://vehis.pl/wyszukaj/oferta/citroen/c3-aircross/7903167f-4268-4a7f-81f7-37d5f84272ed",
+    "source": "Vehis",
+    "title": "CITROEN C3 Aircross C3 Aircross 1.2 PureTech Plus S&S",
+    "price": 80000,
+    "year": 2024,
+    "mileage": 5200,
+    "power_hp": 110,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Błędna moc w nagłówku (200 KM zamiast 110 KM)",
+      "Niespójności w podanej cenie pojazdu",
+      "Brak numeru VIN"
+    ],
+    "summary": "Samochód z rocznika 2024 z minimalnym przebiegiem oferowany przez platformę leasingową. W ogłoszeniu występują błędy w parametrach (zawyżona moc w tytule) oraz niespójne kwoty zakupu.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T09:48:05"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6ImFxA.html",
     "source": "otomoto",
     "title": "Jaguar XF",
