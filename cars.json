@@ -1,5 +1,48 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImEKq.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 400 4-Matic 9G-TRONIC",
+    "price": 86900,
+    "year": 2016,
+    "mileage": 196635,
+    "power_hp": 333,
+    "score": 50,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Auto wyrejestrowane w Niemczech bez ważnego przeglądu TÜV",
+      "Pęknięcie/przytarcie na zderzaku do naprawy lakierniczej",
+      "Przetarcia czerwonej skóry na boczku fotela"
+    ],
+    "summary": "Bogato wyposażony Mercedes C 400 z mocnym silnikiem V6 i pakietem AMG sprzedawany jest jako używany sprowadzony z Niemiec. Pojazd wymaga opłat celno-skarbowych oraz drobnych napraw estetycznych lakieru i wnętrza.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T05:43:43"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImENn.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant",
+    "price": 85555,
+    "year": 2019,
+    "mileage": 149800,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura marża zamiast pełnego VAT 23%",
+      "Konieczność kontaktu telefonicznego przed przyjazdem"
+    ],
+    "summary": "Audi A6 Avant z 2019 roku ma bogate wyposażenie, sprawdzonego pierwszego właściciela oraz potwierdzoną historię serwisową w ASO. Oferta wydaje się interesująca, choć sprzedający oferuje fakturę marżową.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T05:43:43"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Imq6k.html",
     "source": "otomoto",
     "title": "Volvo V90",
