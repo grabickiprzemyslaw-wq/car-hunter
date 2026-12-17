@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImIJn.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI DPF clean diesel quattro S tronic S line Sportpaket",
+    "price": 79900,
+    "year": 2020,
+    "mileage": 146415,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża",
+      "Przesadny, typowo handlarski styl opisu ('1000000% bezwypadkowy')",
+      "Pojazd świeżo sprowadzony z zagranicy"
+    ],
+    "summary": "Audi A4 w bogatej wersji S line z napędem quattro i deklarowaną pełną historią serwisową ASO. Przed zakupem warto zweryfikować stan powłoki lakierniczej oraz historię sprowadzonego z Niemiec egzemplarza.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T22:36:01"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImI1E.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C",
@@ -1036,26 +1058,5 @@
     "summary": "Audi A6 Avant z silnikiem 3.0 TDI i napędem Quattro to dynamiczne i dobrze wyposażone auto kombi. Należy jednak wziąć pod uwagę wysoki przebieg oraz sprzedaż na podstawie faktury VAT marża.",
     "added_at": "2026-12-16",
     "last_seen": "2026-12-16T23:32:16"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImEae.html",
-    "source": "otomoto",
-    "title": "Audi Q5 40 TDI mHEV Quattro Advanced S tronic",
-    "price": 98800,
-    "year": 2021,
-    "mileage": 145310,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Auto sprowadzone (brak polskiego salonu)"
-    ],
-    "summary": "Audi Q5 z 2021 roku oferuje bogate wyposażenie oraz napęd Quattro, a sprzedający deklaruje bezwypadkowość i serwisowanie. Należy jednak pamiętać, że pojazd jest sprowadzony i sprzedawany na fakturę VAT marża.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T22:34:46"
   }
 ]
