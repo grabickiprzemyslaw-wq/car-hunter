@@ -1,5 +1,43 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImHVq.html",
+    "source": "otomoto",
+    "title": "Audi Q7 3.0 TDI ultra Quattro Tiptr",
+    "price": 94900,
+    "year": 2017,
+    "mileage": 223000,
+    "power_hp": 218,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedawca oznaczony jako osoba prywatna mimo deklaracji wystawienia faktury VAT 23%"
+    ],
+    "summary": "Pojazd z polskiego salonu od pierwszego właściciela, regularnie serwisowany w ASO i z pełną fakturą VAT 23%. Oferuje bogate wyposażenie (7 miejsc, zawieszenie pneumatyczne, ACC) oraz przejrzystą historię.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T18:42:49"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImHVa.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 250",
+    "price": 72900,
+    "year": 2014,
+    "mileage": 184600,
+    "power_hp": 211,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T18:42:49"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImHXl.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
@@ -818,89 +856,5 @@
     "summary": "",
     "added_at": "2026-12-16",
     "last_seen": "2026-12-16T19:38:40"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImCpq.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5",
-    "price": 99900,
-    "year": 2023,
-    "mileage": 211069,
-    "power_hp": 249,
-    "score": 53,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wysoki przebieg (ponad 211 tys. km) jak na rocznik 2023",
-      "Import z Włoch"
-    ],
-    "summary": "Oferta dotyczy poliftingowego BMW 530d xDrive z 2023 roku sprzedawanego na pełną fakturę VAT 23% z potwierdzoną historią ASO. Samochód sprowadzony z Włoch, co wymaga weryfikacji stanu technicznego pomimo deklarowanej bezwypadkowości.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T18:43:36"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImA5b.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 250 Avantgarde",
-    "price": 38900,
-    "year": 2014,
-    "mileage": 279000,
-    "power_hp": 211,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Mercedes E 250 Avantgarde pochodzi z polskiego salonu i jest bezwypadkowy. Atrakcyjna propozycja dla szukających dobrze wyposażonego sedana z benzynowym silnikiem.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T18:43:36"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImDY6.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC",
-    "price": 6890,
-    "year": 2019,
-    "mileage": 159778,
-    "power_hp": 194,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Samochód sprowadzony z Włoch, brak polskiego pochodzenia lub pełnej historii ASO w opisie",
-      "Cena w tekście ogłoszenia (6890 zł) znacznie różni się od standardowej rynkowej i może być błędem w systemie lub ratą"
-    ],
-    "summary": "Mercedes klasy C z 2019 roku z silnikiem diesla 194 KM oferuje bogate wyposażenie komfortowe i systemy wspomagania. Pojazd pochodzi z Włoch i jest sprzedawany przez komis.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T18:43:36"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6ImEho.html",
-    "source": "otomoto",
-    "title": "Audi A4 Allroad 40 TDI Quattro S tronic",
-    "price": 44999,
-    "year": 2016,
-    "mileage": 298000,
-    "power_hp": 190,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Wysoki przebieg (298 000 km)"
-    ],
-    "summary": "Audi A4 Allroad z 2016 roku oferuje bogate wyposażenie i udokumentowany remont skrzyni biegów, jednak wysoki przebieg wymaga dokładnej weryfikacji stanu technicznego. Oferta sprzedawana jest na podstawie faktury VAT marża.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T18:43:36"
   }
 ]
