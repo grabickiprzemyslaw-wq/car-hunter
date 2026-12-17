@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-ml-ID6HXjOe.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz ML 350 BlueTEC 4MATIC 7G-TRONIC",
+    "price": 89800,
+    "year": 2014,
+    "mileage": 106000,
+    "power_hp": 258,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T06:55:08"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImEKq.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C 400 4-Matic 9G-TRONIC",
@@ -960,85 +978,5 @@
     "summary": "Mercedes E 300 de z rocznika 2022 oferuje bogate wyposażenie, napęd 4Matic i możliwość odliczenia VAT 23%. Należy jednak dokładnie zweryfikować stan techniczny oraz powód niezwykle niskiej ceny podanej w ogłoszeniu.",
     "added_at": "2026-12-16",
     "last_seen": "2026-12-16T07:57:32"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImpjH.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI S tronic",
-    "price": 6290,
-    "year": 2017,
-    "mileage": 153128,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Audi A4 Avant z 2017 roku oferowane przez autoryzowany salon z bogatym wyposażeniem, w tym Audi Virtual Cockpit i systemami wsparcia kierowcy. Pojazd sprzedawany jest na podstawie faktury VAT marża.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T06:54:01"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImySm.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI mHEV Quattro S Line S tronic",
-    "price": 92900,
-    "year": 2021,
-    "mileage": 149000,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Samochód sprowadzony ze Szwecji do opłat",
-      "Brak pełnej faktury VAT 23%"
-    ],
-    "summary": "Audi A4 Avant z 2021 roku oferuje mocny silnik 204 KM oraz napęd Quattro i pakiet S-line. Pojazd pochodzi ze Szwecji, jest bezwypadkowy i serwisowany w ASO, jednak wymaga opłat celno-skarbowych.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T06:54:01"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Imxyb.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5",
-    "price": 55000,
-    "year": 2014,
-    "mileage": 274013,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-Marża zamiast pełnej faktury VAT 23%",
-      "Wysoki przebieg (274 013 km)"
-    ],
-    "summary": "BMW Seria 5 z 2014 roku z silnikiem 2.0d o mocy 190 KM sprowadzone z Holandii, oferowane na fakturę VAT-marża. Samochód prezentuje się atrakcyjnie wizualnie i ma pełną historię serwisową w ASO, jednak wymaga akceptacji dość dużego przebiegu.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T06:54:01"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gls-ID6ImuPz.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLS 450 4Matic 9G-TRONIC Exclusive",
-    "price": 62900,
-    "year": 2018,
-    "mileage": 84252,
-    "power_hp": 367,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T06:54:01"
   }
 ]
