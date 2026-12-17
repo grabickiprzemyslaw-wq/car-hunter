@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImFJK.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI S tronic design",
+    "price": 84900,
+    "year": 2020,
+    "mileage": 239000,
+    "power_hp": 204,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak informacji o pełnej fakturze VAT 23% (sprzedaż na podstawie zwolnienia z PCC)"
+    ],
+    "summary": "Audi A6 Avant z 2020 roku prezentuje się jako bogato wyposażona i regularnie serwisowana w ASO oferta z polskiej rejestracji. Pojazd ma jednak dość wysoki przebieg (239 000 km), co warto uwzględnić podczas oględzin.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T15:40:58"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImGVs.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro (clean diesel) S tronic",
+    "price": 49900,
+    "year": 2014,
+    "mileage": 299999,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Rozbieżność w przebiegu między ogłoszeniem (299 999 km) a treścią opisu (306 678 km)",
+      "Import ze Szwecji"
+    ],
+    "summary": "Audi Q5 z 2014 roku oferuje bogate wyposażenie oraz udokumentowaną historię serwisową i szwedzkie pochodzenie. Należy jednak zwrócić uwagę na rozbieżności we wskazaniach przebiegu w ogłoszeniu oraz fakt, że pojazd sprzedawany jest na marżę, a nie pełną fakturę VAT 23%.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T15:40:58"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-f11-2-0d-xdrive-m-pakiet-2016r-CID5-ID1dEo1n.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 49900,
+    "year": 2016,
+    "mileage": 228212,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak informacji o historii pojazdu i pochodzeniu w treści ogłoszenia",
+      "Sprzedaż przez osobę prywatną na umowę (brak faktury VAT 23%)"
+    ],
+    "summary": "BMW F11 z 2016 roku z silnikiem 2.0d o mocy 190 KM, napędem Xdrive i M-Pakietem wystawione jest przez osobę prywatną. Oferta nie zawiera informacji o polskim salonie lub historii ASO, dlatego przed zakupem warto dokładnie zweryfikować stan techniczny i historię pojazdu.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T15:40:58"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImHij.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
@@ -923,47 +986,5 @@
     "summary": "Mercedes A250e pochodzi z polskiego salonu, jest bezwypadkowy i regularnie serwisowany w ASO. Atrakcyjna oferta z pakietem AMG Line, choć sprzedaż odbywa się na podstawie faktury VAT marża.",
     "added_at": "2026-12-16",
     "last_seen": "2026-12-16T15:41:38"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-535d-f11-xd-luxury-kamery-360-panorama-akty-temp-full-opcja-CID5-IDWasEU.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 62500,
-    "year": 2016,
-    "mileage": 174400,
-    "power_hp": 313,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Kierownica po prawej stronie",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "BMW 535d F11 z bogatym wyposażeniem Luxury i mocnym silnikiem 313 KM. Należy jednak zwrócić uwagę, że pojazd posiada kierownicę po prawej stronie.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T14:51:06"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImCxq.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 250 CDI DPF BlueEFFICIENCY Avantgarde",
-    "price": 39900,
-    "year": 2015,
-    "mileage": 229000,
-    "power_hp": 204,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Samochód sprowadzony z Niemiec i zarejestrowany w kraju niedawno (04.2025)"
-    ],
-    "summary": "Mercedes E 250 CDI z 2015 roku oferuje bogate wyposażenie i dynamiczny silnik diesla w rozsądnej cenie. Przed zakupem warto jednak zweryfikować numer VIN oraz sprawdzić historię pojazdu ze względu na niemieckie pochodzenie.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T14:51:06"
   }
 ]
