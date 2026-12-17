@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImHXl.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
+    "price": 77800,
+    "year": 2016,
+    "mileage": 160575,
+    "power_hp": 218,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT - Marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Audi A6 Avant z 2016 roku z silnikiem 3.0 TDI Quattro oferuje bogate wyposażenie oraz udokumentowaną historię w ASO. Oferta jest godna uwagi, choć sprzedaż odbywa się na podstawie faktury VAT-marża.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T17:34:03"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImHev.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 2.0 TDI quattro S tronic",
@@ -882,67 +902,5 @@
     "summary": "Audi A4 Allroad z 2016 roku oferuje bogate wyposażenie i udokumentowany remont skrzyni biegów, jednak wysoki przebieg wymaga dokładnej weryfikacji stanu technicznego. Oferta sprzedawana jest na podstawie faktury VAT marża.",
     "added_at": "2026-12-16",
     "last_seen": "2026-12-16T18:43:36"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-s3-ID6ImDMj.html",
-    "source": "otomoto",
-    "title": "Audi S3 2.0 TFSI Quattro S tronic",
-    "price": 81900,
-    "year": 2016,
-    "mileage": 143000,
-    "power_hp": 300,
-    "score": 55,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Atrakcyjny egzemplarz z polskiego salonu od osoby prywatnej, regularnie serwisowany i bezwypadkowy. Auto oferuje bogate wyposażenie (nagłośnienie B&O, aktywny tempomat) oraz dodatkowy komplet kół.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T17:33:41"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImDrw.html",
-    "source": "otomoto",
-    "title": "Audi Q5 40 TDI Quattro S tronic",
-    "price": 89900,
-    "year": 2019,
-    "mileage": 163000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT-marża",
-      "Błędne daty w opisie (np. serwis w 2026 roku)",
-      "Niespójność: w parametrach auto zarejestrowane w PL, w opisie po opłatach do rejestracji"
-    ],
-    "summary": "Bogato wyposażone Audi Q5 z napędem Quattro i deklarowaną historią serwisową w ASO. Pojazd pochodzi z importu i jest sprzedawany przez komis na fakturę VAT-marża.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T17:33:41"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6ImEiO.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLC",
-    "price": 77000,
-    "year": 2017,
-    "mileage": 178604,
-    "power_hp": 211,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na rocznik 2017 i pochodzenie z polskiego salonu",
-      "Błędna data przeglądu technicznego (do 12/2027)",
-      "Brak bezpośredniej informacji o fakturze VAT 23%"
-    ],
-    "summary": "Atrakcyjnie wyceniony egzemplarz z polskiego salonu z bogatym wyposażeniem i napędem 4MATIC. Ze względu na cenę wyraźnie poniżej średniej rynkowej zalecana jest szczegółowa weryfikacja historii szkodowej oraz stanu blacharsko-lakierniczego.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T17:33:41"
   }
 ]
