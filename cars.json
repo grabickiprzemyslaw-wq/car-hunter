@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-s-ID6ImG1F.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa S 350 d L 9G-TRONIC",
+    "price": 48000,
+    "year": 2016,
+    "mileage": 287372,
+    "power_hp": 258,
+    "score": 2,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Umowa kupna-sprzedaży zamiast faktury",
+      "Kupujący musi opłacić cło i podatek VAT (potencjalny import z UK)",
+      "Bardzo niska cena jak na Klasę S Long"
+    ],
+    "summary": "Mercedes S 350d w wersji Long oferuje bogate wyposażenie, jednak niska cena oraz konieczność opłacenia cła i podatku sugerują dodatkowe koszty i pochodzenie z rynku brytyjskiego. Warto dokładnie zweryfikować stan techniczny pojazdu i historię serwisową.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T10:43:10"
+  },
+  {
     "url": "https://vehis.pl/wyszukaj/oferta/citroen/c3-aircross/7903167f-4268-4a7f-81f7-37d5f84272ed",
     "source": "Vehis",
     "title": "CITROEN C3 Aircross C3 Aircross 1.2 PureTech Plus S&S",
@@ -958,26 +980,5 @@
     "summary": "",
     "added_at": "2026-12-16",
     "last_seen": "2026-12-16T10:50:39"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6ImvfA.html",
-    "source": "otomoto",
-    "title": "Audi A4 Allroad 2.0 TFSI Quattro",
-    "price": 38900,
-    "year": 2014,
-    "mileage": 181100,
-    "power_hp": 211,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A4 Allroad z 2014 roku oferuje bogate wyposażenie, stały napęd quattro oraz serwis w ASO, jednak sprzedawane jest na podstawie faktury VAT-marża. Przed zakupem warto zweryfikować stan techniczny oraz historię pojazdu na podstawie numeru VIN.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T09:52:31"
   }
 ]
