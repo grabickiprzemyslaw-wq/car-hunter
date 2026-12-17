@@ -1,5 +1,48 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6ImFxA.html",
+    "source": "otomoto",
+    "title": "Jaguar XF",
+    "price": 62000,
+    "year": 2019,
+    "mileage": 82049,
+    "power_hp": 240,
+    "score": 47,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena jak na rocznik 2019 i wersję 25d AWD",
+      "Ryzyko ukrytych opłat manipulacyjnych u dealera AAA Auto"
+    ],
+    "summary": "Atrakcyjnie wyceniony egzemplarz z polskiego salonu, od pierwszego właściciela i z możliwością odliczenia VAT. Warto jednak zachować ostrożność i dokładnie zweryfikować stan techniczny oraz ostateczną cenę pod kątem dodatkowych opłat.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T08:53:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImFlR.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI mHEV S Line S tronic",
+    "price": 79900,
+    "year": 2021,
+    "mileage": 178324,
+    "power_hp": 204,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża",
+      "Rozbieżność rocznika (tytuł 2021, data produkcji 12.2020)",
+      "Pojazd świeżo sprowadzony z Niemiec (brak rejestracji w PL)"
+    ],
+    "summary": "Dobrze wyposażone Audi A4 z silnikiem 2.0 TDI mHEV (204 KM) deklarowane jako bezwypadkowe i regularnie serwisowane w niemieckim ASO. Zakup oferowany jest na fakturę VAT marża, co wyklucza pełne odliczenie podatku przez przedsiębiorców.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T08:53:02"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-ml-ID6HXjOe.html",
     "source": "otomoto",
     "title": "Mercedes-Benz ML 350 BlueTEC 4MATIC 7G-TRONIC",
@@ -914,48 +957,5 @@
     "summary": "Audi A4 Allroad z 2014 roku oferuje bogate wyposażenie, stały napęd quattro oraz serwis w ASO, jednak sprzedawane jest na podstawie faktury VAT-marża. Przed zakupem warto zweryfikować stan techniczny oraz historię pojazdu na podstawie numeru VIN.",
     "added_at": "2026-12-16",
     "last_seen": "2026-12-16T09:52:31"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImqGZ.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4-Matic AMG",
-    "price": 76000,
-    "year": 2019,
-    "mileage": 210000,
-    "power_hp": 195,
-    "score": 30,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na rocznik 2019 i pakiet AMG",
-      "Sprzedaż jako osoba prywatna przy deklaracji faktury VAT 23%",
-      "Nierealny termin ważności badania technicznego i OC"
-    ],
-    "summary": "Cena pojazdu jest drastycznie zaniżona w stosunku do rocznika i bogatego wyposażenia, co wskazuje na wysokie ryzyko oszustwa. Wymagana jest szczególna ostrożność i weryfikacja pojazdu przed podejmowaniem jakichkolwiek kroków.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T08:56:35"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImAbr.html",
-    "source": "otomoto",
-    "title": "Volvo V90 D4 Geartronic Inscription",
-    "price": 93900,
-    "year": 2021,
-    "mileage": 180000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT-marża",
-      "Rozbieżność rocznika: w parametrach 2021, w opisie produkcja 2020"
-    ],
-    "summary": "Pojazd z importu w bogatej wersji wyposażenia Inscription z deklarowaną pełną historią serwisową w ASO Volvo. Sprzedaż odbywa się w oparciu o procedurę VAT marża, a faktyczny rok produkcji to 2020.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T08:56:35"
   }
 ]
