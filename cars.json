@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6ImHSQ.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLE 350 d 4Matic 9G-TRONIC AMG Line",
+    "price": 95900,
+    "year": 2018,
+    "mileage": 244000,
+    "power_hp": 258,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT-marża (brak pełnego odliczenia VAT 23%)",
+      "Stosunkowo wysoki przebieg (244 000 km)"
+    ],
+    "summary": "Pojazd pochodzi z polskiego salonu, był regularnie serwisowany w ASO i posiada bogate wyposażenie AMG Line wraz z historią serwisową. Minusem jest sprzedaż na fakturę VAT-marża oraz spory przebieg, wymagający weryfikacji stanu zawieszenia pneumatycznego i osprzętu silnika.",
+    "added_at": "2026-12-17",
+    "last_seen": "2026-12-17T23:31:59"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImIJn.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 2.0 TDI DPF clean diesel quattro S tronic S line Sportpaket",
@@ -1018,45 +1039,5 @@
     "summary": "Mercedes Klasa E z 2020 roku prezentuje się jako dobrze wyposażona oferta z pewną historią serwisową w ASO i deklarowanym bezwypadkowym stanem. Niskie spalanie i bogate wyposażenie podnoszą atrakcyjność auta, jednak brak podanego numeru VIN wymaga dodatkowej weryfikacji przed zakupem.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T00:55:20"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a7-ID6ImEDj.html",
-    "source": "otomoto",
-    "title": "Audi A7 Sportback 3.0 TDI Quattro Tiptr",
-    "price": 89000,
-    "year": 2015,
-    "mileage": 146000,
-    "power_hp": 320,
-    "score": 70,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "Audi A7 Sportback z 2015 roku oferuje bogate wyposażenie, w tym nagłośnienie Bang & Olufsen, noktowizor i reflektory Matrix LED. Samochód jest bezwypadkowy, zarejestrowany w Polsce i sprzedawany na pełną fakturę VAT 23%.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T23:32:16"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImEhz.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
-    "price": 54999,
-    "year": 2017,
-    "mileage": 286500,
-    "power_hp": 272,
-    "score": 8,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Wysoki przebieg (286 500 km)",
-      "Brak widocznego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A6 Avant z silnikiem 3.0 TDI i napędem Quattro to dynamiczne i dobrze wyposażone auto kombi. Należy jednak wziąć pod uwagę wysoki przebieg oraz sprzedaż na podstawie faktury VAT marża.",
-    "added_at": "2026-12-16",
-    "last_seen": "2026-12-16T23:32:16"
   }
 ]
