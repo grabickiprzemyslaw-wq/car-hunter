@@ -1,5 +1,88 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImKuD.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI quattro S tronic",
+    "price": 64990,
+    "year": 2016,
+    "mileage": 210000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-Marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Audi A6 Avant z 2016 roku z oszczędnym silnikiem 2.0 TDI i napędem quattro ma bogate wyposażenie (S-Line, Matrix LED, nagłośnienie BOSE) oraz udokumentowaną historię. Sprzedawane jest jednak na fakturę VAT-marża, co oznacza brak pełnego odliczenia VAT dla firm.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T15:38:18"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImJEQ.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro S tronic sport",
+    "price": 63700,
+    "year": 2016,
+    "mileage": 204000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Import z Francji"
+    ],
+    "summary": "Audi Q5 z 2016 roku oferuje bogate wyposażenie, napęd quattro oraz dynamiczny silnik 2.0 TDI o mocy 190 KM. Pojazd sprzedawany jest w formule VAT marża z możliwością weryfikacji stanu technicznego.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T15:38:18"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImLes.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro S tronic sport",
+    "price": 58900,
+    "year": 2016,
+    "mileage": 237838,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Auto sprowadzone z Niemiec (wymaga opłacenia rejestracji przez kupującego)"
+    ],
+    "summary": "Audi Q5 z 2016 roku z silnikiem 2.0 TDI o mocy 190 KM i napędem Quattro prezentuje się jako dobrze wyposażony i bezwypadkowy egzemplarz z Niemiec. Oferta jest wystawiona na fakturę VAT-marża przez osobę prywatną, co warto wziąć pod uwagę przy rozliczeniach.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T15:38:18"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v40-r-design-d4-pierwszy-wlasciciel-super-stan-CID5-ID19zALa.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 31700,
+    "year": 2014,
+    "mileage": 246300,
+    "power_hp": 191,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak podanego numeru VIN w ogłoszeniu",
+      "sprzedaż przez osobę prywatną na umowę"
+    ],
+    "summary": "Volvo V40 z silnikiem D4 o mocy 191 KM sprowadzone z Holandii ma udokumentowany przebieg oraz świeżo wymieniony rozrząd. Oferta wydaje się interesująca, jednak przed zakupem warto zweryfikować stan techniczny i historię pojazdu za pomocą numeru VIN.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T15:38:18"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-b-ID6ImKL2.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa B",
@@ -1287,89 +1370,5 @@
     "summary": "BMW F11 z 2016 roku z silnikiem 2.0d o mocy 190 KM, napędem Xdrive i M-Pakietem wystawione jest przez osobę prywatną. Oferta nie zawiera informacji o polskim salonie lub historii ASO, dlatego przed zakupem warto dokładnie zweryfikować stan techniczny i historię pojazdu.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T15:40:58"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImHij.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
-    "price": 50900,
-    "year": 2014,
-    "mileage": 285494,
-    "power_hp": 272,
-    "score": 18,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Import ze Szwajcarii (często auta po szkodach)",
-      "Brak wyraźnego potwierdzenia stawki VAT 23% (prawdopodobnie marża)",
-      "Wysoki przebieg wynoszący ponad 285 000 km"
-    ],
-    "summary": "Audi A6 C7 z mocnym silnikiem 3.0 TDI i napędem Quattro, serwisowane w ASO i deklarowane jako bezwypadkowe. Samochód z importu o znacznym przebiegu, co przy atrakcyjnej cenie wymaga dokładnej weryfikacji stanu technicznego.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T14:48:11"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Ik3zF.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d xDrive Sport Line",
-    "price": 79900,
-    "year": 2019,
-    "mileage": 179000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Zapis o możliwości znacznej zmiany ceny podczas zakupu",
-      "Brak podanego numeru VIN w treści ogłoszenia",
-      "Cena znacznie poniżej średniej rynkowej dla rocznika 2019 z xDrive"
-    ],
-    "summary": "Dobrze wyposażony egzemplarz z historią w polskim ASO i oryginalnym lakierem. Oferta wymaga jednak ostrożności ze względu na podejrzanie niską cenę i nietypowe zastrzeżenia prawne sprzedającego.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T14:48:11"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-f11-520d-190km-b47-8hp-brazowe-skory-panorama-touring-el-klapa-wymieniony-rozrzad-CID5-ID1dLxEh.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 45900,
-    "year": 2015,
-    "mileage": 262200,
-    "power_hp": 190,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak informacji o pochodzeniu z polskiego salonu",
-      "Wysoki przebieg (262 200 km)",
-      "Faktura VAT-marża zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Pojazd z udokumentowaną wymianą rozrządu i oryginalną powłoką lakierniczą, co jest dużym atutem przy tym przebiegu. Dobra konfiguracja z silnikiem B47, choć brak informacji o historii serwisowej w ASO.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T14:48:11"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImGLI.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d xDrive mHEV Luxury Line sport",
-    "price": 94900,
-    "year": 2021,
-    "mileage": 173050,
-    "power_hp": 190,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T14:48:11"
   }
 ]
