@@ -1,5 +1,46 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImIib.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Sportstyle Edition",
+    "price": 68900,
+    "year": 2016,
+    "mileage": 239000,
+    "power_hp": 194,
+    "score": 50,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o rodzaju wystawianej faktury (brak wzmianki o VAT 23%)"
+    ],
+    "summary": "Mercedes E 220d z bogatym wyposażeniem (Avantgarde Premium Plus, liczne pakiety asystentów) i udokumentowaną historią serwisową w ASO. Oferta wydaje się bardzo atrakcyjna, jednak przed zakupem warto zweryfikować rodzaj faktury oraz stan techniczny pojazdu.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T03:45:15"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImIbo.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5",
+    "price": 39999,
+    "year": 2017,
+    "mileage": 296000,
+    "power_hp": 218,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w treści ogłoszenia",
+      "Sprzedaż przez osobę prywatną (brak faktury VAT 23%)"
+    ],
+    "summary": "BMW Seria 5 z 2017 roku oferuje bogate wyposażenie, w tym M pakiet, nagłośnienie professional i dach panoramiczny. Pojazd ma jednak dość duży przebieg wynoszący 296 000 km.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T03:45:15"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImHVy.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 2.0 TDI Quattro Design S tronic",
@@ -1202,26 +1243,5 @@
     "summary": "",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T04:45:04"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImBoP.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI S tronic quattro sport",
-    "price": 56900,
-    "year": 2016,
-    "mileage": 280000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Auto sprowadzone z zagranicy (Niemcy)"
-    ],
-    "summary": "Audi A4 Avant z silnikiem 2.0 TDI o mocy 190 KM to dynamiczne i dobrze wyposażone kombi z udokumentowanym przebiegiem. Oferta wydaje się interesująca ze względu na bezwypadkowość oraz możliwość sprawdzenia pojazdu w ASO.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T03:40:07"
   }
 ]
