@@ -1335,43 +1335,5 @@
     "summary": "Mercedes E 250 CDI z 2015 roku oferuje bogate wyposażenie, napęd 4Matic i deklarowany bezwypadkowy stan z historią ASO. Wysoki przebieg (ponad 300 tys. km) wymaga jednak dokładnej weryfikacji stanu technicznego przed zakupem.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T19:41:51"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImHVq.html",
-    "source": "otomoto",
-    "title": "Audi Q7 3.0 TDI ultra Quattro Tiptr",
-    "price": 94900,
-    "year": 2017,
-    "mileage": 223000,
-    "power_hp": 218,
-    "score": 50,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedawca oznaczony jako osoba prywatna mimo deklaracji wystawienia faktury VAT 23%"
-    ],
-    "summary": "Pojazd z polskiego salonu od pierwszego właściciela, regularnie serwisowany w ASO i z pełną fakturą VAT 23%. Oferuje bogate wyposażenie (7 miejsc, zawieszenie pneumatyczne, ACC) oraz przejrzystą historię.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T18:42:49"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImHVa.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 250",
-    "price": 72900,
-    "year": 2014,
-    "mileage": 184600,
-    "power_hp": 211,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T18:42:49"
   }
 ]
