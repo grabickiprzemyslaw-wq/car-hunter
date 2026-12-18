@@ -1,5 +1,109 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc-60-momentum-2-0b-250km-salon-polska-CID5-ID1dGxBB.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 95000,
+    "year": 2019,
+    "mileage": 166000,
+    "power_hp": 250,
+    "score": 32,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Volvo XC60 z polskiego salonu, oferowane przez osobę prywatną z rocznika 2019. Stan pojazdu określony jako nieuszkodzony z przebiegiem 166 tys. km.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T21:36:15"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImMgm.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 300 7G-TRONIC",
+    "price": 68900,
+    "year": 2015,
+    "mileage": 104234,
+    "power_hp": 245,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Import z USA (mimo zakupu w salonie CPO)",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes C300 z 2015 roku oferuje bogate wyposażenie oraz ciekawą historię z salonu CPO w USA. Samochód sprzedawany jest przez osobę prywatną na umowę, co wyklucza fakturę VAT.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T21:36:15"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImJZe.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 220 d AMG Line 8G-DCT",
+    "price": 87900,
+    "year": 2020,
+    "mileage": 169000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes-Benz CLA 220 d w bogatej wersji AMG Line i nadwoziu Shooting Brake prezentuje się atrakcyjnie dzięki deklarowanemu bezwypadkowemu stanowi i historii w ASO. Oferta jest jednak wystawiona na fakturę VAT-marża i wymaga dokładnego sprawdzenia stanu technicznego przed zakupem.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T21:36:15"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImMvY.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC",
+    "price": 79900,
+    "year": 2016,
+    "mileage": 270000,
+    "power_hp": 195,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak informacji o fakturze VAT (sprzedaż przez osobę prywatną)",
+      "Wysoki przebieg (270 000 km)"
+    ],
+    "summary": "Mercedes E 220d z bogatym wyposażeniem (AMG Line, dach panoramiczny, kamera 360) oferowany przez osobę prywatną. Pojazd ma jednak spory przebieg 270 000 km, dlatego przed zakupem warto dokładnie zweryfikować stan techniczny i historię serwisową.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T21:36:15"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImK6s.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI mHEV S tronic",
+    "price": 9100,
+    "year": 2021,
+    "mileage": 142003,
+    "power_hp": 204,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Podejrzanie niska cena (9100 zł) w stosunku do rynkowej wartości rocznika 2021",
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Audi A6 Avant z 2021 roku oferuje bogate wyposażenie oraz deklarowany bezwypadkowy stan z niemieckiego salonu. Należy jednak zachować szczególną czujność ze względu na bardzo niską cenę w ogłoszeniu i dokładnie zweryfikować stan techniczny oraz prawny pojazdu.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T21:36:15"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImMlq.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
@@ -1284,65 +1388,5 @@
     "summary": "BMW F11 z 2016 roku w rozsądnej cenie 45 000 zł, w którym wykonano kluczowe i kosztowne naprawy, takie jak wymiana rozrządu, panewek i wtryskiwaczy. Auto z dużym przebiegiem, ale po istotnym serwisie eksploatacyjnym.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T21:39:28"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6ImHek.html",
-    "source": "otomoto",
-    "title": "Audi A5 Sportback 45 TFSI Quattro S tronic",
-    "price": 99900,
-    "year": 2019,
-    "mileage": 59345,
-    "power_hp": 245,
-    "score": 67,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Bardzo atrakcyjna oferta na krajowe Audi A5 z niskim przebiegiem, fabrycznym lakierem i pełną fakturą VAT 23%. Egzemplarz jest bogato wyposażony (nagłośnienie Bang & Olufsen, pakiet S line) oraz regularnie serwisowany w ASO.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T20:37:53"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImFYu.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
-    "price": 48900,
-    "year": 2016,
-    "mileage": 281000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT-marża",
-      "Wysoki przebieg (281 000 km)"
-    ],
-    "summary": "Pojazd sprowadzony, jednak z udokumentowanym przebiegiem w ASO i deklaracją pełnej bezwypadkowości. Ze względu na przebieg oraz skrzynię S tronic zalecana jest wnikliwa diagnostyka stanu technicznego napędu.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T20:37:53"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImIpU.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz CLA 250 4Matic 7G-DCT Sport",
-    "price": 58900,
-    "year": 2015,
-    "mileage": 198000,
-    "power_hp": 211,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża (brak pełnego odliczenia VAT 23%)",
-      "Auto sprowadzone ze Szwajcarii (wymaga weryfikacji opłat celno-skarbowych)"
-    ],
-    "summary": "Atrakcyjnie skonfigurowany egzemplarz z napędem 4Matic i deklarowanym serwisem ASO. Przed zakupem warto potwierdzić bezwypadkowość z szwajcarskich rejestrów oraz stan skrzyni 7G-DCT przy przebiegu blisko 200 tys. km.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T20:37:53"
   }
 ]
