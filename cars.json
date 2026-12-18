@@ -1,5 +1,128 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImII3.html",
+    "source": "otomoto",
+    "title": "Audi Q5 55 TFSI e Quattro S Line S tronic",
+    "price": 3100,
+    "year": 2021,
+    "mileage": 112000,
+    "power_hp": 367,
+    "score": 85,
+    "fv23": true,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Odstępne leasingu zamiast pełnej sprzedaży",
+      "Wysoka kwota wykupu (50 tys. zł)"
+    ],
+    "summary": "Bogato wyposażone Audi Q5 w wersji hybrydowej Plug-in oferowane jest w formie odstąpienia leasingu. Auto ma polski salon, pełną historię w ASO oraz bogate pakiety dodatków, co czyni ofertę atrakcyjną dla osób szukających finansowania.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T01:53:22"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImHWS.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 400 4-Matic Avantgarde",
+    "price": 65000,
+    "year": 2014,
+    "mileage": 274919,
+    "power_hp": 333,
+    "score": 45,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Oferta od osoby prywatnej bez informacji o wystawianiu faktury VAT"
+    ],
+    "summary": "Mercedes E 400 4MATIC z mocnym silnikiem benzynowym i bogatym wyposażeniem. Samochód pochodzi z polskiego salonu i jest bezwypadkowy, co czyni ofertę wartą uwagi.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T01:53:22"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImIbO.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d M Sport Edition",
+    "price": 69900,
+    "year": 2018,
+    "mileage": 219000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "BMW 520d z bogatym wyposażeniem M Sport prezentuje się atrakcyjnie dzięki udokumentowanej historii w ASO i deklarowanemu bezwypadkowemu stanówi. Oferta jest sprzedawana na fakturę VAT-marża, co warto wziąć pod uwagę przy rozliczeniach firmowych.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T01:53:22"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImHu8.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D4 Geartronic Momentum",
+    "price": 72900,
+    "year": 2019,
+    "mileage": 123000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Volvo V90 prezentuje się jako zadbany i dobrze wyposażony egzemplarz z udokumentowanym przebiegiem. Sprzedaż na podstawie faktury VAT-marża oraz brak jawnego numeru VIN w ogłoszeniu wymagają jednak dodatkowej weryfikacji przed zakupem.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T01:53:22"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6ImGfy.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLA 250 7G-DCT AMG Line",
+    "price": 53950,
+    "year": 2014,
+    "mileage": 178000,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o formie opodatkowania (brak pewności co do faktury VAT 23%)",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes GLA 250 z bogatym wyposażeniem AMG Line i potwierdzonym przebiegiem wydaje się ciekawą ofertą. Przed zakupem warto jednak zweryfikować stan techniczny na stacji kontroli pojazdów oraz poprosić sprzedawcę o numer VIN.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T01:53:22"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImHHZ.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
+    "price": 55000,
+    "year": 2015,
+    "mileage": 290564,
+    "power_hp": 218,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Wysoki przebieg (ponad 290 tys. km)",
+      "Auto sprowadzone z Niemiec (brak pełnej historii w ASO w Polsce w opisie)"
+    ],
+    "summary": "Audi A6 Avant z 2015 roku z silnikiem 3.0 TDI prezentuje się jako zadbany egzemplarz z bogatym wyposażeniem i po wymianie kluczowych podzespołów eksploatacyjnych. Ze względu na przebieg bliski 300 tys. km warto jednak dokładnie zweryfikować stan techniczny przed zakupem.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T01:53:22"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImHu0.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC AMG Line",
@@ -1121,26 +1244,5 @@
     "summary": "Audi A5 Sportback z 2015 roku z silnikiem 2.0 TDI o mocy 190 KM w rozsądnej cenie 47 000 zł. Pojazd sprowadzony ze Szwajcarii, jednak sprzedawany przez osobę prywatną z dużym przebiegiem ponad 300 tys. km.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T02:45:44"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImEzU.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Avantgarde",
-    "price": 71000,
-    "year": 2020,
-    "mileage": 168000,
-    "power_hp": 194,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na podstawie umowy kupna-sprzedaży lub brak informacji o pełnej fakturze VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Mercedes Klasa E z 2020 roku prezentuje się jako dobrze wyposażona oferta z pewną historią serwisową w ASO i deklarowanym bezwypadkowym stanem. Niskie spalanie i bogate wyposażenie podnoszą atrakcyjność auta, jednak brak podanego numeru VIN wymaga dodatkowej weryfikacji przed zakupem.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T00:55:20"
   }
 ]
