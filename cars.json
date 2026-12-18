@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImHVy.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI Quattro Design S tronic",
+    "price": 59900,
+    "year": 2017,
+    "mileage": 200000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak pełnej faktury VAT 23% (sprzedaż przez osobę prywatną)",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A4 Avant z bogatym wyposażeniem i potwierdzonym bezwypadkowym stanem od osoby prywatnej. Atrakcyjna propozycja, jednak przed zakupem warto zweryfikować historię pojazdu po numerze VIN.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T02:45:43"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImII3.html",
     "source": "otomoto",
     "title": "Audi Q5 55 TFSI e Quattro S Line S tronic",
@@ -1202,47 +1223,5 @@
     "summary": "Audi A4 Avant z silnikiem 2.0 TDI o mocy 190 KM to dynamiczne i dobrze wyposażone kombi z udokumentowanym przebiegiem. Oferta wydaje się interesująca ze względu na bezwypadkowość oraz możliwość sprawdzenia pojazdu w ASO.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T03:40:07"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc-60-d4-awd-motor-2-4d-automat-krajowy-bezwypadkowy-bdb-CID5-ID16wh5u.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 52900,
-    "year": 2016,
-    "mileage": 320000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "brak numeru VIN w ogłoszeniu",
-      "wysoki przebieg 320 000 km"
-    ],
-    "summary": "Volvo XC60 z polskiego salonu, od drugiego właściciela, z cenionym silnikiem 2.4 D. Oferta wydaje się interesująca, jednak wysoki przebieg wymaga dokładnej weryfikacji stanu technicznego.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T02:45:44"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6ImER1.html",
-    "source": "otomoto",
-    "title": "Audi A5 Sportback 2.0 TDI (clean diesel) DPF multitronic",
-    "price": 47000,
-    "year": 2015,
-    "mileage": 301000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Umowa kupna-sprzedaży lub brak informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Audi A5 Sportback z 2015 roku z silnikiem 2.0 TDI o mocy 190 KM w rozsądnej cenie 47 000 zł. Pojazd sprowadzony ze Szwajcarii, jednak sprzedawany przez osobę prywatną z dużym przebiegiem ponad 300 tys. km.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T02:45:44"
   }
 ]
