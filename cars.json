@@ -1,5 +1,108 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImHu0.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC AMG Line",
+    "price": 99900,
+    "year": 2021,
+    "mileage": 148000,
+    "power_hp": 200,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Oferowany Mercedes Klasy C z 2021 roku ma bogate wyposażenie z pakietem AMG i jest bezwypadkowy. Faktura VAT 23% oraz możliwość finansowania i gwarancji technicznej to dodatkowe atuty tej oferty.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T00:55:10"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImID9.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 528i Sport-Aut",
+    "price": 43900,
+    "year": 2014,
+    "mileage": 261161,
+    "power_hp": 245,
+    "score": 32,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "BMW Seria 5 528i z 2014 roku oferowane jest z bogatym wyposażeniem M Pakiet oraz historią serwisową w ASO do 2026 roku. Samochód sprzedawany jest na fakturę VAT marża.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T00:55:10"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImIxB.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro Design S tronic",
+    "price": 78500,
+    "year": 2017,
+    "mileage": 188000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Sprzedaż przez osobę prywatną (brak faktury VAT 23%)"
+    ],
+    "summary": "Audi Q5 z 2017 roku z silnikiem 2.0 TDI i napędem Quattro oferuje bogate wyposażenie oraz deklarowany bezwypadkowy stan. Oferta pochodzi od osoby prywatnej, co wyklucza pełną fakturę VAT 23%.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T00:55:10"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImkR4.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 525d xDrive Sport-Aut Modern Line",
+    "price": 50555,
+    "year": 2015,
+    "mileage": 233500,
+    "power_hp": 218,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Sprzedaż przez osobę prywatną bez informacji o fakturze VAT 23%"
+    ],
+    "summary": "BMW Seria 5 z 2015 roku oferuje bogate wyposażenie oraz udokumentowany przebieg potwierdzony książką serwisową. Atrakcyjna cena i stan techniczny czynią ofertę wartą uwagi, choć przed zakupem warto zweryfikować historię pojazdu po numerze VIN.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T00:55:10"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImI2H.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d M Sport Edition",
+    "price": 69000,
+    "year": 2018,
+    "mileage": 195000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Samochód świeżo sprowadzony (Belgia)"
+    ],
+    "summary": "BMW Seria 5 w bogatej wersji M Sport Edition z 2018 roku prezentuje się atrakcyjnie dzięki pełnej dokumentacji serwisowej ASO. Oferta wiąże się jednak z fakturą VAT-marża oraz pochodzeniem z importu.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T00:55:10"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6ImHSQ.html",
     "source": "otomoto",
     "title": "Mercedes-Benz GLE 350 d 4Matic 9G-TRONIC AMG Line",
