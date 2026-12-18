@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImJVd.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant",
+    "price": 5290,
+    "year": 2015,
+    "mileage": 217123,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak pełnej faktury VAT 23%",
+      "Auto sprowadzone z zagranicy (Niemcy)"
+    ],
+    "summary": "Audi A6 Avant z 2015 roku z oszczędnym silnikiem 2.0 TDI o mocy 190 KM. Pojazd jest zarejestrowany w Polsce, bezwypadkowy i oferowany z 3-miesięczną gwarancją.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T10:43:09"
+  },
+  {
     "url": "https://vehis.pl/wyszukaj/oferta/volvo/xc60/98828661-bcc4-4981-a370-3fbc1f2d7f45",
     "source": "Vehis",
     "title": "VOLVO XC60 XC60 B4 B R-Design aut",
@@ -1101,49 +1122,5 @@
     "summary": "Oferowane BMW 530e z 2022 roku ma bardzo wysoki przebieg wynoszący 280 000 km, choć sprzedający deklaruje bezwypadkowość, pełną historię ASO oraz świetny stan techniczny. Atutem jest pełna faktura VAT 23% oraz bogate wyposażenie z pakietami asystentów jazdy.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T11:38:07"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-s-ID6ImG1F.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa S 350 d L 9G-TRONIC",
-    "price": 48000,
-    "year": 2016,
-    "mileage": 287372,
-    "power_hp": 258,
-    "score": 2,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Umowa kupna-sprzedaży zamiast faktury",
-      "Kupujący musi opłacić cło i podatek VAT (potencjalny import z UK)",
-      "Bardzo niska cena jak na Klasę S Long"
-    ],
-    "summary": "Mercedes S 350d w wersji Long oferuje bogate wyposażenie, jednak niska cena oraz konieczność opłacenia cła i podatku sugerują dodatkowe koszty i pochodzenie z rynku brytyjskiego. Warto dokładnie zweryfikować stan techniczny pojazdu i historię serwisową.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T10:43:10"
-  },
-  {
-    "url": "https://vehis.pl/wyszukaj/oferta/citroen/c3-aircross/7903167f-4268-4a7f-81f7-37d5f84272ed",
-    "source": "Vehis",
-    "title": "CITROEN C3 Aircross C3 Aircross 1.2 PureTech Plus S&S",
-    "price": 80000,
-    "year": 2024,
-    "mileage": 5200,
-    "power_hp": 110,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Błędna moc w nagłówku (200 KM zamiast 110 KM)",
-      "Niespójności w podanej cenie pojazdu",
-      "Brak numeru VIN"
-    ],
-    "summary": "Samochód z rocznika 2024 z minimalnym przebiegiem oferowany przez platformę leasingową. W ogłoszeniu występują błędy w parametrach (zawyżona moc w tytule) oraz niespójne kwoty zakupu.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T09:48:05"
   }
 ]
