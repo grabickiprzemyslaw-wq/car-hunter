@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImIjh.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI S tronic sport",
+    "price": 61900,
+    "year": 2017,
+    "mileage": 154700,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Importowany pojazd (Niemcy)"
+    ],
+    "summary": "Audi A4 Avant z 2017 roku oferowane jest w rozsądnej cenie z bogatym wyposażeniem, w tym nawigacją i kamerą 360. Warto jednak dokładnie zweryfikować stan techniczny oraz historię pojazdu przed zakupem.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T04:46:17"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImIib.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Sportstyle Edition",
@@ -1189,59 +1210,5 @@
     "summary": "Audi A6 Avant z 2019 roku ma bogate wyposażenie, sprawdzonego pierwszego właściciela oraz potwierdzoną historię serwisową w ASO. Oferta wydaje się interesująca, choć sprzedający oferuje fakturę marżową.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T05:43:43"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Imq6k.html",
-    "source": "otomoto",
-    "title": "Volvo V90",
-    "price": 69495,
-    "year": 2018,
-    "mileage": 245000,
-    "power_hp": 235,
-    "score": 67,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Volvo V90 z polskiego salonu w bogatej wersji Cross Country Pro oferuje pełną fakturę VAT 23% oraz bogate wyposażenie z mocnym silnikiem diesla. Samochód ma udokumentowaną historię i jest w dobrym stanie technicznym.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T04:45:04"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImEHJ.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI quattro S tronic",
-    "price": 82000,
-    "year": 2017,
-    "mileage": 202000,
-    "power_hp": 190,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Audi A6 Avant z 2017 roku oferuje bardzo bogate wyposażenie (m.in. pakiet 3x S-line, napęd quattro i nagłośnienie BOSE) oraz potwierdzoną historię serwisową z ASO. Prywatny sprzedający deklaruje bezwypadkowość i oryginalny lakier, co czyni tę ofertę wartą uwagi.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T04:45:04"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImB9Z.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 300 7G-TRONIC",
-    "price": 88900,
-    "year": 2017,
-    "mileage": 151123,
-    "power_hp": 245,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T04:45:04"
   }
 ]
