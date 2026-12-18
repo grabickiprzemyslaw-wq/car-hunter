@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImLkO.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 300 de 4Matic 9G-TRONIC Avantgarde",
+    "price": 9690,
+    "year": 2022,
+    "mileage": 129000,
+    "power_hp": 306,
+    "score": 80,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Oferta dotyczy dobrze wyposażonego Mercedesa E 300 de z pewnego źródła z opcją faktury VAT 23%. Sprzedawca deklaruje bezwypadkowość pojazdu oraz możliwość sprawdzenia w ASO.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T19:43:43"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImLRe.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 45 TFSI mHEV Quattro S Line S tronic",
@@ -1252,88 +1270,5 @@
     "summary": "Atrakcyjnie skonfigurowany egzemplarz z napędem 4Matic i deklarowanym serwisem ASO. Przed zakupem warto potwierdzić bezwypadkowość z szwajcarskich rejestrów oraz stan skrzyni 7G-DCT przy przebiegu blisko 200 tys. km.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T20:37:53"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImIgu.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI ultra S tronic",
-    "price": 79900,
-    "year": 2018,
-    "mileage": 184770,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Audi A6 Avant z 2018 roku prezentuje się bardzo atrakcyjnie, ma bogate wyposażenie oraz deklarowany bezwypadkowy stan. Sprzedaż odbywa się jednak na podstawie faktury VAT-marża, a nie pełnego podatku VAT 23%.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T19:41:51"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a7-ID6ImHu4.html",
-    "source": "otomoto",
-    "title": "Audi A7 Sportback",
-    "price": 67900,
-    "year": 2016,
-    "mileage": 172000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak widocznego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A7 Sportback z 2016 roku z silnikiem 1.8 Benzyna o mocy 190 KM oferowane jest jako bezwypadkowe i zarejestrowane w Polsce. Atutem jest bogate wyposażenie oraz możliwość weryfikacji stanu technicznego na miejscu.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T19:41:51"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImIbP.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d xDrive",
-    "price": 97900,
-    "year": 2019,
-    "mileage": 131241,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Oferta od osoby prywatnej (brak faktury VAT 23%)",
-      "Samochód sprowadzony ze Szwecji"
-    ],
-    "summary": "BMW 520d xDrive Touring z 2019 roku to dobrze wyposażona wersja z pakietem M Sport i napędem na cztery koła. Pojazd ma udokumentowany serwis oraz jasną historię, co czyni tę ofertę godną uwagi.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T19:41:51"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImHPE.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 250 CDI DPF 4Matic BlueEFFICIENCY 7G-TRONIC",
-    "price": 34900,
-    "year": 2015,
-    "mileage": 303257,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Auto sprowadzone (brak pełnej historii krajowej od nowości)"
-    ],
-    "summary": "Mercedes E 250 CDI z 2015 roku oferuje bogate wyposażenie, napęd 4Matic i deklarowany bezwypadkowy stan z historią ASO. Wysoki przebieg (ponad 300 tys. km) wymaga jednak dokładnej weryfikacji stanu technicznego przed zakupem.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T19:41:51"
   }
 ]
