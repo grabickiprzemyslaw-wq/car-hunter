@@ -1127,48 +1127,5 @@
     "summary": "Samochód z rocznika 2024 z minimalnym przebiegiem oferowany przez platformę leasingową. W ogłoszeniu występują błędy w parametrach (zawyżona moc w tytule) oraz niespójne kwoty zakupu.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T09:48:05"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6ImFxA.html",
-    "source": "otomoto",
-    "title": "Jaguar XF",
-    "price": 62000,
-    "year": 2019,
-    "mileage": 82049,
-    "power_hp": 240,
-    "score": 47,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na rocznik 2019 i wersję 25d AWD",
-      "Ryzyko ukrytych opłat manipulacyjnych u dealera AAA Auto"
-    ],
-    "summary": "Atrakcyjnie wyceniony egzemplarz z polskiego salonu, od pierwszego właściciela i z możliwością odliczenia VAT. Warto jednak zachować ostrożność i dokładnie zweryfikować stan techniczny oraz ostateczną cenę pod kątem dodatkowych opłat.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T08:53:02"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImFlR.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI mHEV S Line S tronic",
-    "price": 79900,
-    "year": 2021,
-    "mileage": 178324,
-    "power_hp": 204,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT marża",
-      "Rozbieżność rocznika (tytuł 2021, data produkcji 12.2020)",
-      "Pojazd świeżo sprowadzony z Niemiec (brak rejestracji w PL)"
-    ],
-    "summary": "Dobrze wyposażone Audi A4 z silnikiem 2.0 TDI mHEV (204 KM) deklarowane jako bezwypadkowe i regularnie serwisowane w niemieckim ASO. Zakup oferowany jest na fakturę VAT marża, co wyklucza pełne odliczenie podatku przez przedsiębiorców.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T08:53:02"
   }
 ]
