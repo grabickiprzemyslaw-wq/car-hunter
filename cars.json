@@ -1,5 +1,83 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6ImJHh.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 40 TDI S Line S tronic",
+    "price": 99900,
+    "year": 2023,
+    "mileage": 198119,
+    "power_hp": 190,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi A5 Sportback z bogatym wyposażeniem (pakiet S Line, nagłośnienie Bang & Olufsen, reflektory Matrix LED) sprzedawane przez osobę prywatną. Samochód ma udokumentowaną historię serwisową w ASO oraz deklarowany bezwypadkowy stan.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T11:40:02"
+  },
+  {
+    "url": "https://www.superauto.pl/samochody-uzywane/osobowe/bmw-seria-7-740d-xdrive-m-sport-3-0-286km-349498",
+    "source": "Superauto",
+    "title": "BMW Seria 7\n\n740d xDrive M Sport",
+    "price": 738,
+    "year": 2023,
+    "mileage": 96490,
+    "power_hp": 490,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Ogłoszenie zawiera głównie treść regulaminu i polityki prywatności zamiast faktycznego opisu pojazdu",
+      "Cena 738 zł dotyczy prawdopodobnie raty leasingowej, a nie całkowitej wartości auta"
+    ],
+    "summary": "Ogłoszenie pochodzi z platformy leasingowej Superauto.pl i podana kwota 738 zł najpewniej odnosi się do miesięcznej raty, a nie ceny zakupu samochodu. Brakuje szczegółowych informacji o stanie technicznym, historii pojazdu oraz pełnego wyposażenia.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T11:40:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImKa8.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d Avantgarde",
+    "price": 6890,
+    "year": 2017,
+    "mileage": 146547,
+    "power_hp": 195,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak informacji o pełnej fakturze VAT 23%",
+      "import ze Szwecji"
+    ],
+    "summary": "Mercedes Klasa E 220 d w wersji Avantgarde z 2017 roku z przebiegiem 146 547 km pochodzi ze Szwecji. Pojazd oferowany jest przez komis z możliwością inspekcji przed zakupem.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T11:40:02"
+  },
+  {
+    "url": "https://vehis.pl/wyszukaj/oferta/audi/q3/129662aa-5637-4b53-bbf0-c8a29f8891bd",
+    "source": "Vehis",
+    "title": "AUDI Q3 Q3 35 TFSI mHEV S-Line S tronic",
+    "price": 50000,
+    "year": 2024,
+    "mileage": 31000,
+    "power_hp": 0,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T11:40:02"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImJVd.html",
     "source": "otomoto",
     "title": "Audi A6 Avant",
@@ -1102,25 +1180,5 @@
     "summary": "Cena pojazdu jest znacznie poniżej wartości rynkowej dla modelu V40 z 2014 roku z mocnym silnikiem D4. Dodatkowo profil firmowy sprzedający auto na umowę kupna-sprzedaży wymaga zachowania dużej ostrożności i weryfikacji historii.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T12:49:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImFPw.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 530e",
-    "price": 81303,
-    "year": 2022,
-    "mileage": 280000,
-    "power_hp": 292,
-    "score": 63,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Bardzo wysoki przebieg (280 000 km) jak na rocznik 2022"
-    ],
-    "summary": "Oferowane BMW 530e z 2022 roku ma bardzo wysoki przebieg wynoszący 280 000 km, choć sprzedający deklaruje bezwypadkowość, pełną historię ASO oraz świetny stan techniczny. Atutem jest pełna faktura VAT 23% oraz bogate wyposażenie z pakietami asystentów jazdy.",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T11:38:07"
   }
 ]
