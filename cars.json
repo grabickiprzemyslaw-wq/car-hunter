@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cls-ID6ImGdF.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLS 63 AMG 4-Matic",
+    "price": 99000,
+    "year": 2017,
+    "mileage": 100000,
+    "power_hp": 557,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Import z Korei Południowej przez pośrednika (firma zajmująca się importem)",
+      "Podejrzanie niska cena za model CLS 63 AMG z 2017 roku"
+    ],
+    "summary": "Oferta dotyczy mocnego Mercedesa CLS 63 AMG z rocznika 2017 w bardzo atrakcyjnej cenie, oferowanego przez firmę zajmującą się importem z Korei i USA. Ze względu na potencjalne ryzyko związane z autem sprowadzanym z zagranicy, przed zakupem konieczna jest wnikliwa weryfikacja historii pojazdu oraz stanu technicznego.",
+    "added_at": "2026-12-18",
+    "last_seen": "2026-12-18T08:00:27"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImIjh.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 2.0 TDI S tronic sport",
@@ -1149,23 +1170,5 @@
     "summary": "Dobrze wyposażone Audi A4 z silnikiem 2.0 TDI mHEV (204 KM) deklarowane jako bezwypadkowe i regularnie serwisowane w niemieckim ASO. Zakup oferowany jest na fakturę VAT marża, co wyklucza pełne odliczenie podatku przez przedsiębiorców.",
     "added_at": "2026-12-17",
     "last_seen": "2026-12-17T08:53:02"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-ml-ID6HXjOe.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz ML 350 BlueTEC 4MATIC 7G-TRONIC",
-    "price": 89800,
-    "year": 2014,
-    "mileage": 106000,
-    "power_hp": 258,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-17",
-    "last_seen": "2026-12-17T06:55:08"
   }
 ]
