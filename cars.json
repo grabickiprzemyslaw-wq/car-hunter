@@ -1,5 +1,147 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6ImQr0.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad 2.0 TDI Quattro",
+    "price": 47000,
+    "year": 2018,
+    "mileage": 249370,
+    "power_hp": 190,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena netto w tytule wymaga doliczenia VAT 23%"
+    ],
+    "summary": "Audi A4 Allroad z 2018 roku z silnikiem 2.0 TDI o mocy 190 KM wygląda na zadbane i regularnie serwisowane w ASO auto sprowadzone z Niemiec. Atutem jest pełna faktura VAT 23% oraz bogate wyposażenie, choć podana cena jest kwotą netto.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T19:34:34"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-t5-awd-r-design-CID5-ID1bQVfn.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 74500,
+    "year": 2018,
+    "mileage": 240234,
+    "power_hp": 254,
+    "score": 32,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Oferta od osoby prywatnej (brak faktury VAT 23%)"
+    ],
+    "summary": "Volvo XC60 pochodzi z polskiego salonu i ma udokumentowany serwis oraz bogate wyposażenie R-Design. Pojazd nie posiada wykrytych czerwonych flag w opisie.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T19:34:34"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImNPi.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI S tronic",
+    "price": 57500,
+    "year": 2016,
+    "mileage": 197000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Oferta od osoby prywatnej (brak informacji o pełnej fakturze VAT 23%)",
+      "Brak widocznego numeru VIN w treści ogłoszenia"
+    ],
+    "summary": "Audi A4 Avant z 2016 roku z silnikiem 2.0 TDI o mocy 190 KM prezentuje się jako dobrze wyposażony i zadbany egzemplarz z polskiego salonu. Bogata konfiguracja obejmująca m.in. dach panoramiczny i hak holowniczy oraz regularny serwis podnoszą atrakcyjność oferty.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T19:34:34"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImODn.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra",
+    "price": 45800,
+    "year": 2015,
+    "mileage": 193245,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Samochód sprowadzony (brak oficjalnego polskiego salonu)",
+      "Brak informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Audi A6 Avant z 2015 roku oferuje bogate wyposażenie oraz udokumentowany przebieg i serwis w ASO. Atrakcyjna cena za sprowadzony egzemplarz z silnikiem 2.0 TDI o mocy 190 KM zachęca do zakupu.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T19:34:34"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImPhD.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d",
+    "price": 68900,
+    "year": 2019,
+    "mileage": 172000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "BMW Seria 5 z 2019 roku z silnikiem 2.0d o mocy 190 KM oferowane jest jako bezwypadkowe i serwisowane, z możliwością finansowania. Atutem jest pełna historia oraz gwarancja techniczna, choć sprzedaż odbywa się na zasadzie VAT marża.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T19:34:34"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6Ikzh7.html",
+    "source": "otomoto",
+    "title": "Jaguar XF 2.2 D Premium Luxury",
+    "price": 25800,
+    "year": 2015,
+    "mileage": 260000,
+    "power_hp": 200,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Świeżo sprowadzony z Niemiec - brak pełnej historii w Polsce",
+      "Brak informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Jaguar XF z 2015 roku w wersji Premium Luxury prezentuje się atrakcyjnie i jest oferowany w rozsądnej cenie. Przed zakupem warto jednak dokładnie zweryfikować stan techniczny oraz historię pojazdu sprowadzonego z zagranicy.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T19:34:34"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6ImNWa.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLE 350 d 4-Matic",
+    "price": 88500,
+    "year": 2015,
+    "mileage": 233000,
+    "power_hp": 258,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T19:34:34"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImQwB.html",
     "source": "otomoto",
     "title": "Audi Q7 3.0 TDI ultra Quattro Tiptr",
