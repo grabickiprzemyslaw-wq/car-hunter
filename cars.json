@@ -1094,46 +1094,5 @@
     "summary": "Audi A4 Avant z 2017 roku oferowane jest w rozsądnej cenie z bogatym wyposażeniem, w tym nawigacją i kamerą 360. Warto jednak dokładnie zweryfikować stan techniczny oraz historię pojazdu przed zakupem.",
     "added_at": "2026-12-18",
     "last_seen": "2026-12-18T04:46:17"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImIib.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Sportstyle Edition",
-    "price": 68900,
-    "year": 2016,
-    "mileage": 239000,
-    "power_hp": 194,
-    "score": 50,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o rodzaju wystawianej faktury (brak wzmianki o VAT 23%)"
-    ],
-    "summary": "Mercedes E 220d z bogatym wyposażeniem (Avantgarde Premium Plus, liczne pakiety asystentów) i udokumentowaną historią serwisową w ASO. Oferta wydaje się bardzo atrakcyjna, jednak przed zakupem warto zweryfikować rodzaj faktury oraz stan techniczny pojazdu.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T03:45:15"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImIbo.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5",
-    "price": 39999,
-    "year": 2017,
-    "mileage": 296000,
-    "power_hp": 218,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w treści ogłoszenia",
-      "Sprzedaż przez osobę prywatną (brak faktury VAT 23%)"
-    ],
-    "summary": "BMW Seria 5 z 2017 roku oferuje bogate wyposażenie, w tym M pakiet, nagłośnienie professional i dach panoramiczny. Pojazd ma jednak dość duży przebieg wynoszący 296 000 km.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T03:45:15"
   }
 ]
