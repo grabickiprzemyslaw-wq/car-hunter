@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImM4y.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 3.0 TDI quattro S tronic",
+    "price": 69500,
+    "year": 2017,
+    "mileage": 167596,
+    "power_hp": 272,
+    "score": 18,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Faktura VAT marża (brak pełnego VAT 23%)",
+      "Samochód świeżo sprowadzony z Holandii przez handlarza"
+    ],
+    "summary": "Audi A6 po liftingu z mocnym 3.0 TDI i deklarowanym w pełni fabrycznym lakierem oraz udokumentowanym przebiegiem. Samochód pochodzi z importu z Holandii, dlatego warto dokładnie zweryfikować jego historię zagraniczną.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T05:35:19"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6ImMGo.html",
     "source": "otomoto",
     "title": "Audi A5 Sportback 3.0 TDI Quattro Sport Tiptr",
@@ -1073,26 +1094,5 @@
     "summary": "Oferta dotyczy mocnego Mercedesa CLS 63 AMG z rocznika 2017 w bardzo atrakcyjnej cenie, oferowanego przez firmę zajmującą się importem z Korei i USA. Ze względu na potencjalne ryzyko związane z autem sprowadzanym z zagranicy, przed zakupem konieczna jest wnikliwa weryfikacja historii pojazdu oraz stanu technicznego.",
     "added_at": "2026-12-18",
     "last_seen": "2026-12-18T08:00:27"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImIjh.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI S tronic sport",
-    "price": 61900,
-    "year": 2017,
-    "mileage": 154700,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Importowany pojazd (Niemcy)"
-    ],
-    "summary": "Audi A4 Avant z 2017 roku oferowane jest w rozsądnej cenie z bogatym wyposażeniem, w tym nawigacją i kamerą 360. Warto jednak dokładnie zweryfikować stan techniczny oraz historię pojazdu przed zakupem.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T04:46:17"
   }
 ]
