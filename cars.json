@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc90-2-0-diesel-7miejsc-pl-rej-wersja-inscription-CID5-ID1cuNVW.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 77500,
+    "year": 2016,
+    "mileage": 208000,
+    "power_hp": 225,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak sprecyzowania rodzaju faktury (prawdopodobnie VAT-marża)",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Bogato wyposażona wersja Inscription sprowadzona z Francji i zarejestrowana w Polsce od roku. Warto zweryfikować historię serwisową pojazdu oraz dokładną formę wystawianej faktury.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T11:31:30"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImN31.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 250 CDI 7G-TRONIC Avantgarde",
@@ -1116,26 +1137,5 @@
     "summary": "",
     "added_at": "2026-12-18",
     "last_seen": "2026-12-18T11:40:02"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImJVd.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant",
-    "price": 5290,
-    "year": 2015,
-    "mileage": 217123,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak pełnej faktury VAT 23%",
-      "Auto sprowadzone z zagranicy (Niemcy)"
-    ],
-    "summary": "Audi A6 Avant z 2015 roku z oszczędnym silnikiem 2.0 TDI o mocy 190 KM. Pojazd jest zarejestrowany w Polsce, bezwypadkowy i oferowany z 3-miesięczną gwarancją.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T10:43:09"
   }
 ]
