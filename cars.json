@@ -1,5 +1,48 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImOXj.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI Quattro Sport S tronic",
+    "price": 55700,
+    "year": 2018,
+    "mileage": 237057,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na podstawie VAT marża",
+      "Pojazd sprowadzony z Niemiec z przebiegiem ponad 237 tys. km"
+    ],
+    "summary": "Atrakcyjnie wycenione Audi A4 Avant z dynamicznym dieslem 190 KM i napędem Quattro z udokumentowaną historią w ASO. Przed zakupem warto zweryfikować stan skrzyni S tronic oraz osprzętu silnika z uwagi na przebieg powyżej 230 tys. km.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T16:35:57"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImQaU.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 535d xDrive",
+    "price": 50000,
+    "year": 2014,
+    "mileage": 357,
+    "power_hp": 313,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Błędnie wpisany przebieg (357 km zamiast ok. 357 000 km)",
+      "Faktura VAT Marża zamiast pełnej faktury VAT 23%",
+      "Przebyty generalny remont silnika przy 320 000 km"
+    ],
+    "summary": "Pojazd o wysokim rzeczywistym przebiegu z błędną wartością w formularzu, w którym przeprowadzono generalny remont silnika. Oferta na fakturę VAT Marża wymaga szczegółowej weryfikacji dokumentacji oraz poprawności wykonanych napraw mechanicznych.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T16:35:57"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImOaI.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C",
@@ -797,233 +840,5 @@
     "summary": "Oferta dotyczy dobrze wyposażonego Mercedesa E 300 de z pewnego źródła z opcją faktury VAT 23%. Sprzedawca deklaruje bezwypadkowość pojazdu oraz możliwość sprawdzenia w ASO.",
     "added_at": "2026-12-18",
     "last_seen": "2026-12-18T19:43:43"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImLRe.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 45 TFSI mHEV Quattro S Line S tronic",
-    "price": 8990,
-    "year": 2019,
-    "mileage": 57716,
-    "power_hp": 245,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Błędna cena w nagłówku (8 990 zł to minimalna wpłata własna, rzeczywista cena to 89 900 zł)",
-      "Faktura VAT marża (brak pełnego odliczenia VAT 23%)"
-    ],
-    "summary": "Egzemplarz z polskiego salonu, od pierwszego właściciela, bezwypadkowy i serwisowany w ASO. Należy zwrócić uwagę na sprzedaż na zasadach VAT marża oraz mylącą cenę w nagłoszeniu ogłoszenia.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T16:37:54"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImLRo.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 45 TFSI quattro S tronic design",
-    "price": 96500,
-    "year": 2019,
-    "mileage": 194300,
-    "power_hp": 245,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT marża (brak odliczenia pełnego VAT 23%)",
-      "Stosunkowo wysoki przebieg (blisko 200 tys. km)"
-    ],
-    "summary": "Pojazd z udokumentowaną w holenderskim RDW historią i bogatym wyposażeniem, w tym reflektorami Matrix i napędem quattro. Oferta godna uwagi, choć wymaga weryfikacji stanu technicznego z racji przebiegu oraz sprzedaży na fakturę VAT marża.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T16:37:54"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImJT8.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant",
-    "price": 65900,
-    "year": 2017,
-    "mileage": 166000,
-    "power_hp": 251,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT marża",
-      "Auto świeżo sprowadzone z Niemiec, oferowane przez komis"
-    ],
-    "summary": "Pojazd kusi bogatym wyposażeniem (m.in. Webasto, Virtual Cockpit, Quattro) oraz deklarowaną bezwypadkowością i historią w ASO. Przed zakupem warto zweryfikować historię serwisową z Niemiec pod kątem autentyczności przebiegu i opłat celno-skarbowych.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T16:37:54"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImKQ3.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 50 TDI mHEV Quattro Sport Tiptronic",
-    "price": 99900,
-    "year": 2021,
-    "mileage": 173890,
-    "power_hp": 286,
-    "score": 18,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wymiana silnika w maju 2022 roku",
-      "Podejrzanie niska cena jak na model A6 C8 z 2021 roku",
-      "Brak faktury VAT 23%"
-    ],
-    "summary": "Bardzo bogato wyposażony egzemplarz z polskiego salonu, lecz podejrzanie niska cena i historia wymiany silnika wymagają wzmożonej czujności. Konieczna jest szczegółowa weryfikacja historii serwisowej oraz stanu technicznego w ASO.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T16:37:54"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImKEj.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
-    "price": 55900,
-    "year": 2016,
-    "mileage": 158303,
-    "power_hp": 218,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Modyfikacja mocy (box tuning DTE Systems na 218 KM)",
-      "Faktyczny rok produkcji to 2015 (w ogłoszeniu podany jako 2016)"
-    ],
-    "summary": "Dobrze wyposażony egzemplarz z Niemiec z udokumentowanym podniesieniem mocy i deklarowaną historią w ASO. Przed zakupem warto dokładnie zweryfikować kondycję skrzyni S tronic pod kątem zwiększonego momentu obrotowego.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T16:37:54"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImKRh.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI DPF quattro S tronic sport selection",
-    "price": 29999,
-    "year": 2014,
-    "mileage": 483000,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Bardzo wysoki przebieg (483 000 km)",
-      "Podejrzanie niska cena jak na Audi A6 C7 z 2014 roku"
-    ],
-    "summary": "Samochód pochodzi z polskiego salonu i jest bezwypadkowy, jednak ma bardzo wysoki przebieg wynoszący niemal pół miliona kilometrów. Niska cena jest adekwatna do zużycia, ale zakup wymaga wnikliwej weryfikacji stanu silnika oraz skrzyni S tronic.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T16:37:54"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc40-t5-momentum-CID5-ID1dMee8.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 85000,
-    "year": 2018,
-    "mileage": 95000,
-    "power_hp": 250,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T16:37:54"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImKuD.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI quattro S tronic",
-    "price": 64990,
-    "year": 2016,
-    "mileage": 210000,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-Marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Audi A6 Avant z 2016 roku z oszczędnym silnikiem 2.0 TDI i napędem quattro ma bogate wyposażenie (S-Line, Matrix LED, nagłośnienie BOSE) oraz udokumentowaną historię. Sprzedawane jest jednak na fakturę VAT-marża, co oznacza brak pełnego odliczenia VAT dla firm.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T15:38:18"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImJEQ.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TDI Quattro S tronic sport",
-    "price": 63700,
-    "year": 2016,
-    "mileage": 204000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Import z Francji"
-    ],
-    "summary": "Audi Q5 z 2016 roku oferuje bogate wyposażenie, napęd quattro oraz dynamiczny silnik 2.0 TDI o mocy 190 KM. Pojazd sprzedawany jest w formule VAT marża z możliwością weryfikacji stanu technicznego.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T15:38:18"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImLes.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TDI Quattro S tronic sport",
-    "price": 58900,
-    "year": 2016,
-    "mileage": 237838,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Auto sprowadzone z Niemiec (wymaga opłacenia rejestracji przez kupującego)"
-    ],
-    "summary": "Audi Q5 z 2016 roku z silnikiem 2.0 TDI o mocy 190 KM i napędem Quattro prezentuje się jako dobrze wyposażony i bezwypadkowy egzemplarz z Niemiec. Oferta jest wystawiona na fakturę VAT-marża przez osobę prywatną, co warto wziąć pod uwagę przy rozliczeniach.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T15:38:18"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v40-r-design-d4-pierwszy-wlasciciel-super-stan-CID5-ID19zALa.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 31700,
-    "year": 2014,
-    "mileage": 246300,
-    "power_hp": 191,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "brak podanego numeru VIN w ogłoszeniu",
-      "sprzedaż przez osobę prywatną na umowę"
-    ],
-    "summary": "Volvo V40 z silnikiem D4 o mocy 191 KM sprowadzone z Holandii ma udokumentowany przebieg oraz świeżo wymieniony rozrząd. Oferta wydaje się interesująca, jednak przed zakupem warto zweryfikować stan techniczny i historię pojazdu za pomocą numeru VIN.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T15:38:18"
   }
 ]
