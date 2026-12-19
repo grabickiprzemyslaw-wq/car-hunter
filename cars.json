@@ -1135,26 +1135,5 @@
     "summary": "BMW Seria 5 z 2017 roku oferuje bogate wyposażenie, w tym M pakiet, nagłośnienie professional i dach panoramiczny. Pojazd ma jednak dość duży przebieg wynoszący 296 000 km.",
     "added_at": "2026-12-18",
     "last_seen": "2026-12-18T03:45:15"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImHVy.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI Quattro Design S tronic",
-    "price": 59900,
-    "year": 2017,
-    "mileage": 200000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak pełnej faktury VAT 23% (sprzedaż przez osobę prywatną)",
-      "Brak widocznego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A4 Avant z bogatym wyposażeniem i potwierdzonym bezwypadkowym stanem od osoby prywatnej. Atrakcyjna propozycja, jednak przed zakupem warto zweryfikować historię pojazdu po numerze VIN.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T02:45:43"
   }
 ]
