@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6ImNiz.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback",
+    "price": 55000,
+    "year": 2014,
+    "mileage": 141253,
+    "power_hp": 224,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak deklaracji pełnej faktury VAT 23%",
+      "Oferta sieci AAA Auto (ryzyko ukrytych opłat manipulacyjnych)"
+    ],
+    "summary": "Pochodzący z polskiego salonu egzemplarz z udokumentowanym przebiegiem i mocnym silnikiem benzynowym. Przed zakupem warto dokładnie zweryfikować historię serwisową jednostki 2.0 TFSI oraz dopytać o całkowite koszty transakcji u dealera.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T17:30:17"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImOXj.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TDI Quattro Sport S tronic",
