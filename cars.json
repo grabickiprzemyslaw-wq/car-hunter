@@ -1,5 +1,85 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImPpj.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 3.0 TDI quattro tiptronic",
+    "price": 60900,
+    "year": 2015,
+    "mileage": 262000,
+    "power_hp": 320,
+    "score": 45,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o rodzaju wystawianego dokumentu sprzedaży (brak wzmianki o FV23)"
+    ],
+    "summary": "Audi A6 Avant z 2015 roku ma bogate wyposażenie, mocny silnik 3.0 BiTDI o mocy 320 KM oraz pełny pakiet S-line. Sprzedający deklaruje bezwypadkowość i regularny serwis, co czyni ofertę interesującą dla poszukujących dynamicznego i zadbanego kombi.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T20:32:16"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-r-design-4x4-automat-CID5-ID1dGLqL.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 79500,
+    "year": 2017,
+    "mileage": 254000,
+    "power_hp": 190,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Volvo XC60 z 2017 roku w wersji R-Design prezentuje się atrakcyjnie dzięki bogatemu wyposażeniu oraz pełnej historii serwisowej w ASO Volvo. Auto oferuje sprawdzony napęd 4x4 oraz dynamiczny silnik diesla o mocy 190 KM.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T20:32:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImQln.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TFSI Quattro S tronic sport",
+    "price": 87900,
+    "year": 2018,
+    "mileage": 125000,
+    "power_hp": 252,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Samochód sprowadzony (Szwajcaria)"
+    ],
+    "summary": "Audi Q5 z 2018 roku z dynamicznym silnikiem 2.0 TFSI o mocy 252 KM i bogatym wyposażeniem. Samochód sprowadzony, jednak sprzedawca deklaruje bezwypadkowość i serwisowanie w ASO.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T20:32:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImQ3y.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI DPF clean diesel quattro S tronic S line Sportpaket",
+    "price": 46900,
+    "year": 2015,
+    "mileage": 243000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Umowa kupna-sprzedaży (oferta od osoby prywatnej, brak faktury VAT)"
+    ],
+    "summary": "Audi A4 Avant z 2015 roku oferuje bogate wyposażenie, napęd quattro oraz mocny silnik 2.0 TDI. Sprzedający deklaruje bezwypadkowość oraz regularny serwis, co czyni ofertę wartą uwagi po wcześniejszym zweryfikowaniu stanu technicznego.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T20:32:16"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6ImQr0.html",
     "source": "otomoto",
     "title": "Audi A4 Allroad 2.0 TDI Quattro",
@@ -1046,23 +1126,5 @@
     "summary": "",
     "added_at": "2026-12-18",
     "last_seen": "2026-12-18T20:35:17"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImLkO.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 300 de 4Matic 9G-TRONIC Avantgarde",
-    "price": 9690,
-    "year": 2022,
-    "mileage": 129000,
-    "power_hp": 306,
-    "score": 80,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Oferta dotyczy dobrze wyposażonego Mercedesa E 300 de z pewnego źródła z opcją faktury VAT 23%. Sprzedawca deklaruje bezwypadkowość pojazdu oraz możliwość sprawdzenia w ASO.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T19:43:43"
   }
 ]
