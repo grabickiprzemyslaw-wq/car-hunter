@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImN31.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 250 CDI 7G-TRONIC Avantgarde",
+    "price": 36999,
+    "year": 2015,
+    "mileage": 287225,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Wysoki przebieg (ponad 287 tys. km)"
+    ],
+    "summary": "Mercedes E 250 CDI z 2015 roku jest oferowany w atrakcyjnej cenie z bogatym wyposażeniem i roczną gwarancją dealerską. Kupujący powinien jednak dokładnie zweryfikować stan techniczny ze względu na wysoki przebieg oraz sprzedaż w formule VAT-marża.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T10:31:52"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImKrQ.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C 300 7G-TRONIC AMG Line",
@@ -1116,23 +1137,5 @@
     "summary": "Audi A6 Avant z 2015 roku z oszczędnym silnikiem 2.0 TDI o mocy 190 KM. Pojazd jest zarejestrowany w Polsce, bezwypadkowy i oferowany z 3-miesięczną gwarancją.",
     "added_at": "2026-12-18",
     "last_seen": "2026-12-18T10:43:09"
-  },
-  {
-    "url": "https://vehis.pl/wyszukaj/oferta/volvo/xc60/98828661-bcc4-4981-a370-3fbc1f2d7f45",
-    "source": "Vehis",
-    "title": "VOLVO XC60 XC60 B4 B R-Design aut",
-    "price": 104900,
-    "year": 2021,
-    "mileage": 124000,
-    "power_hp": 0,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T09:46:21"
   }
 ]
