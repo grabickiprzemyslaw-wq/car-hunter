@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImMu2.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI S tronic design",
+    "price": 48900,
+    "year": 2017,
+    "mileage": 266000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%",
+      "Auto sprowadzone z Niemiec (wymaga weryfikacji historii zagranicznej)"
+    ],
+    "summary": "Audi A4 Avant z 2017 roku z silnikiem 2.0 TDI o mocy 190 KM oferowane jest na fakturę VAT marża z deklarowanym bezwypadkowym stanem. Pojazd sprowadzony z Niemiec ma udokumentowany przebieg 266 000 km i bogate wyposażenie, co czyni go ciekawą propozycją po dokładnym sprawdzeniu historii.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T01:52:34"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImMBj.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 40 TDI mHEV S Line S tronic",
@@ -1195,108 +1216,5 @@
     "summary": "Audi A6 Avant z 2015 roku z silnikiem 3.0 TDI prezentuje się jako zadbany egzemplarz z bogatym wyposażeniem i po wymianie kluczowych podzespołów eksploatacyjnych. Ze względu na przebieg bliski 300 tys. km warto jednak dokładnie zweryfikować stan techniczny przed zakupem.",
     "added_at": "2026-12-18",
     "last_seen": "2026-12-18T01:53:22"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImHu0.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC AMG Line",
-    "price": 99900,
-    "year": 2021,
-    "mileage": 148000,
-    "power_hp": 200,
-    "score": 50,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Oferowany Mercedes Klasy C z 2021 roku ma bogate wyposażenie z pakietem AMG i jest bezwypadkowy. Faktura VAT 23% oraz możliwość finansowania i gwarancji technicznej to dodatkowe atuty tej oferty.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T00:55:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImID9.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 528i Sport-Aut",
-    "price": 43900,
-    "year": 2014,
-    "mileage": 261161,
-    "power_hp": 245,
-    "score": 32,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "BMW Seria 5 528i z 2014 roku oferowane jest z bogatym wyposażeniem M Pakiet oraz historią serwisową w ASO do 2026 roku. Samochód sprzedawany jest na fakturę VAT marża.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T00:55:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImIxB.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TDI Quattro Design S tronic",
-    "price": 78500,
-    "year": 2017,
-    "mileage": 188000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Sprzedaż przez osobę prywatną (brak faktury VAT 23%)"
-    ],
-    "summary": "Audi Q5 z 2017 roku z silnikiem 2.0 TDI i napędem Quattro oferuje bogate wyposażenie oraz deklarowany bezwypadkowy stan. Oferta pochodzi od osoby prywatnej, co wyklucza pełną fakturę VAT 23%.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T00:55:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImkR4.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 525d xDrive Sport-Aut Modern Line",
-    "price": 50555,
-    "year": 2015,
-    "mileage": 233500,
-    "power_hp": 218,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Sprzedaż przez osobę prywatną bez informacji o fakturze VAT 23%"
-    ],
-    "summary": "BMW Seria 5 z 2015 roku oferuje bogate wyposażenie oraz udokumentowany przebieg potwierdzony książką serwisową. Atrakcyjna cena i stan techniczny czynią ofertę wartą uwagi, choć przed zakupem warto zweryfikować historię pojazdu po numerze VIN.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T00:55:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImI2H.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d M Sport Edition",
-    "price": 69000,
-    "year": 2018,
-    "mileage": 195000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Samochód świeżo sprowadzony (Belgia)"
-    ],
-    "summary": "BMW Seria 5 w bogatej wersji M Sport Edition z 2018 roku prezentuje się atrakcyjnie dzięki pełnej dokumentacji serwisowej ASO. Oferta wiąże się jednak z fakturą VAT-marża oraz pochodzeniem z importu.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T00:55:10"
   }
 ]
