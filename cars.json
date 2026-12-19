@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6ImMGo.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 3.0 TDI Quattro Sport Tiptr",
+    "price": 89900,
+    "year": 2017,
+    "mileage": 211000,
+    "power_hp": 272,
+    "score": 18,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak numeru VIN w ogłoszeniu",
+      "oferta od osoby prywatnej bez informacji o historii w ASO"
+    ],
+    "summary": "Audi A5 Sportback z mocnym silnikiem 3.0 TDI i napędem Quattro prezentuje się atrakcyjnie, jednak brak numeru VIN wymaga weryfikacji historii pojazdu u sprzedającego. Stan techniczny i prawny należy dokładnie sprawdzić przed zakupem.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T02:43:50"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v60-2-4-d6-hybrid-283km-awd-led-xenon-kamera-cofania-zarejestrowane-CID5-ID1dME8W.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 33999,
+    "year": 2014,
+    "mileage": 221000,
+    "power_hp": 283,
+    "score": 18,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Auto świeżo sprowadzone z zagranicy"
+    ],
+    "summary": "Volvo V60 z oszczędnym i mocnym napędem hybrydowym plug-in jest już zarejestrowane w Polsce. Oferta wydaje się interesująca ze względu na bogate wyposażenie Summum oraz podany numer VIN.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T02:43:50"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImMyq.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D4 Geartronic Momentum",
+    "price": 73900,
+    "year": 2017,
+    "mileage": 149000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Volvo V90 z 2017 roku prezentuje się jako zadbany egzemplarz z pełną historią serwisową w ASO Niemcy oraz bogatym wyposażeniem. Oferta jest ciekawa, jednak brak pełnej faktury VAT 23% oraz ukryty numer VIN wymagają dodatkowej weryfikacji przed zakupem.",
+    "added_at": "2026-12-19",
+    "last_seen": "2026-12-19T02:43:50"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImMu2.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 2.0 TDI S tronic design",
@@ -1093,128 +1156,5 @@
     "summary": "Audi A4 Avant z bogatym wyposażeniem i potwierdzonym bezwypadkowym stanem od osoby prywatnej. Atrakcyjna propozycja, jednak przed zakupem warto zweryfikować historię pojazdu po numerze VIN.",
     "added_at": "2026-12-18",
     "last_seen": "2026-12-18T02:45:43"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImII3.html",
-    "source": "otomoto",
-    "title": "Audi Q5 55 TFSI e Quattro S Line S tronic",
-    "price": 3100,
-    "year": 2021,
-    "mileage": 112000,
-    "power_hp": 367,
-    "score": 85,
-    "fv23": true,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Odstępne leasingu zamiast pełnej sprzedaży",
-      "Wysoka kwota wykupu (50 tys. zł)"
-    ],
-    "summary": "Bogato wyposażone Audi Q5 w wersji hybrydowej Plug-in oferowane jest w formie odstąpienia leasingu. Auto ma polski salon, pełną historię w ASO oraz bogate pakiety dodatków, co czyni ofertę atrakcyjną dla osób szukających finansowania.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T01:53:22"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImHWS.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 400 4-Matic Avantgarde",
-    "price": 65000,
-    "year": 2014,
-    "mileage": 274919,
-    "power_hp": 333,
-    "score": 45,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Oferta od osoby prywatnej bez informacji o wystawianiu faktury VAT"
-    ],
-    "summary": "Mercedes E 400 4MATIC z mocnym silnikiem benzynowym i bogatym wyposażeniem. Samochód pochodzi z polskiego salonu i jest bezwypadkowy, co czyni ofertę wartą uwagi.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T01:53:22"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImIbO.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d M Sport Edition",
-    "price": 69900,
-    "year": 2018,
-    "mileage": 219000,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "BMW 520d z bogatym wyposażeniem M Sport prezentuje się atrakcyjnie dzięki udokumentowanej historii w ASO i deklarowanemu bezwypadkowemu stanówi. Oferta jest sprzedawana na fakturę VAT-marża, co warto wziąć pod uwagę przy rozliczeniach firmowych.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T01:53:22"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImHu8.html",
-    "source": "otomoto",
-    "title": "Volvo V90 D4 Geartronic Momentum",
-    "price": 72900,
-    "year": 2019,
-    "mileage": 123000,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Volvo V90 prezentuje się jako zadbany i dobrze wyposażony egzemplarz z udokumentowanym przebiegiem. Sprzedaż na podstawie faktury VAT-marża oraz brak jawnego numeru VIN w ogłoszeniu wymagają jednak dodatkowej weryfikacji przed zakupem.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T01:53:22"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6ImGfy.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLA 250 7G-DCT AMG Line",
-    "price": 53950,
-    "year": 2014,
-    "mileage": 178000,
-    "power_hp": 211,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o formie opodatkowania (brak pewności co do faktury VAT 23%)",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Mercedes GLA 250 z bogatym wyposażeniem AMG Line i potwierdzonym przebiegiem wydaje się ciekawą ofertą. Przed zakupem warto jednak zweryfikować stan techniczny na stacji kontroli pojazdów oraz poprosić sprzedawcę o numer VIN.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T01:53:22"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImHHZ.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
-    "price": 55000,
-    "year": 2015,
-    "mileage": 290564,
-    "power_hp": 218,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Wysoki przebieg (ponad 290 tys. km)",
-      "Auto sprowadzone z Niemiec (brak pełnej historii w ASO w Polsce w opisie)"
-    ],
-    "summary": "Audi A6 Avant z 2015 roku z silnikiem 3.0 TDI prezentuje się jako zadbany egzemplarz z bogatym wyposażeniem i po wymianie kluczowych podzespołów eksploatacyjnych. Ze względu na przebieg bliski 300 tys. km warto jednak dokładnie zweryfikować stan techniczny przed zakupem.",
-    "added_at": "2026-12-18",
-    "last_seen": "2026-12-18T01:53:22"
   }
 ]
