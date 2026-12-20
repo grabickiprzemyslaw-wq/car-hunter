@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImS5T.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4-Matic All-Terrain Exclusive",
+    "price": 80000,
+    "year": 2020,
+    "mileage": 282000,
+    "power_hp": 195,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (282 000 km)",
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Mercedes E 220 d All-Terrain z 2020 roku oferuje bogate wyposażenie oraz udokumentowaną historię serwisową w ASO. Głównym czynnikiem ryzyka jest jednak bardzo wysoki przebieg jak na ten rocznik, wynoszący 282 000 km.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T02:40:08"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImMEm.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Avantgarde",
+    "price": 78888,
+    "year": 2022,
+    "mileage": 163000,
+    "power_hp": 200,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Import z Danii"
+    ],
+    "summary": "Oferowany Mercedes Klasy C z 2022 roku ma udokumentowaną historię w ASO oraz deklarowany bezwypadkowy stan. Atutem jest bogate wyposażenie z zakresu bezpieczeństwa i komfortu, jednak sprzedaż odbywa się na podstawie faktury VAT-marża.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T02:40:08"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImSgq.html",
     "source": "otomoto",
     "title": "Audi Q5 2.0 TDI Quattro S tronic",
@@ -1029,26 +1071,5 @@
     "summary": "Volvo V90 z 2017 roku prezentuje się jako zadbany egzemplarz z pełną historią serwisową w ASO Niemcy oraz bogatym wyposażeniem. Oferta jest ciekawa, jednak brak pełnej faktury VAT 23% oraz ukryty numer VIN wymagają dodatkowej weryfikacji przed zakupem.",
     "added_at": "2026-12-19",
     "last_seen": "2026-12-19T02:43:50"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImMu2.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI S tronic design",
-    "price": 48900,
-    "year": 2017,
-    "mileage": 266000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnego VAT 23%",
-      "Auto sprowadzone z Niemiec (wymaga weryfikacji historii zagranicznej)"
-    ],
-    "summary": "Audi A4 Avant z 2017 roku z silnikiem 2.0 TDI o mocy 190 KM oferowane jest na fakturę VAT marża z deklarowanym bezwypadkowym stanem. Pojazd sprowadzony z Niemiec ma udokumentowany przebieg 266 000 km i bogate wyposażenie, co czyni go ciekawą propozycją po dokładnym sprawdzeniu historii.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T01:52:34"
   }
 ]
