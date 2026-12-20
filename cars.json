@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImUAu.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI S tronic S line",
+    "price": 9790,
+    "year": 2023,
+    "mileage": 182070,
+    "power_hp": 204,
+    "score": 30,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena w nagłówku (9790 zł) różni się od opisu (97 900 zł)",
+      "Podejrzanie niska cena jak na rocznik 2023",
+      "Bardzo wysoki przebieg w krótkim czasie (ponad 180 tys. km w ok. 1-2 lata)"
+    ],
+    "summary": "Pojazd kusi bogatym wyposażeniem, pełną historią ASO oraz fakturą VAT 23%. Jednak cena jest rażąco niska jak na ten model i rocznik, co w połączeniu z bardzo intensywną eksploatacją wymaga wzmożonej czujności.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T21:47:37"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImUqi.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 50 TDI mHEV Quattro Tiptronic",
@@ -733,48 +755,5 @@
     "summary": "Oferowane BMW 520d ma spory, lecz udokumentowany przebieg i bogatą historię serwisową z ostatnimi naprawami. Auto pochodzi z polskiego rejestru, jest bezwypadkowe i sprzedawane przez właściciela prywatnego.",
     "added_at": "2026-12-19",
     "last_seen": "2026-12-19T23:27:37"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6ImQiW.html",
-    "source": "otomoto",
-    "title": "Audi A4 Allroad 40 TDI mHEV Quattro S tronic",
-    "price": 79900,
-    "year": 2021,
-    "mileage": 180000,
-    "power_hp": 204,
-    "score": 40,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena znacznie poniżej średniej rynkowej jak na rocznik 2021 z pełną FV23%",
-      "Konto osoby prywatnej mimo wystawiania FV23 i linku do strony autohandlu"
-    ],
-    "summary": "Oferta kusi wystawieniem pełnej faktury VAT 23% oraz historią serwisową w ASO i oryginalnym lakierem. Ze względu na cenę wyraźnie poniżej średniej rynkowej oraz spory przebieg zalecana jest dokładna weryfikacja historii pojazdu.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T21:30:06"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6ImNIx.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLA 250 4Matic 7G-DCT",
-    "price": 72900,
-    "year": 2015,
-    "mileage": 78377,
-    "power_hp": 211,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Import z USA",
-      "Sprzeczność: deklaracja pierwszego właściciela przy aucie sprowadzonym z USA",
-      "Rozbieżności wyposażenia (w opisie skóra i dach, w parametrach tapicerka materiałowa)"
-    ],
-    "summary": "Pojazd sprowadzony z rynku amerykańskiego, co wymaga bezwzględnego prześwietlenia historii szkodowej w bazie Carfax przed zakupem. Oferta pochodzi od osoby prywatnej, a w treści widoczne są niespójności dotyczące wyposażenia i statusu właściciela.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T21:30:06"
   }
 ]
