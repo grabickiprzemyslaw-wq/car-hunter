@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-summum-CID5-ID1dNKzI.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 46900,
+    "year": 2015,
+    "mileage": 248,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "błędnie podany przebieg w parametrach (248 km zamiast prawdopodobnie 248 tys. km)",
+      "cena znacznie poniżej średniej rynkowej dla rocznika 2015"
+    ],
+    "summary": "Pojazd w bogatej wersji wyposażenia Summum z polskiego rynku wtórnego (sprowadzony z Niemiec), sprzedawany na umowę kupna-sprzedaży. Bardzo niska cena oraz pomyłka w deklarowanym przebiegu wymagają dokładnej weryfikacji historii pojazdu.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T16:55:00"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImT8f.html",
     "source": "otomoto",
     "title": "Audi Q5 40 TDI Quattro S tronic",
@@ -974,48 +995,5 @@
     "summary": "Pochodzący z polskiego salonu egzemplarz z udokumentowanym przebiegiem i mocnym silnikiem benzynowym. Przed zakupem warto dokładnie zweryfikować historię serwisową jednostki 2.0 TFSI oraz dopytać o całkowite koszty transakcji u dealera.",
     "added_at": "2026-12-19",
     "last_seen": "2026-12-19T17:30:17"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImOXj.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI Quattro Sport S tronic",
-    "price": 55700,
-    "year": 2018,
-    "mileage": 237057,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na podstawie VAT marża",
-      "Pojazd sprowadzony z Niemiec z przebiegiem ponad 237 tys. km"
-    ],
-    "summary": "Atrakcyjnie wycenione Audi A4 Avant z dynamicznym dieslem 190 KM i napędem Quattro z udokumentowaną historią w ASO. Przed zakupem warto zweryfikować stan skrzyni S tronic oraz osprzętu silnika z uwagi na przebieg powyżej 230 tys. km.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T16:35:57"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImQaU.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 535d xDrive",
-    "price": 50000,
-    "year": 2014,
-    "mileage": 357,
-    "power_hp": 313,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Błędnie wpisany przebieg (357 km zamiast ok. 357 000 km)",
-      "Faktura VAT Marża zamiast pełnej faktury VAT 23%",
-      "Przebyty generalny remont silnika przy 320 000 km"
-    ],
-    "summary": "Pojazd o wysokim rzeczywistym przebiegu z błędną wartością w formularzu, w którym przeprowadzono generalny remont silnika. Oferta na fakturę VAT Marża wymaga szczegółowej weryfikacji dokumentacji oraz poprawności wykonanych napraw mechanicznych.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T16:35:57"
   }
 ]
