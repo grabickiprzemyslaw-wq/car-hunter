@@ -1,5 +1,67 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImSD9.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro Sport S tronic",
+    "price": 89900,
+    "year": 2017,
+    "mileage": 198343,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Audi Q5 z 2017 roku z silnikiem 2.0 TDI o mocy 190 KM oferowane jest przez komis samochodowy. Pojazd posiada bogate wyposażenie, pełną dokumentację oraz świeży serwis.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T11:31:33"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImSEX.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D5 AWD Geartronic R Design",
+    "price": 94900,
+    "year": 2019,
+    "mileage": 171000,
+    "power_hp": 235,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Bardzo drobne szkody zarejestrowane w historii pojazdu"
+    ],
+    "summary": "Volvo V90 z mocnym silnikiem D5 AWD i bogatym wyposażeniem R-Design oferuje atrakcyjny stosunek ceny do jakości. Auto ma udokumentowaną historię w Polsce, jednak sprzedawane jest na fakturę VAT marża.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T11:31:33"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImSCq.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d Sport Line",
+    "price": 89500,
+    "year": 2019,
+    "mileage": 189000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Samochód sprowadzony z Niemiec",
+      "Brak informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "BMW Seria 5 w bogatej wersji Sport Line Plus z przebiegiem 189 tys. km prezentuje się atrakcyjnie wizualnie. Oferta nie zawiera jednak pełnej faktury VAT 23% i dotyczy pojazdu sprowadzonego z zagranicy.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T11:31:33"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-rs-q3-ID6ImSir.html",
     "source": "otomoto",
     "title": "Audi RS Q3 2.5 TFSI quattro S tronic",
@@ -1051,26 +1113,5 @@
     "summary": "Pojazd z polskiego salonu z oryginalnym lakierem, sprzedawany w bardzo okazyjnej cenie z powodu niesprawnego silnika. Zakup wiąże się ze znacznym ryzykiem kosztownej naprawy lub konieczności wymiany jednostki napędowej.",
     "added_at": "2026-12-19",
     "last_seen": "2026-12-19T12:44:24"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-2-0-diesel-7miejsc-pl-rej-wersja-inscription-CID5-ID1cuNVW.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 77500,
-    "year": 2016,
-    "mileage": 208000,
-    "power_hp": 225,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak sprecyzowania rodzaju faktury (prawdopodobnie VAT-marża)",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Bogato wyposażona wersja Inscription sprowadzona z Francji i zarejestrowana w Polsce od roku. Warto zweryfikować historię serwisową pojazdu oraz dokładną formę wystawianej faktury.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T11:31:30"
   }
 ]
