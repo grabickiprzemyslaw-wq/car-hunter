@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImOH2.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI mHEV Quattro S tronic",
+    "price": 82000,
+    "year": 2019,
+    "mileage": 175000,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża (brak możliwości pełnego odliczenia VAT 23%)",
+      "Podejrzanie niska cena jak na bezwypadkowe Audi A6 C8 z polskiego salonu"
+    ],
+    "summary": "Atrakcyjnie skonfigurowany egzemplarz z polskiego salonu z napędem Quattro i historią ASO, oferowany przez komis. Ze względu na cenę wyraźnie poniżej średniej rynkowej dla generacji C8 zalecana jest dokładna weryfikacja historii szkodowej i stanu technicznego.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T04:39:40"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImS5T.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 4-Matic All-Terrain Exclusive",
