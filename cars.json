@@ -1,5 +1,88 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-rs-q3-ID6ImSir.html",
+    "source": "otomoto",
+    "title": "Audi RS Q3 2.5 TFSI quattro S tronic",
+    "price": 94800,
+    "year": 2015,
+    "mileage": 182640,
+    "power_hp": 340,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Pojazd sprowadzony ze Szwajcarii (wymaga opłat celno-skarbowych)"
+    ],
+    "summary": "Audi RS Q3 z 2015 roku z dynamicznym silnikiem 2.5 TFSI i napędem quattro od osoby prywatnej. Auto jest bogato wyposażone i serwisowane w ASO, jednak przed zakupem warto zweryfikować jego stan techniczny i historię sprowadzenia ze Szwajcarii.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T10:32:26"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/sprzedam-volvo-xc90-CID5-ID1cKQR4.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 64000,
+    "year": 2016,
+    "mileage": 243370,
+    "power_hp": 235,
+    "score": 32,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Oferta od osoby prywatnej na umowę kupna-sprzedaży (brak faktury VAT 23%)"
+    ],
+    "summary": "Volvo XC90 z 2016 roku z polskiego salonu oferuje bogate wyposażenie, w tym panoramiczny dach i aktywny tempomat. Pojazd sprzedawany jest przez osobę prywatną jako bezwypadkowy.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T10:32:26"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-f11-2-0-diesel-218-km-CID5-ID1ceE7M.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 42900,
+    "year": 2015,
+    "mileage": 260000,
+    "power_hp": 218,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak informacji o wystawianiu faktury VAT 23% (oferta prywatna)",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "BMW F11 z pakietem M i bogatym wyposażeniem prezentuje się atrakcyjnie, a sprzedający deklaruje dostępność oryginalnej książki serwisowej. Warto jednak zweryfikować stan techniczny pojazdu na stacji diagnostycznej przed zakupem.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T10:32:26"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImStt.html",
+    "source": "otomoto",
+    "title": "Audi Q7 3.0 TDI DPF Quattro Tiptronic",
+    "price": 65900,
+    "year": 2014,
+    "mileage": 185230,
+    "power_hp": 245,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Samochód świeżo sprowadzony z Niemiec - brak historii z ASO w Polsce",
+      "Faktura bez wyraźnej informacja o pełnym VAT 23% (zwolnienie z PCC sugeruje fakturę VAT-marża)"
+    ],
+    "summary": "Oferowane Audi Q7 to bogato wyposażona wersja 7-osobowa z poszukiwanym silnikiem 3.0 TDI i zawieszeniem pneumatycznym. Auto jest świeżo sprowadzone z Niemiec, co wymaga dokładnego zweryfikowania stanu technicznego i historii pojazdu przed zakupem.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T10:32:26"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImSaw.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
@@ -989,26 +1072,5 @@
     "summary": "Bogato wyposażona wersja Inscription sprowadzona z Francji i zarejestrowana w Polsce od roku. Warto zweryfikować historię serwisową pojazdu oraz dokładną formę wystawianej faktury.",
     "added_at": "2026-12-19",
     "last_seen": "2026-12-19T11:31:30"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImN31.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 250 CDI 7G-TRONIC Avantgarde",
-    "price": 36999,
-    "year": 2015,
-    "mileage": 287225,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Wysoki przebieg (ponad 287 tys. km)"
-    ],
-    "summary": "Mercedes E 250 CDI z 2015 roku jest oferowany w atrakcyjnej cenie z bogatym wyposażeniem i roczną gwarancją dealerską. Kupujący powinien jednak dokładnie zweryfikować stan techniczny ze względu na wysoki przebieg oraz sprzedaż w formule VAT-marża.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T10:31:52"
   }
 ]
