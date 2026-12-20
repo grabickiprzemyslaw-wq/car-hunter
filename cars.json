@@ -1117,46 +1117,5 @@
     "summary": "",
     "added_at": "2026-12-19",
     "last_seen": "2026-12-19T15:32:24"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImPpw.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI Quattro Design S tronic",
-    "price": 7490,
-    "year": 2019,
-    "mileage": 108318,
-    "power_hp": 190,
-    "score": 75,
-    "fv23": true,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Rozbieżność ceny między nagłówkiem a treścią ogłoszenia (7 490 zł vs 74 900 zł)"
-    ],
-    "summary": "Pojazd pochodzi z polskiego salonu, jest bezwypadkowy, serwisowany w ASO i sprzedawany przez autoryzowanego dealera z fakturą VAT. Oferta ma bardzo bogate wyposażenie i atrakcyjną cenę, którą warto potwierdzić u sprzedawcy.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T14:31:59"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6ImPEZ.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLC 250 4-Matic",
-    "price": 59900,
-    "year": 2016,
-    "mileage": 305182,
-    "power_hp": 211,
-    "score": 40,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Bardzo wysoki przebieg (ponad 305 tys. km)",
-      "Brak bezpośrednio podanego numeru VIN w treści"
-    ],
-    "summary": "Pojazd z polskiego salonu, w fabrycznym lakierze, w pełni serwisowany w ASO i oferowany z pełną fakturą VAT 23%. Głównym czynnikiem ryzyka jest bardzo duży przebieg, który wymaga dokładnej weryfikacji stanu technicznego silnika oraz osprzętu.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T14:31:59"
   }
 ]
