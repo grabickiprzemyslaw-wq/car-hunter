@@ -1,5 +1,88 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/sprzedam-volvo-xc90-CID5-ID1cKQR4.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 64000,
+    "year": 2016,
+    "mileage": 243370,
+    "power_hp": 235,
+    "score": 32,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak pełnej faktury VAT 23%"
+    ],
+    "summary": "Volvo XC90 z polskiego salonu oferuje bogate wyposażenie, w tym panoramiczny dach i aktywny tempomat. Pojazd sprzedawany jest przez osobę prywatną na umowę kupna-sprzedaży.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T13:52:49"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImT0P.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 300 7G-TRONIC",
+    "price": 74900,
+    "year": 2017,
+    "mileage": 141000,
+    "power_hp": 245,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Właściciel pracuje w USA mimo polskiego pochodzenia auta",
+      "Wymieniany zderzak na nowy w ASO"
+    ],
+    "summary": "Mercedes C 300 z 2017 roku prezentuje się jako zadbany egzemplarz z pełną historią serwisową w ASO i bogatym wyposażeniem, w tym napędem 4MATIC. Sprzedający wystawia fakturę (bez szczegółów o VAT 23%), a auto nie wymaga wkładu finansowego po niedawnym dużym przeglądzie.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T13:52:49"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkAxw.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI S tronic quattro sport",
+    "price": 66700,
+    "year": 2017,
+    "mileage": 273000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża (brak pełnego VAT 23%)",
+      "Wysoki przebieg (273 000 km)"
+    ],
+    "summary": "Audi A4 Avant 2.0 TDI w bogatej wersji Competition i S-Line prezentuje się atrakcyjnie wizualnie oraz posiada bogate wyposażenie. Pojazd oferowany jest na fakturę VAT marża z Niemiec, a jego głównym mankamentem może być spory przebieg autostradowy wynoszący ponad 270 tys. km.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T13:52:49"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImTs4.html",
+    "source": "otomoto",
+    "title": "Audi Q7",
+    "price": 89800,
+    "year": 2018,
+    "mileage": 169800,
+    "power_hp": 252,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Import z USA",
+      "Umowa kupna-sprzedaży zamiast faktury VAT"
+    ],
+    "summary": "Audi Q7 z 2018 roku z silnikiem 2.0 TFSI sprowadzone z USA, ale według sprzedawcy bezwypadkowe i po pełnej konwersji na rynek europejski. Samochód sprzedawany na umowę kupna-sprzedaży przez osobę prywatną.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T13:52:49"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-v60-cc-t5-2018-r-CID5-ID1cwJJG.html?search_reason=search%7Cpromoted",
     "source": "olx",
     "title": "Powiadomienia",
@@ -1075,63 +1158,5 @@
     "summary": "Pojazd z polskiego salonu, w fabrycznym lakierze, w pełni serwisowany w ASO i oferowany z pełną fakturą VAT 23%. Głównym czynnikiem ryzyka jest bardzo duży przebieg, który wymaga dokładnej weryfikacji stanu technicznego silnika oraz osprzętu.",
     "added_at": "2026-12-19",
     "last_seen": "2026-12-19T14:31:59"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImOUK.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 45 TFSI Quattro Sport S tronic",
-    "price": 99901,
-    "year": 2020,
-    "mileage": 209000,
-    "power_hp": 245,
-    "score": 67,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Audi A6 Avant z polską rejestracją i pełną fakturą VAT 23%, regularnie serwisowane w ASO. Samochód pochodzi z importu z Niemiec i ma relatywnie wysoki przebieg autostradowy, ale oferta wygląda na przejrzystą.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T13:40:34"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImOLN.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI S tronic S line",
-    "price": 65900,
-    "year": 2019,
-    "mileage": 227201,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak wzmianki o pełnej fakturze VAT 23% (prawdopodobnie VAT-marża)",
-      "Pojazd sprowadzony z Niemiec z przebiegiem ponad 227 tys. km",
-      "Data produkcji to koniec 2018 roku, mimo oznaczenia rocznika jako 2019"
-    ],
-    "summary": "Egzemplarz z bogatym pakietem S-Line i deklarowaną bezwypadkowością w fabrycznym lakierze, ze świeżo wymienionym rozrządem. Przy sporym przebiegu 227 tys. km warto jednak dokładnie zweryfikować historię serwisową ASO oraz stan skrzyni S tronic.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T13:40:34"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/2-0t5-245km-inscription-long-4x4-z-malym-przebiegiem-60-000km-CID5-ID1dMMeb.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 61500,
-    "year": 2018,
-    "mileage": 60800,
-    "power_hp": 245,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T13:40:34"
   }
 ]
