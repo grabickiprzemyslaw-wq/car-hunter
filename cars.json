@@ -1,5 +1,48 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-s90-t6-polestar-awd-CID5-ID1dHyMt.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 81000,
+    "year": 2017,
+    "mileage": 92000,
+    "power_hp": 327,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak informacji o kraju pochodzenia i historii serwisowej",
+      "Cena zauważalnie poniżej średniej rynkowej dla tej wersji"
+    ],
+    "summary": "Bardzo bogato wyposażona wersja T6 Polestar z nagłośnieniem Bowers & Wilkins, oferowana przez osobę prywatną. Ze względu na okazyjną cenę i brak wzmianki o pochodzeniu auta, zalecana jest dokładna weryfikacja historii po numerze VIN.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T18:46:44"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImUfQ.html",
+    "source": "otomoto",
+    "title": "Audi Q7 3.0 TDI Quattro Tiptr",
+    "price": 79800,
+    "year": 2016,
+    "mileage": 288400,
+    "power_hp": 272,
+    "score": 18,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT-marża",
+      "Brak numeru VIN w treści ogłoszenia (dostępny na życzenie)",
+      "Sprzeczności w treści (polski salon od 1. właściciela kontra deklaracja 'jesteśmy bezpośrednim importerem' oraz rok prod. 2015 vs 2016)"
+    ],
+    "summary": "Bogato wyposażony egzemplarz z polskiego salonu z pełną deklaracją bezwypadkowości, lecz ze sporym przebiegiem blisko 290 tys. km. Przed zakupem warto zweryfikować sprzeczności w opisie (importer vs polski salon) oraz stan zawieszenia pneumatycznego.",
+    "added_at": "2026-12-20",
+    "last_seen": "2026-12-20T18:46:44"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-xc60-summum-CID5-ID1dNKzI.html?search_reason=search%7Cpromoted",
     "source": "olx",
     "title": "Powiadomienia",
@@ -913,66 +956,5 @@
     "summary": "",
     "added_at": "2026-12-19",
     "last_seen": "2026-12-19T19:34:34"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImQwB.html",
-    "source": "otomoto",
-    "title": "Audi Q7 3.0 TDI ultra Quattro Tiptr",
-    "price": 96900,
-    "year": 2017,
-    "mileage": 228500,
-    "power_hp": 218,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Audi Q7 z polskiego salonu od pierwszego właściciela z pełną historią ASO i fakturą VAT 23%. Bogate wyposażenie m.in. z pneumatyką, skrętną tylną osią i reflektorami Matrix-Beam czyni tę ofertę bardzo atrakcyjną.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T18:37:03"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImNy8.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz CLA AMG 45 4-Matic",
-    "price": 99500,
-    "year": 2017,
-    "mileage": 122107,
-    "power_hp": 381,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Auto sprowadzone z Niemiec (brak polskiego salonu)",
-      "Modyfikacje układu wydechowego i oklejenie folią"
-    ],
-    "summary": "Używany Mercedes-Benz CLA 45 AMG z 2017 roku z mocnym silnikiem 381 KM i bogatym wyposażeniem, sprowadzony z Niemiec. Oferta wystawiona na fakturę VAT-marża przez osobę prywatną, z informacją o regularnym serwisowaniu oraz modyfikacjach wydechu i wyglądu.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T18:37:03"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImQnz.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI Quattro S tronic",
-    "price": 64000,
-    "year": 2016,
-    "mileage": 223000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o pełnej fakturze VAT 23%",
-      "Sprzedaż przez osobę prywatną bez podanego numeru VIN w treści ogłoszenia"
-    ],
-    "summary": "Audi A4 Avant z bogatym wyposażeniem S-line, napędem Quattro i mocnym silnikiem 2.0 TDI. Pojazd jest zarejestrany w Polsce i deklarowany jako bezwypadkowy, co stanowi duży atut.",
-    "added_at": "2026-12-19",
-    "last_seen": "2026-12-19T18:37:03"
   }
 ]
