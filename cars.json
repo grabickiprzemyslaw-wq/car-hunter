@@ -733,47 +733,5 @@
     "summary": "Audi Q7 z 2018 roku z silnikiem 2.0 TFSI sprowadzone z USA, ale według sprzedawcy bezwypadkowe i po pełnej konwersji na rynek europejski. Samochód sprzedawany na umowę kupna-sprzedaży przez osobę prywatną.",
     "added_at": "2026-12-20",
     "last_seen": "2026-12-20T13:52:49"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v60-cc-t5-2018-r-CID5-ID1cwJJG.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 59000,
-    "year": 2018,
-    "mileage": 189500,
-    "power_hp": 245,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "brak podanego numeru VIN w ogłoszeniu",
-      "umowa kupna-sprzedaży zamiast pełnej faktury VAT"
-    ],
-    "summary": "Volvo V60 Cross Country pochodzi z polskiego salonu i jest bezwypadkowe. Oferuje bogate wyposażenie oraz napęd 4x4 z dynamicznym silnikiem benzynowym.",
-    "added_at": "2026-12-20",
-    "last_seen": "2026-12-20T12:45:54"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImSmz.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI ultra S tronic",
-    "price": 69999,
-    "year": 2018,
-    "mileage": 180000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o pełnej fakturze VAT 23% (sprzedaż przez osobę prywatną)",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A6 Avant z 2018 roku prezentuje się bardzo dobrze pod względem wyposażenia, posiadając m.in. pakiet S-line, dach panoramiczny i kamery 360. Oferta pochodzi od osoby prywatnej, co wymaga dokładnej weryfikacji stanu technicznego przed zakupem.",
-    "added_at": "2026-12-20",
-    "last_seen": "2026-12-20T12:45:54"
   }
 ]
