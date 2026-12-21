@@ -1,5 +1,106 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-sprinter-ID6ImUyq.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Sprinter",
+    "price": 87330,
+    "year": 2019,
+    "mileage": 210000,
+    "power_hp": 190,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Mercedes-Benz Sprinter z polskiego salonu, serwisowany w ASO i bezwypadkowy. Oferta zawiera pełną fakturę VAT, co jest korzystne dla firm.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T03:56:02"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-seria-5-f10-f11-lift-lci-2-0d-520d-xdrive-b47-190-km-sporty-automat-4x4-panorama-webasto-keyless-hifi-zamiana-CID5-ID1dNJTM.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 44900,
+    "year": 2015,
+    "mileage": 307000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "BMW serii 5 z poszukiwanym silnikiem B47 i bogatym wyposażeniem, sprowadzone z Niemiec. Oferta wydaje się interesująca ze względu na potwierdzony przebieg i wymieniony rozrząd.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T03:56:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImT00.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d M Sport sport",
+    "price": 85555,
+    "year": 2019,
+    "mileage": 145000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Umowa kupna-sprzedaży (brak faktury)",
+      "Świeżo sprowadzony (krótki czas w kraju)"
+    ],
+    "summary": "Używane BMW Seria 5 z 2019 roku z bogatym pakietem stylistycznym M i dodatkowymi kompletami kół. Oferta na umowę kupna-sprzedaży od osoby prywatnej, samochód jest po dużym serwisie i nie wymaga wkładu finansowego.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T03:56:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImTHY.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 250 7G-TRONIC Avantgarde",
+    "price": 5990,
+    "year": 2016,
+    "mileage": 256400,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnej faktury VAT 23%",
+      "Wysoki przebieg (256 400 km)"
+    ],
+    "summary": "Mercedes C 250 jest bogato wyposażony i posiada udokumentowaną historię serwisową z Niemiec. Oferta jest jednak wystawiona na bazie faktury VAT marża, co warto wziąć pod uwagę przy finansowaniu.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T03:56:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6ImTgr.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLA 250 4Matic 7G-DCT",
+    "price": 35500,
+    "year": 2018,
+    "mileage": 55600,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Kraj pochodzenia Stany Zjednoczone",
+      "Podejrzanie niska cena jak na rocznik i wersję"
+    ],
+    "summary": "Mercedes GLA 250 z 2018 roku oferuje bogate wyposażenie i atrakcyjny przebieg, jednak pochodzenie z USA wymaga dokładnej weryfikacji historii pojazdu. Cena jest wyjątkowo niska jak na ten model, co w połączeniu z importem z Ameryki Północnej wymaga szczegółowego sprawdzenia stanu technicznego.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T03:56:02"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImUiX.html",
     "source": "otomoto",
     "title": "Volvo V90 D5 AWD Inscription",
