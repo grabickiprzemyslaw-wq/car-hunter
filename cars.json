@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImYZI.html",
+    "source": "otomoto",
+    "title": "Audi Q7 3.0 TDI Quattro Tiptr",
+    "price": 83200,
+    "year": 2016,
+    "mileage": 322947,
+    "power_hp": 272,
+    "score": 8,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Wysoki przebieg (ponad 320 tys. km)",
+      "Brak numeru VIN w ogłoszeniu",
+      "Brak informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Audi Q7 z 2016 roku oferuje bogate wyposażenie i silnik o mocy 272 KM, jednak duży przebieg wymaga dokładnej weryfikacji stanu technicznego przed zakupem. Brak numeru VIN w ogłoszeniu utrudnia wstępne sprawdzenie historii pojazdu.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T23:34:53"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-g31-2-0-190km-manual-okazja-zamiana-CID5-ID1duiq1.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 44900,
+    "year": 2018,
+    "mileage": 258500,
+    "power_hp": 190,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T23:34:53"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImVjl.html",
     "source": "otomoto",
     "title": "Audi Q5",
