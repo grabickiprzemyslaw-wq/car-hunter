@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImVPe.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TFSI Quattro S tronic",
+    "price": 91000,
+    "year": 2018,
+    "mileage": 178000,
+    "power_hp": 252,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżność mocy (252 KM w specyfikacji vs 320 KM w opisie)",
+      "Sprzeczny opis oświetlenia (reflektory ksenonowe Full Matrix LED)"
+    ],
+    "summary": "Pojazd z polskiego salonu, bezwypadkowy i z bogatym wyposażeniem, oferowany przez osobę prywatną na umowę k-s. Przed zakupem warto zweryfikować ewentualne modyfikacje mocy silnika (chip tuning) oraz historię serwisową.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T20:40:09"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6ImYqN.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLE 350 d 4Matic 9G-TRONIC AMG Line",
+    "price": 99900,
+    "year": 2016,
+    "mileage": 199400,
+    "power_hp": 258,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT-marża (brak pełnego VAT 23%)",
+      "Wymóg wpłaty 10% depozytu przed jazdą próbną"
+    ],
+    "summary": "Samochód pochodzi z polskiego salonu, był regularnie serwisowany w ASO i posiada bogate wyposażenie wraz z gwarancją. Minusem dla przedsiębiorców jest sprzedaż na fakturę VAT-marża oraz restrykcyjne warunki odbycia jazdy próbnej.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T20:40:09"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImWuv.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TFSI Quattro S tronic design",
+    "price": 68399,
+    "year": 2019,
+    "mileage": 274000,
+    "power_hp": 252,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Wysoki przebieg (274 000 km)",
+      "Brak sprecyzowanej historii pochodzenia pojazdu"
+    ],
+    "summary": "Audi Q5 w atrakcyjnej cenie od osoby prywatnej, jednak ze sporym przebiegiem jak na ten rocznik. Przed zakupem kluczowa będzie szczegółowa weryfikacji stanu technicznego skrzyni S tronic oraz silnika.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T20:40:09"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImYlr.html",
     "source": "otomoto",
     "title": "BMW Seria 5 520d M Sport Edition",
