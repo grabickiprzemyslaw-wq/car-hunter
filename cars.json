@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImUd3.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI S tronic S line",
+    "price": 98990,
+    "year": 2019,
+    "mileage": 177000,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura marża (brak pełnego VAT 23%)",
+      "Dwa elementy lakierowane"
+    ],
+    "summary": "Audi A6 Avant w bogatej wersji S line z udokumentowanym przebiegiem i serwisem w ASO. Oferta wydaje się interesująca, choć sprzedaż odbywa się na podstawie faktury marża.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T05:59:54"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImUk6.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant",
+    "price": 65999,
+    "year": 2016,
+    "mileage": 237000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Audi A4 Avant z 2016 roku z silnikiem 2.0 o mocy 190 KM wydaje się zadbane i posiada bogatą historię serwisową w ASO oraz pełną dokumentację. Oferta jest atrakcyjna, jednak przed zakupem warto zweryfikować stan techniczny oraz numer VIN.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T05:59:54"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-sprinter-ID6ImUyq.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Sprinter",
