@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-s3-sportback-ID6ImVTu.html",
+    "source": "otomoto",
+    "title": "Audi S3 Sportback S tronic",
+    "price": 72800,
+    "year": 2014,
+    "mileage": 171000,
+    "power_hp": 300,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak informacji o rodzaju faktury (potencjalna umowa kupna-sprzedaży lub VAT marża)",
+      "sprzedawca w opisie wspomina inny model samochodu (Audi A4 Avant)"
+    ],
+    "summary": "Oferowane Audi S3 Sportback ma atrakcyjną moc 300 KM, przebieg 171 tys. km oraz pochodzi ze Szwajcarii z zapewnieniem o bezwypadkowości i serwisowaniu w ASO. Należy jednak zachować ostrożność ze względu na chaotyczny opis zawierający dane zupełnie innego pojazdu (A4 Avant).",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T14:56:10"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImVMZ.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TFSI ultra Sport S tronic",
+    "price": 6090,
+    "year": 2017,
+    "mileage": 159672,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Pojazd sprowadzony z Niemiec"
+    ],
+    "summary": "Audi A4 Avant z 2017 roku oferowane jest przez profesjonalnego komitenta z możliwością sprawdzenia pojazdu przed zakupem. Stan bezwypadkowy deklarowany w ogłoszeniu warto jednak zweryfikować za pomocą niezależnego raportu historii pojazdu i oględzin na miejscu.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T14:56:10"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-clk-ID6ImWIr.html",
     "source": "otomoto",
     "title": "Mercedes-Benz CLK 320",
