@@ -1,5 +1,62 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImXok.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI S tronic",
+    "price": 59900,
+    "year": 2019,
+    "mileage": 193000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Sprzedaż w oparciu o fakturę VAT marża",
+      "Auto sprowadzone przez komis/importera"
+    ],
+    "summary": "Dobrze wyposażony egzemplarz z deklarowaną bezwypadkowością i historią serwisową. Przed zakupem warto zweryfikować zagraniczne raporty ubezpieczeniowe oraz kondycję skrzyni S tronic przy przebiegu blisko 200 tys. km.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T21:40:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImXU1.html",
+    "source": "otomoto",
+    "title": "Audi Q5 40 TDI Quattro Sport S tronic",
+    "price": 69999,
+    "year": 2017,
+    "mileage": 266000,
+    "power_hp": 190,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T21:40:59"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6ImXtq.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 300 4-Matic",
+    "price": 52900,
+    "year": 2019,
+    "mileage": 62500,
+    "power_hp": 245,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T21:40:59"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImVPe.html",
     "source": "otomoto",
     "title": "Audi Q5 2.0 TFSI Quattro S tronic",
@@ -891,26 +948,5 @@
     "summary": "Pojazd kusi bogatym wyposażeniem, pełną historią ASO oraz fakturą VAT 23%. Jednak cena jest rażąco niska jak na ten model i rocznik, co w połączeniu z bardzo intensywną eksploatacją wymaga wzmożonej czujności.",
     "added_at": "2026-12-20",
     "last_seen": "2026-12-20T21:47:37"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImUqi.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 50 TDI mHEV Quattro Tiptronic",
-    "price": 99999,
-    "year": 2021,
-    "mileage": 197500,
-    "power_hp": 286,
-    "score": 53,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena główna w ogłoszeniu to kwota netto (cena brutto wynosi 122 999 zł)",
-      "Wysoki przebieg (197 500 km) jak na rocznik 2021"
-    ],
-    "summary": "Pojazd z polskiego salonu od pierwszego właściciela, regularnie serwisowany w ASO i z pełną fakturą VAT 23%. Należy jednak zwrócić uwagę na spory autostradowy przebieg oraz fakt, że cena w nagłówku jest ceną netto.",
-    "added_at": "2026-12-20",
-    "last_seen": "2026-12-20T20:52:25"
   }
 ]
