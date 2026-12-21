@@ -1,5 +1,129 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImVjl.html",
+    "source": "otomoto",
+    "title": "Audi Q5",
+    "price": 99900,
+    "year": 2020,
+    "mileage": 134700,
+    "power_hp": 299,
+    "score": 73,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi Q5 w wersji hybrydowej Plug-in z polskiego salonu, z pełną historią serwisową w ASO oraz bezwypadkową przeszłością. Oferta jest dobrze udokumentowana, a sprzedaż na fakturę VAT 23% dodatkowo ułatwia zakup firmowy lub finansowanie.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T22:40:25"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImXed.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 220 d 4-Matic 8G-DCT",
+    "price": 79900,
+    "year": 2021,
+    "mileage": 174300,
+    "power_hp": 190,
+    "score": 40,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (174 300 km) jak na rocznik 2021",
+      "Brak jawnie podanego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes CLA 220d Shooting Brake z 2021 roku oferuje bogate wyposażenie, napęd 4Matic oraz pełną fakturę VAT 23%, co ułatwia leasing. Mimo dużego przebiegu, samochód pochodzi od pierwszego właściciela i ma potwierdzoną historię.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T22:40:25"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImYdA.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 250 9G-TRONIC Avantgarde",
+    "price": 63900,
+    "year": 2016,
+    "mileage": 243000,
+    "power_hp": 211,
+    "score": 40,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o rodzaju wystawianej faktury (brak wzmianki o pełnym VAT 23%)",
+      "Brak jawnego numeru VIN w treści ogłoszenia"
+    ],
+    "summary": "Mercedes E 250 w wersji Avantgarde z 2016 roku wygląda na zadbany egzemplarz z udokumentowanym przebiegiem i bogatym wyposażeniem. Oferta budzi jednak ostrożność ze względu na brak pełnych informacji o fakturze oraz jawnego numeru VIN.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T22:40:25"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-f11-2-0-diesel-218-km-CID5-ID1ceE7M.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 42900,
+    "year": 2015,
+    "mileage": 260000,
+    "power_hp": 218,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak informacji o pełnej fakturze VAT 23%",
+      "oferta od osoby prywatnej na umowę"
+    ],
+    "summary": "BMW F11 z pakietem M i bogatym wyposażeniem prezentuje się atrakcyjnie, a sprzedający deklaruje oryginalną książkę serwisową. Przed zakupem warto jednak sprawdzić historię pojazdu na podstawie numeru VIN i zweryfikować stan techniczny na stacji diagnostycznej.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T22:40:25"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a3-sportback-ID6ImVMG.html",
+    "source": "otomoto",
+    "title": "Audi A3 Sportback 45 TFSIe S tronic S line",
+    "price": 9550,
+    "year": 2022,
+    "mileage": 95353,
+    "power_hp": 245,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Audi A3 Sportback z 2022 roku z napędem hybrydowym Plug-in i bogatym wyposażeniem. Oferowane przez duży komis z możliwością zwrotu, jednak brak widocznego VIN w ogłoszeniu wymaga dodatkowej weryfikacji historii pojazdu.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T22:40:25"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6ImYg9.html",
+    "source": "otomoto",
+    "title": "Audi Q3 40 TFSI Quattro S tronic advanced",
+    "price": 72000,
+    "year": 2019,
+    "mileage": 210000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Samochód sprowadzony z zagranicy (Niemcy)",
+      "Wysoki przebieg (210 000 km)"
+    ],
+    "summary": "Audi Q3 z 2019 roku oferuje bogate wyposażenie, w tym napęd Quattro, nagłośnienie Bang & Olufsen oraz reflektory Matrix LED. Pojazd sprzedawany jest na podstawie faktury VAT marża z informacją o bezwypadkowości i serwisowaniu w ASO.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T22:40:25"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImXok.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TDI S tronic",
@@ -926,27 +1050,5 @@
     "summary": "Volvo V90 z 2018 roku z silnikiem 2.0 D4 o mocy 190 KM z manualną skrzynią biegów i bogatym wyposażeniem. Auto ma udokumentowany przebieg 250 000 km i jest bezwypadkowe, a manualna skrzynia eliminuje ryzyko drogich awarii automatu.",
     "added_at": "2026-12-21",
     "last_seen": "2026-12-21T01:20:50"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImUAu.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 40 TDI S tronic S line",
-    "price": 9790,
-    "year": 2023,
-    "mileage": 182070,
-    "power_hp": 204,
-    "score": 30,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena w nagłówku (9790 zł) różni się od opisu (97 900 zł)",
-      "Podejrzanie niska cena jak na rocznik 2023",
-      "Bardzo wysoki przebieg w krótkim czasie (ponad 180 tys. km w ok. 1-2 lata)"
-    ],
-    "summary": "Pojazd kusi bogatym wyposażeniem, pełną historią ASO oraz fakturą VAT 23%. Jednak cena jest rażąco niska jak na ten model i rocznik, co w połączeniu z bardzo intensywną eksploatacją wymaga wzmożonej czujności.",
-    "added_at": "2026-12-20",
-    "last_seen": "2026-12-20T21:47:37"
   }
 ]
