@@ -822,26 +822,5 @@
     "summary": "BMW Seria 5 520d z 2018 roku prezentuje się jako zadbany egzemplarz z udokumentowanym przebiegiem i fakturą VAT-marża. Oferta zawiera podstawowe wyposażenie oraz możliwość finansowania, jednak brak jawnego numeru VIN wymaga dodatkowej weryfikacji przed zakupem.",
     "added_at": "2026-12-20",
     "last_seen": "2026-12-20T06:50:33"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImOH2.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 40 TDI mHEV Quattro S tronic",
-    "price": 82000,
-    "year": 2019,
-    "mileage": 175000,
-    "power_hp": 204,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT marża (brak możliwości pełnego odliczenia VAT 23%)",
-      "Podejrzanie niska cena jak na bezwypadkowe Audi A6 C8 z polskiego salonu"
-    ],
-    "summary": "Atrakcyjnie skonfigurowany egzemplarz z polskiego salonu z napędem Quattro i historią ASO, oferowany przez komis. Ze względu na cenę wyraźnie poniżej średniej rynkowej dla generacji C8 zalecana jest dokładna weryfikacja historii szkodowej i stanu technicznego.",
-    "added_at": "2026-12-20",
-    "last_seen": "2026-12-20T04:39:40"
   }
 ]
