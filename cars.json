@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/bmw-seria-5-g31-xdrive-luxury-line-CID5-ID1dOs8F.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 80000,
+    "year": 2018,
+    "mileage": 112500,
+    "power_hp": 190,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Oferowane BMW Seria 5 G31 z 2018 roku ma polskie pochodzenie i bogate wyposażenie (m.in. komfortowe fotele, Webasto, virtual kokpit). Auto jest w dobrym stanie technicznym, regularnie serwisowane i gotowe do jazdy.",
+    "added_at": "2026-12-21",
+    "last_seen": "2026-12-21T15:49:16"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-s3-sportback-ID6ImVTu.html",
     "source": "otomoto",
     "title": "Audi S3 Sportback S tronic",
@@ -633,64 +651,5 @@
     "summary": "Pojazd w bogatej wersji wyposażenia Summum z polskiego rynku wtórnego (sprowadzony z Niemiec), sprzedawany na umowę kupna-sprzedaży. Bardzo niska cena oraz pomyłka w deklarowanym przebiegu wymagają dokładnej weryfikacji historii pojazdu.",
     "added_at": "2026-12-20",
     "last_seen": "2026-12-20T16:55:00"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImT8f.html",
-    "source": "otomoto",
-    "title": "Audi Q5 40 TDI Quattro S tronic",
-    "price": 85000,
-    "year": 2017,
-    "mileage": 119200,
-    "power_hp": 190,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Audi Q5 z polskiego salonu, z bogatym wyposażeniem oraz kompletem dodatkowych opon. Atrakcyjna oferta od osoby prywatnej z historią serwisowaną w ASO.",
-    "added_at": "2026-12-20",
-    "last_seen": "2026-12-20T15:37:25"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-seria-5-f10-f11-lift-lci-2-0d-520d-xdrive-b47-190-km-sporty-automat-4x4-panorama-webasto-keyless-zamiana-CID5-ID1dNJTM.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 44900,
-    "year": 2015,
-    "mileage": 307000,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "faktura VAT-marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "BMW 520d xDrive z bogatym wyposażeniem, sprowadzone z Niemiec, posiada wyciąg z ASO potwierdzający przebieg. Atrakcyjna oferta dla szukających zadbanego egzemplarza z pewną historią serwisową.",
-    "added_at": "2026-12-20",
-    "last_seen": "2026-12-20T15:37:25"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImTyT.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI DPF clean diesel quattro S tronic S line Sportpaket",
-    "price": 69900,
-    "year": 2016,
-    "mileage": 180100,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Auto sprowadzone z Niemiec (wymaga weryfikacji raportu DEKRA)"
-    ],
-    "summary": "Bogato wyposażone Audi A4 Avant z pakietem S-line i napędem quattro w rozsądnej cenie. Sprzedawca oferuje fakturę VAT-marża oraz dokumentację DEKRA z Niemiec.",
-    "added_at": "2026-12-20",
-    "last_seen": "2026-12-20T15:37:25"
   }
 ]
