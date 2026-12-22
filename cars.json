@@ -1,5 +1,43 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImW1v.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 220 d 8G-DCT",
+    "price": 86900,
+    "year": 2020,
+    "mileage": 104000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Mercedes CLA 220d z 2020 roku oferowany jest przez salon samochodów używanych z jasną historią i gwarancją techniczną. Pojazd jest bezwypadkowy, ma udokumentowany przebieg oraz jest zarejestrowany i ubezpieczony w Polsce.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T20:42:54"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-w124-1984-1993-ID6In0I9.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz W124 (1984-1993)",
+    "price": 61990,
+    "year": 0,
+    "mileage": 134350,
+    "power_hp": 220,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T20:42:54"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6In2Mb.html",
     "source": "otomoto",
     "title": "Audi A5 Sportback 40 TFSI mHEV S tronic",
@@ -936,68 +974,5 @@
     "summary": "",
     "added_at": "2026-12-21",
     "last_seen": "2026-12-21T21:40:59"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImVPe.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TFSI Quattro S tronic",
-    "price": 91000,
-    "year": 2018,
-    "mileage": 178000,
-    "power_hp": 252,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Rozbieżność mocy (252 KM w specyfikacji vs 320 KM w opisie)",
-      "Sprzeczny opis oświetlenia (reflektory ksenonowe Full Matrix LED)"
-    ],
-    "summary": "Pojazd z polskiego salonu, bezwypadkowy i z bogatym wyposażeniem, oferowany przez osobę prywatną na umowę k-s. Przed zakupem warto zweryfikować ewentualne modyfikacje mocy silnika (chip tuning) oraz historię serwisową.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T20:40:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6ImYqN.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLE 350 d 4Matic 9G-TRONIC AMG Line",
-    "price": 99900,
-    "year": 2016,
-    "mileage": 199400,
-    "power_hp": 258,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT-marża (brak pełnego VAT 23%)",
-      "Wymóg wpłaty 10% depozytu przed jazdą próbną"
-    ],
-    "summary": "Samochód pochodzi z polskiego salonu, był regularnie serwisowany w ASO i posiada bogate wyposażenie wraz z gwarancją. Minusem dla przedsiębiorców jest sprzedaż na fakturę VAT-marża oraz restrykcyjne warunki odbycia jazdy próbnej.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T20:40:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImWuv.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TFSI Quattro S tronic design",
-    "price": 68399,
-    "year": 2019,
-    "mileage": 274000,
-    "power_hp": 252,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Wysoki przebieg (274 000 km)",
-      "Brak sprecyzowanej historii pochodzenia pojazdu"
-    ],
-    "summary": "Audi Q5 w atrakcyjnej cenie od osoby prywatnej, jednak ze sporym przebiegiem jak na ten rocznik. Przed zakupem kluczowa będzie szczegółowa weryfikacji stanu technicznego skrzyni S tronic oraz silnika.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T20:40:09"
   }
 ]
