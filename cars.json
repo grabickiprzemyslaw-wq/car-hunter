@@ -1,5 +1,85 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImZcx.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 530d xDrive Luxury Line",
+    "price": 78000,
+    "year": 2016,
+    "mileage": 247147,
+    "power_hp": 258,
+    "score": 42,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "BMW Seria 5 530d xDrive z bogatym wyposażeniem i przejrzystą historią serwisową. Samochód sprowadzony z Niemiec, regularnie serwisowany, z wymienionym rozrządem i turbosprężarką.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T10:47:35"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6HNm5V.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLE 250 d 4-Matic",
+    "price": 83000,
+    "year": 2018,
+    "mileage": 188000,
+    "power_hp": 204,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o rodzaju wystawianego dokumentu sprzedaży (brak wzmianki o FV 23% lub FV-marża)"
+    ],
+    "summary": "Mercedes GLE 250 d z polskiego salonu z bogatym wyposażeniem i potwierdzonym przebiegiem. Oferta wygląda wiarygodnie, jednak przed zakupem warto zweryfikować stan techniczny oraz dopytać o szczegóły transakcji.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T10:47:35"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6In0qe.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 250 7G-DCT AMG Line",
+    "price": 59900,
+    "year": 2016,
+    "mileage": 162202,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnej faktury 23%",
+      "Pojazd sprowadzony z Niemiec (brak polskiego salonu)"
+    ],
+    "summary": "Mercedes CLA 250 z pakietem AMG Line oferuje bogate wyposażenie oraz mocny silnik benzynowy o mocy 211 KM. Oferta pochodzi od autoryzowanego dealera, jednak pojazd sprzedawany jest na podstawie faktury VAT marża.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T10:47:35"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2016-d4-2-0-diesel-CID5-ID1dj3FQ.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 54000,
+    "year": 2016,
+    "mileage": 195000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Import z Niemiec",
+      "Brak jasnych informacji o pełnej historii ASO w Polsce"
+    ],
+    "summary": "Volvo XC60 z 2016 roku z silnikiem 2.0 D4 o mocy 190 KM i bogatym wyposażeniem. Auto sprowadzone z Niemiec, oferowane przez osobę prywatną z dodatkowym zestawem kół letnich.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T10:47:35"
+  },
+  {
     "url": "https://www.superauto.pl/samochody-uzywane/osobowe/hyundai-tucson-t-gdi-4wd-dct-1-6-177km-350140",
     "source": "Superauto",
     "title": "Hyundai Tucson\n\nT-GDi 4WD DCT",
