@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImY17.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI Quattro (clean diesel) S tronic",
+    "price": 58900,
+    "year": 2015,
+    "mileage": 243780,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi Q5 z 2015 roku ma mocny silnik 190 KM, napęd Quattro oraz udokumentowaną historię serwisową w ASO z Niemiec. Atrakcyjna oferta z możliwością zakupu gwarancji, choć sprzedaż odbywa się na zasadzie VAT marża.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T03:49:55"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImYzg.html",
     "source": "otomoto",
     "title": "Audi Q7 3.0 TDI Quattro Tiptr",
