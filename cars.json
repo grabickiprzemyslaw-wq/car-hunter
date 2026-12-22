@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6In15N.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 530e xDrive M Sport sport",
+    "price": 9990,
+    "year": 2021,
+    "mileage": 129000,
+    "power_hp": 292,
+    "score": 53,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena w tytule (9990 zł) względem opisu (122 900 zł)",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Oferta dotyczy BMW 530e xDrive M Sport z 2021 roku z pełną fakturą VAT 23%. Przed zakupem warto dokładnie zweryfikować stan techniczny oraz poprosić sprzedawcę o numer VIN.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T14:54:01"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In0AL.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TFSI mHEV Quattro Advanced S tronic",
