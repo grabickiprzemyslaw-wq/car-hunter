@@ -894,41 +894,5 @@
     "summary": "",
     "added_at": "2026-12-21",
     "last_seen": "2026-12-21T10:54:30"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImTYX.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d mHEV sport",
-    "price": 96500,
-    "year": 2022,
-    "mileage": 194000,
-    "power_hp": 190,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Atrakcyjne BMW 520d z pełną fakturą VAT 23% i historią serwisową z ASO sprowadzone z Niemiec. Pojazd posiada bogate wyposażenie, w tym pakiety bezpieczeństwa oraz nagłośnienie Harman/Kardon.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T07:23:01"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6ImUJw.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
-    "price": 69900,
-    "year": 2019,
-    "mileage": 159000,
-    "power_hp": 190,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T07:23:01"
   }
 ]
