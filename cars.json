@@ -1,5 +1,83 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6In2Mb.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 40 TFSI mHEV S tronic",
+    "price": 73170,
+    "year": 2021,
+    "mileage": 129100,
+    "power_hp": 204,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi A5 Sportback z polskiego salonu, od pierwszego właściciela i z pełną historią serwisową ASO. Oferta jest w pełni transparentna, a kupujący zyskuje możliwość odliczenia VAT oraz zwolnienie z opłaty skarbowej.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T19:50:08"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6In0VG.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d xDrive M Sport sport",
+    "price": 95800,
+    "year": 2018,
+    "mileage": 184000,
+    "power_hp": 190,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Szkoda zagraniczna (uszkodzenie przedniej szyby)"
+    ],
+    "summary": "Oferowane BMW 520d ma bogate wyposażenie M Sport, pełną historię serwisową w ASO oraz wystawiana jest na nie faktura VAT 23%. Jedynym odnotowanym incydentem jest uszkodzenie przedniej szyby za granicą, co potwierdza raport.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T19:50:08"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6In2wL.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC",
+    "price": 71000,
+    "year": 2021,
+    "mileage": 63606,
+    "power_hp": 245,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżność w mocy silnika w ogłoszeniu (197 KM vs 245 KM)",
+      "Brak numeru VIN w ogłoszeniu",
+      "Brak informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Mercedes-Benz GLC z 2021 roku oferowany jest przez osobę prywatną w atrakcyjnej cenie, jednak ogłoszenie zawiera niespójności dotyczące mocy silnika (197 KM w specyfikacji vs 245 KM w opisie). Przed zakupem warto dokładnie zweryfikować stan pojazdu, historię oraz brakujący numer VIN.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T19:50:08"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6In1Xr.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 45 TFSI S tronic",
+    "price": 79900,
+    "year": 2019,
+    "mileage": 160000,
+    "power_hp": 245,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T19:50:08"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImYY3.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 350 D 4Matic 9G-TRONIC AMG Line",
@@ -921,68 +999,5 @@
     "summary": "Audi Q5 w atrakcyjnej cenie od osoby prywatnej, jednak ze sporym przebiegiem jak na ten rocznik. Przed zakupem kluczowa będzie szczegółowa weryfikacji stanu technicznego skrzyni S tronic oraz silnika.",
     "added_at": "2026-12-21",
     "last_seen": "2026-12-21T20:40:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImYlr.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d M Sport Edition",
-    "price": 77777,
-    "year": 2019,
-    "mileage": 205000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Oferta prywatna (brak pełnej faktury VAT 23%)"
-    ],
-    "summary": "BMW Seria 5 z 2019 roku z silnikiem diesla o mocy 190 KM w wersji M Sport Edition oferuje bogate wyposażenie oraz potwierdzoną historię serwisową w ASO. Samochód jest sprowadzony z Niemiec i zarejestrowany w Polsce przez osobę prywatną.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T19:44:47"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-r-design-d5-235-km-head-up-blis-awd-CID5-ID1cwj2Y.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 79000,
-    "year": 2018,
-    "mileage": 238900,
-    "power_hp": 235,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "oferta od osoby prywatnej (umowa kupna-sprzedaży)",
-      "import ze Szwecji"
-    ],
-    "summary": "Volvo XC60 R-Design z 2018 roku jest dobrze wyposażone i na bieżąco serwisowane, w tym z wymianą rozrządu. Sprzedawane przez osobę prywatną sprowadzoną ze Szwecji.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T19:44:47"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImVNz.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d Sport Line",
-    "price": 7330,
-    "year": 2019,
-    "mileage": 140932,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Podejrzanie niska cena w stosunku do rocznika i modelu",
-      "Brak jasnej informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "BMW Seria 5 z 2019 roku z silnikiem diesla o mocy 190 KM oferuje bogate wyposażenie oraz możliwość inspekcji przed zakupem. Należy jednak zachować czujność ze względu na wyjątkowo niską cenę w ogłoszeniu.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T19:44:47"
   }
 ]
