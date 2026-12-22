@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImYYd.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D4 Momentum",
+    "price": 74500,
+    "year": 2019,
+    "mileage": 197000,
+    "power_hp": 190,
+    "score": 50,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Volvo V90 z 2019 roku z polskiego salonu, serwisowane w ASO i bezwypadkowe. Oferuje bogate wyposażenie komfortowe, w tym ogrzewane fotele, kierownicę oraz system Webasto.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T05:49:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImVdG.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
+    "price": 64900,
+    "year": 2016,
+    "mileage": 115000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o rodzaju wystawianej faktury"
+    ],
+    "summary": "Audi A6 Avant z 2016 roku z przebiegiem 115 000 km prezentuje się interesująco dzięki bogatemu wyposażeniu S-line oraz dostępnemu numerowi VIN. Warto jednak osobiście zweryfikować stan techniczny pojazdu i potwierdzić historię serwisową u sprzedawcy.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T05:49:16"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImY17.html",
     "source": "otomoto",
     "title": "Audi Q5 2.0 TDI Quattro (clean diesel) S tronic",
