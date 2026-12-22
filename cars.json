@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.superauto.pl/samochody-uzywane/osobowe/hyundai-tucson-t-gdi-4wd-dct-1-6-177km-350140",
+    "source": "Superauto",
+    "title": "Hyundai Tucson\n\nT-GDi 4WD DCT",
+    "price": 738,
+    "year": 2019,
+    "mileage": 106632,
+    "power_hp": 632,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak szczegółowego opisu technicznego pojazdu",
+      "Nierealistycznie wysoka moc 632 KM dla tego modelu"
+    ],
+    "summary": "Ogłoszenie zawiera głównie standardową informację o polityce prywatności serwisu, a nie właściwy opis pojazdu. Wymaga to bezpośredniego kontaktu ze sprzedającym w celu weryfikacji stanu technicznego i warunków finansowania.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T09:50:35"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-s-90-d5-polestar-inscription-awd-bowers-wilkins-CID5-ID1cGFCN.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 69500,
+    "year": 2017,
+    "mileage": 198000,
+    "power_hp": 235,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak informacji o pełnej fakturze VAT 23%",
+      "samochód sprowadzony z zagranicy (Holandia)"
+    ],
+    "summary": "Volvo S90 w bogatej wersji Inscription z pakietem Polestar i dobrym wyposażeniem. Oferta od osoby prywatnej, brak pełnej faktury VAT 23%.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T09:50:35"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImYYd.html",
     "source": "otomoto",
     "title": "Volvo V90 D4 Momentum",
