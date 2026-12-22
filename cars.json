@@ -1,5 +1,89 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImXxt.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d xDrive mHEV",
+    "price": 93700,
+    "year": 2022,
+    "mileage": 203987,
+    "power_hp": 190,
+    "score": 50,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg jak na rocznik 2022 (ponad 200 tys. km)"
+    ],
+    "summary": "Pojazd z pełną fakturą VAT 23% i udokumentowaną historią serwisową w ASO, bez deklarowanych szkód blacharskich. Ze względu na wysoki autostradowy przebieg w krótkim czasie, zalecana jest dokładna weryfikacja stanu podzespołów eksploatacyjnych.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T00:58:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImYb4.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Avantgarde",
+    "price": 99900,
+    "year": 2018,
+    "mileage": 179000,
+    "power_hp": 194,
+    "score": 40,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Import z Francji przez komis/autohandel",
+      "Brak sprecyzowania formy sprzedaży (prawdopodobnie faktura VAT-marża)"
+    ],
+    "summary": "Atrakcyjnie skonfigurowane coupe z deklarowaną bezwypadkowością i historią serwisową w ASO Mercedes-Benz. Przed zakupem zalecana jest weryfikacja zagranicznej historii pojazdu oraz powłoki lakierniczej.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T00:58:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImYmQ.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 400 4Matic 7G-TRONIC AMG Line",
+    "price": 73900,
+    "year": 2016,
+    "mileage": 199000,
+    "power_hp": 333,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-Marża (brak pełnego VAT 23%)",
+      "Samochód sprowadzony, jeszcze niezarejestrowany w Polsce",
+      "Brak bezpośrednio podanego numeru VIN w opisie"
+    ],
+    "summary": "Pojazd z mocnym silnikiem V6 i napędem 4Matic, deklarowany przez sprzedawcę jako bezwypadkowy z fabrycznym lakierem i historią w ASO. Auto pochodzi z importu i jest sprzedawane na fakturę VAT-marża, dlatego przed zakupem zaleca się weryfikację historii po numerze VIN.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T00:58:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImYO1.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
+    "price": 52900,
+    "year": 2017,
+    "mileage": 279000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża",
+      "Wysoki przebieg (279 000 km)"
+    ],
+    "summary": "Pojazd sprowadzony ze Szwecji z udokumentowaną wymianą rozrządu i bieżącym serwisem, deklarowany jako bezwypadkowy. Oferta atrakcyjna cenowo, jednak należy uwzględnić znaczny przebieg oraz sprzedaż na fakturę VAT marża.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T00:58:02"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImYZI.html",
     "source": "otomoto",
     "title": "Audi Q7 3.0 TDI Quattro Tiptr",
