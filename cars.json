@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImYY3.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 350 D 4Matic 9G-TRONIC AMG Line",
+    "price": 96600,
+    "year": 2017,
+    "mileage": 289000,
+    "power_hp": 258,
+    "score": 57,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (289 000 km)"
+    ],
+    "summary": "Bardzo bogato wyposażony egzemplarz z mocnym silnikiem V6 i historią serwisową w ASO. Przed zakupem należy dokładnie zweryfikować stan osprzętu, skrzyni biegów oraz zawieszenia z uwagi na wysoki przebieg.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T18:49:19"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-v-ID6ImUUo.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa V 250 BlueTEC lang 7G-TRONIC Edition 1",
+    "price": 69000,
+    "year": 2014,
+    "mileage": 532994,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Bardzo wysoki przebieg (ponad 530 tys. km)",
+      "Sprzeczność: w parametrach pierwszy właściciel, w opisie posiadany od 2021 roku"
+    ],
+    "summary": "Bogato wyposażona wersja Edition 1 z polskiego salonu, doinwestowana mechanicznie przez obecnego właściciela. Mimo autostradowej eksploatacji, przebieg przekraczający pół miliona kilometrów wymaga bardzo wnikliwej weryfikacji przed zakupem.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T18:49:19"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In2aD.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant",
+    "price": 65900,
+    "year": 2018,
+    "mileage": 12000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżność w przebiegu: w parametrach 12 000 km, a w opisie 120 000 km",
+      "Sprzedaż na fakturę VAT-marża",
+      "Samochód sprowadzony z Danii"
+    ],
+    "summary": "Pojazd z deklarowaną bezwypadkowością i serwisem ASO, jednak w ogłoszeniu występuje rażący błąd w przebiegu (12 tys. km w nagłówku vs 120 tys. km w opisie). Sprzedaż realizowana jest przez komis na fakturę VAT-marża.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T18:49:19"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6In1wS.html",
     "source": "otomoto",
     "title": "Audi Q7 50 TDI Quattro Tiptr",
@@ -921,103 +984,5 @@
     "summary": "BMW Seria 5 z 2019 roku z silnikiem diesla o mocy 190 KM oferuje bogate wyposażenie oraz możliwość inspekcji przed zakupem. Należy jednak zachować czujność ze względu na wyjątkowo niską cenę w ogłoszeniu.",
     "added_at": "2026-12-21",
     "last_seen": "2026-12-21T19:44:47"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImUc8.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
-    "price": 84900,
-    "year": 2017,
-    "mileage": 219000,
-    "power_hp": 194,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT Marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Mercedes E 220d z polskiego salonu i bogatym wyposażeniem (pakiet AMG, Burmester, 4MATIC) w rozsądnej cenie. Sprzedaż na fakturę VAT marża oznacza jednak brak możliwości odliczenia pełnego podatku VAT.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T18:46:28"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6ImXkO.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz CLA 250 4Matic 7G-DCT Sport",
-    "price": 54900,
-    "year": 2020,
-    "mileage": 58735,
-    "power_hp": 211,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Kraj pochodzenia Stany Zjednoczone (potencjalny import z USA)",
-      "Brak widocznej informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Mercedes CLA 250 z 2020 roku oferuje bardzo bogate wyposażenie (pakiet AMG, nagłośnienie Burmester, dach panoramiczny) oraz niski przebieg. Należy jednak dokładnie zweryfikować przeszłość pojazdu ze względu na amerykańskie pochodzenie.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T18:46:28"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImVNs.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d xDrive",
-    "price": 6550,
-    "year": 2018,
-    "mileage": 161635,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Podejrzanie niska cena w stosunku do rocznika i modelu",
-      "Brak jawnego numeru VIN w treści ogłoszenia"
-    ],
-    "summary": "BMW Seria 5 520d xDrive z 2018 roku z przebiegiem 161 635 km oferowane jest przez komisant. Niska cena w tytule ogłoszenia może budzić wątpliwości i wymaga dokładnego zweryfikowania stanu technicznego oraz historii pojazdu.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T18:46:28"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v90-cross-country-d5-awd-salon-polska-i-wlasciciel-aso-silnik-po-wymianie-168-tys-km-CID5-ID1dO1Ev.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 10300,
-    "year": 2019,
-    "mileage": 287000,
-    "power_hp": 235,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T18:46:28"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-s90-long-maly-przebieg-CID5-ID1dJ69a.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 82500,
-    "year": 2018,
-    "mileage": 93000,
-    "power_hp": 254,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T18:46:28"
   }
 ]
