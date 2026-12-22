@@ -1,5 +1,46 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImYzg.html",
+    "source": "otomoto",
+    "title": "Audi Q7 3.0 TDI Quattro Tiptr",
+    "price": 80000,
+    "year": 2016,
+    "mileage": 233000,
+    "power_hp": 272,
+    "score": 38,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi Q7 z polskiego salonu, bezwypadkowe i serwisowane w ASO, co jest dużym atutem. Cena 80 000 zł przy tym przebiegu i wyposażeniu wydaje się atrakcyjna, jednak przed zakupem warto zweryfikować stan techniczny pojazdu.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T02:01:27"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImXVI.html",
+    "source": "otomoto",
+    "title": "Volvo V90 T5 Momentum",
+    "price": 69999,
+    "year": 2017,
+    "mileage": 220000,
+    "power_hp": 254,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o pełnej fakturze VAT 23%",
+      "Konieczność potwierdzania lokalizacji pojazdu telefonicznie przed przyjazdem"
+    ],
+    "summary": "Volvo V90 z 2017 roku oferowane jest z przebiegiem 220 000 km oraz 15-miesięczną gwarancją techniczną w cenie. Sprzedający deklaruje bezwypadkowość pojazdu i udostępnia numer VIN do weryfikacji.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T02:01:27"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImXxt.html",
     "source": "otomoto",
     "title": "BMW Seria 5 520d xDrive mHEV",
@@ -1049,130 +1090,5 @@
     "summary": "",
     "added_at": "2026-12-21",
     "last_seen": "2026-12-21T02:53:19"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImUwG.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra",
-    "price": 6090,
-    "year": 2017,
-    "mileage": 196700,
-    "power_hp": 190,
-    "score": 40,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-Marża zamiast pełnego VAT 23%",
-      "Brak widocznego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A6 Avant z 2017 roku prezentuje się jako zadbany egzemplarz z pełną historią serwisową ASO w Niemczech i bogatym wyposażeniem. Oferta zawiera gwarancję oraz zarejestrowane w Polsce auto, jednak sprzedaż odbywa się na podstawie faktury VAT-Marża.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T01:20:50"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImUDQ.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 40 TDI S tronic S line",
-    "price": 8590,
-    "year": 2021,
-    "mileage": 199000,
-    "power_hp": 204,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-Marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Audi A6 Avant z bogatym wyposażeniem S line i udokumentowaną historią serwisową w ASO. Oferta na fakturę VAT-marża z 12-miesięczną gwarancją w cenie.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T01:20:50"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cls-ID6ImUBq.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz CLS 350 (BlueTEC) d 9G-TRONIC",
-    "price": 4980,
-    "year": 2014,
-    "mileage": 338000,
-    "power_hp": 258,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Wysoki przebieg (338 000 km)"
-    ],
-    "summary": "Mercedes CLS Shooting Brake z 2014 roku sprowadzony z Niemiec jest oferowany w stanie bezwypadkowym z bogatym wyposażeniem. Atrakcyjna cena wynika z wyższego przebiegu i sprzedaży na podstawie faktury VAT-Marża.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T01:20:50"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6ImUb5.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa C 220 d 9G-TRONIC Avantgarde",
-    "price": 79900,
-    "year": 2019,
-    "mileage": 183000,
-    "power_hp": 194,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego pełnego numeru VIN w ogłoszeniu",
-      "Sprzedaż prywatna - brak możliwości odliczenia VAT"
-    ],
-    "summary": "Mercedes klasy C w bogatej wersji wyposażenia z polskiego rynku i od osoby prywatnej. Auto prezentuje się dobrze, choć przed zakupem warto zweryfikować jego historię i stan techniczny.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T01:20:50"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImUsu.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
-    "price": 99700,
-    "year": 2018,
-    "mileage": 116000,
-    "power_hp": 195,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Brak informacji o wystawianiu faktury VAT 23%"
-    ],
-    "summary": "Mercedes E 220d z 2018 roku w bogatej wersji Exclusive Manufaktur i z pełną historią serwisową w ASO. Auto sprowadzone z Belgii, bezwypadkowe i po dużym serwisie.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T01:20:50"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImUqm.html",
-    "source": "otomoto",
-    "title": "Volvo V90 D4 Momentum",
-    "price": 46000,
-    "year": 2018,
-    "mileage": 250000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnego numeru VIN w ogłoszeniu",
-      "Umowa kupna-sprzedaży (brak faktury VAT 23%)"
-    ],
-    "summary": "Volvo V90 z 2018 roku z silnikiem 2.0 D4 o mocy 190 KM z manualną skrzynią biegów i bogatym wyposażeniem. Auto ma udokumentowany przebieg 250 000 km i jest bezwypadkowe, a manualna skrzynia eliminuje ryzyko drogich awarii automatu.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T01:20:50"
   }
 ]
