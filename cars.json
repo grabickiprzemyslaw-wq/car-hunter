@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc90-d5-awd-r-design-235-km-7-miejsc-panorama-hud-kamera-360-harman-kardon-CID5-ID1dOLyY.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 98500,
+    "year": 2017,
+    "mileage": 252354,
+    "power_hp": 235,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Sprzedaż na umowę kupna-sprzedaży (brak FV 23%)",
+      "Wysoki przebieg (ponad 250 tys. km)"
+    ],
+    "summary": "Dobrze wyposażony egzemplarz w wersji R-Design od prywatnego właściciela użytkującego auto od 3 lat. Ze względu na przebieg przekraczający 250 tys. km konieczna jest weryfikacja stanu technicznego silnika D5 oraz napędu AWD.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T11:42:43"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImZcx.html",
     "source": "otomoto",
     "title": "BMW Seria 5 530d xDrive Luxury Line",
@@ -933,88 +954,5 @@
     "summary": "Audi A4 Avant z 2017 roku oferowane jest przez profesjonalnego komitenta z możliwością sprawdzenia pojazdu przed zakupem. Stan bezwypadkowy deklarowany w ogłoszeniu warto jednak zweryfikować za pomocą niezależnego raportu historii pojazdu i oględzin na miejscu.",
     "added_at": "2026-12-21",
     "last_seen": "2026-12-21T14:56:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-clk-ID6ImWIr.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz CLK 320",
-    "price": 25900,
-    "year": 0,
-    "mileage": 91300,
-    "power_hp": 217,
-    "score": 40,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niski przebieg (91 300 km) jak na samochód z 1999 roku",
-      "Błędny rocznik (0) w parametrach głównych ogłoszenia"
-    ],
-    "summary": "Klasyczne coupé z mocnym silnikiem V6, deklarowane jako bezwypadkowe i serwisowane w ASO. Przed zakupem kluczowa jest dokładna weryfikacja autentyczności bardzo niskiego przebiegu oraz stanu podwozia pod kątem korozji.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T11:46:24"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImW1U.html",
-    "source": "otomoto",
-    "title": "Audi Q5 3.0 TDI Quattro S tronic",
-    "price": 56900,
-    "year": 2016,
-    "mileage": 280000,
-    "power_hp": 258,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wysoki przebieg (280 000 km)",
-      "Świeżo sprowadzony z Niemiec sprzedawany przez osobę prywatną",
-      "Jeden element powtórnie lakierowany"
-    ],
-    "summary": "Dobrze wyposażone Audi Q5 z mocnym dieslem 3.0 TDI i historią serwisową w ASO, lecz z dość dużym przebiegiem. Przed zakupem należy dokładnie sprawdzić stan skrzyni S tronic, rozrządu oraz kwestie formalno-skarbowe importu.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T11:46:24"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-momentum-7-osobowa-CID5-ID1dNSXz.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 78000,
-    "year": 2016,
-    "mileage": 221500,
-    "power_hp": 320,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "import z Kanady (wymaga weryfikacji historii Carfax)",
-      "brak numeru VIN w ogłoszeniu",
-      "sprzedaż prywatna na umowę K-S"
-    ],
-    "summary": "Volvo XC90 z mocnym silnikiem T6 sprowadzone niedawno z Kanady, deklarowane jako bezwypadkowe. Przed zakupem kluczowa jest weryfikacja historii po numerze VIN pod kątem rzeczywistego stanu pojazdu przy imporcie.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T10:54:30"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImWP4.html",
-    "source": "otomoto",
-    "title": "Audi Q7 3.0 TFSI Quattro Tiptronic",
-    "price": 78000,
-    "year": 2019,
-    "mileage": 170699,
-    "power_hp": 333,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T10:54:30"
   }
 ]
