@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6In1wS.html",
+    "source": "otomoto",
+    "title": "Audi Q7 50 TDI Quattro Tiptr",
+    "price": 87900,
+    "year": 2015,
+    "mileage": 199000,
+    "power_hp": 286,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak numeru VIN w ogłoszeniu",
+      "sprzedaż przez osobę prywatną bez podanej formy faktury"
+    ],
+    "summary": "Audi Q7 z polskiego salonu, bezwypadkowe i z pełną historią serwisową w ASO, co jest dużym plusem. Atrakcyjna specyfikacja z bogatym wyposażeniem, jednak przed zakupem warto zweryfikować brakujący numer VIN oraz stan techniczny u niezależnego specjalisty.",
+    "added_at": "2026-12-22",
+    "last_seen": "2026-12-22T17:44:05"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6In0wl.html",
     "source": "otomoto",
     "title": "Audi Q5 2.0 TDI Quattro S tronic",
@@ -998,66 +1019,5 @@
     "summary": "",
     "added_at": "2026-12-21",
     "last_seen": "2026-12-21T18:46:28"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc40-2-0-benzyna-awd-4x4-2019-garazowane-pieknie-utrzymane-CID5-ID1cueeB.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 84000,
-    "year": 2019,
-    "mileage": 112147,
-    "power_hp": 246,
-    "score": 32,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "brak pełnej faktury VAT 23%"
-    ],
-    "summary": "Volvo XC40 z polskiego salonu, dobrze utrzymane i garażowane. Sprzedaż przez osobę prywatną na umowę.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T17:42:00"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6ImXSB.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
-    "price": 48000,
-    "year": 2016,
-    "mileage": 265188,
-    "power_hp": 190,
-    "score": 30,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "brak numeru VIN w ogłoszeniu",
-      "bardzo niska cena w stosunku do rynkowej wartości modelu"
-    ],
-    "summary": "Audi A6 Avant z 2016 roku oferowane jest w bardzo atrakcyjnej cenie, co w połączeniu z bogatym wyposażeniem S-line i fakturą VAT wymaga dokładnej weryfikacji stanu technicznego oraz historii pojazdu. Zaleca się sprawdzenie auta na stacji kontroli pojazdów przed zakupem.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T17:42:00"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6ImXAp.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLE 250 d 4-Matic",
-    "price": 99900,
-    "year": 2016,
-    "mileage": 165233,
-    "power_hp": 204,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnej faktury VAT 23%"
-    ],
-    "summary": "Mercedes-Benz GLE 250 d pochodzi z polskiego salonu i ma udokumentowaną historię oraz bogate wyposażenie. Oferta dostępna jest jednak na fakturę VAT marża, co może być istotne dla klientów szukających pełnego odliczenia podatku.",
-    "added_at": "2026-12-21",
-    "last_seen": "2026-12-21T17:42:00"
   }
 ]
