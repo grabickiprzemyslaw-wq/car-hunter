@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6In6T6.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
+    "price": 69900,
+    "year": 2016,
+    "mileage": 207950,
+    "power_hp": 272,
+    "score": 48,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi A6 Avant z polskiego salonu, bogatą historią serwisową oraz jasnym statusem prawnym. Oferta wyróżnia się krajowym pochodzeniem i regularnym serwisowaniem, co czyni ją wartą uwagi w tej cenie.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T16:48:53"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6In0vx.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA",
+    "price": 100000,
+    "year": 2023,
+    "mileage": 40000,
+    "power_hp": 224,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Oferta dotyczy cesji leasingu z dodatkową opłatą za cesję",
+      "Brak wyraźnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Używany Mercedes-Benz CLA z 2023 roku z polskiego salonu, oferowany w formie cesji leasingu. Pojazd ma udokumentowany przebieg 40 000 km i jest bezwypadkowy.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T16:48:53"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6In6BO.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI ultra S tronic",
+    "price": 57900,
+    "year": 2015,
+    "mileage": 320000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak numeru VIN w ogłoszeniu",
+      "Sprzedaż przez osobę prywatną (brak faktury VAT 23%)"
+    ],
+    "summary": "Audi A6 z 2015 roku ma spory przebieg 320 tys. km, ale jest dobrze wyposażone i na bieżąco serwisowane. Oferta od osoby prywatnej w rozsądnej cenie, jednak przed zakupem warto dokładnie zweryfikować stan techniczny i historię pojazdu.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T16:48:53"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6In7oA.html",
     "source": "otomoto",
     "title": "Audi Q3",
@@ -657,108 +717,5 @@
     "summary": "Audi Q7 z polskiego salonu, bezwypadkowe i z pełną historią serwisową w ASO, co jest dużym plusem. Atrakcyjna specyfikacja z bogatym wyposażeniem, jednak przed zakupem warto zweryfikować brakujący numer VIN oraz stan techniczny u niezależnego specjalisty.",
     "added_at": "2026-12-22",
     "last_seen": "2026-12-22T17:44:05"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6In0wl.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TDI Quattro S tronic",
-    "price": 98400,
-    "year": 2017,
-    "mileage": 134144,
-    "power_hp": 190,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Audi Q5 z polskiego salonu, od pierwszego właściciela, z pełną historią serwisową w ASO i fakturą VAT. Bogate wyposażenie oraz pewna historia czynią tę ofertę bardzo atrakcyjną na rynku wtórnym.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T16:48:57"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a7-ID6In1Nz.html",
-    "source": "otomoto",
-    "title": "Audi A7 Sportback 3.0 TDI Quattro S tronic",
-    "price": 9770,
-    "year": 2016,
-    "mileage": 222994,
-    "power_hp": 272,
-    "score": 28,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury 23%",
-      "Cena dedykowana wyłącznie z finansowaniem dealera"
-    ],
-    "summary": "Audi A7 z 2016 roku oferuje bogate wyposażenie i krajowe pochodzenie, jednak atrakcyjna cena wiąże się z koniecznością zakupu z wykorzystaniem finansowania oferowanego przez sprzedawcę. Pojazd sprzedawany jest na podstawie faktury VAT marża.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T16:48:57"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6In1n6.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa A 250 e 8G-DCT AMG Line",
-    "price": 99900,
-    "year": 2020,
-    "mileage": 69900,
-    "power_hp": 218,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak jawnie podanego numeru VIN w treści ogłoszenia"
-    ],
-    "summary": "Mercedes Klasa A 250e z polskiego salonu, bezwypadkowy i z bogatym wyposażeniem (AMG Line, Burmester). Oferta wydaje się interesująca, jednak sprzedaż odbywa się na zasadzie VAT marża.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T16:48:57"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v60-190km-lampy-led-okazja-super-stan-CID5-ID1bH3IB.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 57500,
-    "year": 2018,
-    "mileage": 290000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Wysoki przebieg (290 000 km)",
-      "Brak informacji o pełnej historii ASO"
-    ],
-    "summary": "Volvo V60 z 2018 roku z mocnym silnikiem diesla i bogatym wyposażeniem, sprzedawane przez osobę prywatną na umowę kupna-sprzedaży. Duży przebieg (290 tys. km) jest rekompensowany przez dwa komplety kół i użytkowanie na trasach, jednak auto wymaga dokładnego sprawdzenia stanu technicznego.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T16:48:57"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60xenonautomat180-tysliftingbogate-wyposazenieledy-CID5-ID1dCm2m.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 49900,
-    "year": 2015,
-    "mileage": 180000,
-    "power_hp": 190,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "import z Belgii",
-      "brak numeru VIN w ogłoszeniu",
-      "brak informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Volvo XC60 po liftingu z 2015 roku oferuje bogate wyposażenie, w tym wirtualny licznik i reflektory xenonowe. Auto sprowadzono z Belgii, dlatego przed zakupem warto dokładnie zweryfikować jego historię i stan technicznymi.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T16:48:57"
   }
 ]
