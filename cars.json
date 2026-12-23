@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6In7oA.html",
+    "source": "otomoto",
+    "title": "Audi Q3",
+    "price": 55700,
+    "year": 2018,
+    "mileage": 128000,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi Q3 z 2018 roku oferuje bogate wyposażenie oraz deklarowany bezwypadkowy stan z serwisowaniem w ASO. Oferta jest jednak sprzedawana w formule VAT marża i wymaga weryfikacji numeru VIN oraz stanu technicznego przez niezależnego specjalistę.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T15:48:28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-s3-ID6In5Xo.html",
+    "source": "otomoto",
+    "title": "Audi S3",
+    "price": 84999,
+    "year": 2020,
+    "mileage": 205000,
+    "power_hp": 310,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T15:48:28"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-sprinter-ID6In6HZ.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Sprinter 907.255",
