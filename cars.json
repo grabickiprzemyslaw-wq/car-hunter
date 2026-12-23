@@ -1,5 +1,104 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In2AP.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI ultra S tronic sport",
+    "price": 54900,
+    "year": 2017,
+    "mileage": 197818,
+    "power_hp": 190,
+    "score": 40,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Pojazd świeżo sprowadzony i niezarejestrowany w kraju",
+      "Brak faktury VAT 23%"
+    ],
+    "summary": "Dobrze wyposażony i regularnie serwisowany w ASO egzemplarz z oryginalnym lakierem. Przed zakupem warto zweryfikować status opłat celno-skarbowych oraz faktyczną formę umowy sprzedaży.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T18:49:22"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6In6HJ.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI S tronic S line",
+    "price": 99900,
+    "year": 2019,
+    "mileage": 175000,
+    "power_hp": 204,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Atrakcyjnie wycenione Audi A6 C8 w pełnym pakiecie S line z bogatym wyposażeniem, oferowane przez prywatnego właściciela od 4 lat. Pojazd zarejestrowany w Polsce i serwisowany w ASO, warty dokładnej weryfikacji historii serwisowej przed zakupem.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T18:49:22"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImCaX.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d Sport",
+    "price": 69900,
+    "year": 2018,
+    "mileage": 287816,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Wysoki przebieg (ponad 287 tys. km)",
+      "Brak faktury VAT 23% (sprzedaż od osoby prywatnej)"
+    ],
+    "summary": "Pojazd z podstawowym wyposażeniem i dynamicznym, ekonomicznym silnikiem diesla, deklarowany jako bezwypadkowy. Z uwagi na bardzo wysoki przebieg konieczna jest wnikliwa weryfikacja stanu osprzętu, łańcucha rozrządu oraz skrzyni biegów.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T18:49:22"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6In7aL.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 250 7G-TRONIC Avantgarde",
+    "price": 7890,
+    "year": 2018,
+    "mileage": 120377,
+    "power_hp": 211,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Cena w tytule (7890 zł) to minimalna wpłata własna, realna cena to 78 900 zł",
+      "Brak deklaracji o wystawieniu pełnej faktury VAT 23%"
+    ],
+    "summary": "Pojazd pochodzi z importu z Niemiec i jest sprzedawany przez Autohero z roczną gwarancją oraz deklaracją bezwypadkowości. Przed zakupem warto zweryfikować faktyczną historię serwisową oraz zwrócić uwagę na rzeczywistą cenę zakupu (78 900 zł).",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T18:49:22"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6In7dN.html",
+    "source": "otomoto",
+    "title": "Audi Q7 3.0 TDI ultra Quattro Tiptr",
+    "price": 91500,
+    "year": 2017,
+    "mileage": 206000,
+    "power_hp": 218,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T18:49:22"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6In6T6.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
@@ -633,68 +732,5 @@
     "summary": "",
     "added_at": "2026-12-22",
     "last_seen": "2026-12-22T19:50:08"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6ImYY3.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 350 D 4Matic 9G-TRONIC AMG Line",
-    "price": 96600,
-    "year": 2017,
-    "mileage": 289000,
-    "power_hp": 258,
-    "score": 57,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wysoki przebieg (289 000 km)"
-    ],
-    "summary": "Bardzo bogato wyposażony egzemplarz z mocnym silnikiem V6 i historią serwisową w ASO. Przed zakupem należy dokładnie zweryfikować stan osprzętu, skrzyni biegów oraz zawieszenia z uwagi na wysoki przebieg.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T18:49:19"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-v-ID6ImUUo.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa V 250 BlueTEC lang 7G-TRONIC Edition 1",
-    "price": 69000,
-    "year": 2014,
-    "mileage": 532994,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Bardzo wysoki przebieg (ponad 530 tys. km)",
-      "Sprzeczność: w parametrach pierwszy właściciel, w opisie posiadany od 2021 roku"
-    ],
-    "summary": "Bogato wyposażona wersja Edition 1 z polskiego salonu, doinwestowana mechanicznie przez obecnego właściciela. Mimo autostradowej eksploatacji, przebieg przekraczający pół miliona kilometrów wymaga bardzo wnikliwej weryfikacji przed zakupem.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T18:49:19"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In2aD.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant",
-    "price": 65900,
-    "year": 2018,
-    "mileage": 12000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Rozbieżność w przebiegu: w parametrach 12 000 km, a w opisie 120 000 km",
-      "Sprzedaż na fakturę VAT-marża",
-      "Samochód sprowadzony z Danii"
-    ],
-    "summary": "Pojazd z deklarowaną bezwypadkowością i serwisem ASO, jednak w ogłoszeniu występuje rażący błąd w przebiegu (12 tys. km w nagłówku vs 120 tys. km w opisie). Sprzedaż realizowana jest przez komis na fakturę VAT-marża.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T18:49:19"
   }
 ]
