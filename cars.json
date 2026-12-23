@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-sprinter-ID6In6HZ.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Sprinter 907.255",
+    "price": 63000,
+    "year": 2017,
+    "mileage": 232322,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Sprzedaż przez osobę prywatną (brak pełnej faktury VAT 23%)"
+    ],
+    "summary": "Mercedes-Benz Sprinter z 2017 roku jest zarejestrowany jako pojazd kempingowy/specjalny i wyposażony w mocny silnik 190 KM oraz automatyczną skrzynię biegów. Oferta stanowi ciekawą, gotową bazę pod dalsze modyfikacje dla miłośników caravaningu.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T14:53:36"
+  },
+  {
+    "url": "https://www.superauto.pl/samochody-uzywane/osobowe/nissan?financing=rent",
+    "source": "Superauto",
+    "title": "Używane samochody osobowe Nissan w wynajmie długoterminowym - 1 oferta",
+    "price": 738,
+    "year": 0,
+    "mileage": 190,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak szczegółowych danych technicznych i listy wyposażenia w treści ogłoszenia",
+      "Tekst ogłoszenia zdominowany przez politykę prywatności i pliki cookies"
+    ],
+    "summary": "Ogłoszenie zawiera bardzo mało informacji o samym pojeździe, skupiając się głównie na kwestiach finansowania i regulaminu serwisu. Przed podjęciem decyzji o wynajmie warto skontaktować się ze sprzedającym w celu uzyskania dokładnej specyfikacji.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T14:53:36"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6In5wK.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C AMG 43 4Matic 9G-TRONIC",
+    "price": 89900,
+    "year": 2017,
+    "mileage": 229967,
+    "power_hp": 367,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T14:53:36"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6In6mr.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C 250 (BlueTEC) d 4Matic 7G-TRONIC AMG Line",
@@ -661,65 +721,5 @@
     "summary": "Volvo XC60 po liftingu z 2015 roku oferuje bogate wyposażenie, w tym wirtualny licznik i reflektory xenonowe. Auto sprowadzono z Belgii, dlatego przed zakupem warto dokładnie zweryfikować jego historię i stan technicznymi.",
     "added_at": "2026-12-22",
     "last_seen": "2026-12-22T16:48:57"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6In15N.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 530e xDrive M Sport sport",
-    "price": 9990,
-    "year": 2021,
-    "mileage": 129000,
-    "power_hp": 292,
-    "score": 53,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena w tytule (9990 zł) względem opisu (122 900 zł)",
-      "Brak jawnego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Oferta dotyczy BMW 530e xDrive M Sport z 2021 roku z pełną fakturą VAT 23%. Przed zakupem warto dokładnie zweryfikować stan techniczny oraz poprosić sprzedawcę o numer VIN.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T14:54:01"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In0AL.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TFSI mHEV Quattro Advanced S tronic",
-    "price": 96900,
-    "year": 2022,
-    "mileage": 110632,
-    "power_hp": 204,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Audi A4 Avant z polskiego salonu, od pierwszego właściciela i z pełną historią ASO. Oferta jest bardzo dobrze udokumentowana, a sprzedawca wystawia pełną fakturę VAT 23%.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T14:00:09"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a8-ID6In11p.html",
-    "source": "otomoto",
-    "title": "Audi A8 3.0 TDI DPF clean quattro tiptronic",
-    "price": 93800,
-    "year": 2015,
-    "mileage": 236775,
-    "power_hp": 258,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak jawnego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A8 z 2015 roku oferuje bardzo bogate wyposażenie oraz udokumentowany serwis w ASO przy zachowaniu statusu auta bezwypadkowego. Należy jednak pamiętać o zagranicznym pochodzeniu pojazdu (Niemcy) oraz sprzedaży na podstawie faktury VAT marża.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T14:00:09"
   }
 ]
