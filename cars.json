@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In3Ix.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 300 d 9G-TRONIC AMG Line",
+    "price": 79900,
+    "year": 2020,
+    "mileage": 213500,
+    "power_hp": 245,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (213 500 km)",
+      "Import z Danii"
+    ],
+    "summary": "Mercedes E 300d z 2020 roku oferuje bogate wyposażenie z pakietem AMG Line oraz deklarowany bezwypadkowy stan i serwisowanie. Wysoki przebieg oraz duński rodowód wymagają jednak dokładnej weryfikacji historii pojazdu przed zakupem.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T02:00:02"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6In2Pp.html",
     "source": "otomoto",
     "title": "Mercedes-Benz GLC 400 d 4-Matic",
