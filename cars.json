@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-slk-ID6In8cD.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz SLK",
+    "price": 27900,
+    "year": 0,
+    "mileage": 105000,
+    "power_hp": 193,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wyjątkowo niski przebieg jak na niemal 30-letnie auto",
+      "Auto sprowadzone z Niemiec, przygotowane do rejestracji"
+    ],
+    "summary": "Atrakcyjnie prezentujący się roadster ze sztywnym dachem i deklarowanym serwisem w ASO, sprzedawany na fakturę VAT marża. Przed zakupem kluczowa jest dokładna weryfikacja autentyczności przebiegu oraz sprawności mechanizmu składania dachu.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T23:38:13"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In83C.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4-Matic AMG",
+    "price": 9990,
+    "year": 2018,
+    "mileage": 131094,
+    "power_hp": 195,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżność ceny w tytule (9 990 zł) i opisie (99 900 zł)",
+      "Cena wyższa o 2% przy zakupie za gotówkę lub z zewnętrznym finansowaniem"
+    ],
+    "summary": "Pojazd z polskiego salonu, oferowany przez autoryzowanego dealera Mercedes-Benz z bogatym wyposażeniem (m.in. Burmester, kamery 360°, Multibeam LED). Warto zweryfikować ostateczną cenę zakupu oraz formę faktury ze względu na dopłatę przy płatności gotówką.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T23:38:13"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6In5pL.html",
     "source": "otomoto",
     "title": "Audi Q7 3.0 TDI Quattro Tiptr",
@@ -923,44 +965,5 @@
     "summary": "Audi A4 Avant z rocznika 2021 prezentuje bogate wyposażenie oraz pewną historię z Niemiec. Warto jednak zweryfikować stan techniczny pojazdu na miejscu przed zakupem ze względu na specyfikę oferty komisowej.",
     "added_at": "2026-12-23",
     "last_seen": "2026-12-23T00:58:25"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90ii-inscription-d4-bogata-wersja-CID5-ID1ddxrR.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 80000,
-    "year": 2017,
-    "mileage": 263000,
-    "power_hp": 240,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Samochód sprowadzony z Niemiec",
-      "Podniesiona moc silnika (chip tuning)"
-    ],
-    "summary": "Volvo XC90 w bogatej wersji wyposażenia Inscription z polskiego serwisu i od prywatnego właściciela. Atrakcyjna konfiguracja z nagłośnieniem Bowers & Wilkins oraz dachem panoramicznym, choć warto zweryfikować modyfikację mocy silnika.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T23:36:05"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In2Ea.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4-Matic 9G-TRONIC",
-    "price": 84900,
-    "year": 2018,
-    "mileage": 213065,
-    "power_hp": 195,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T23:36:05"
   }
 ]
