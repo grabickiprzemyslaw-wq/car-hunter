@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6In6mr.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 250 (BlueTEC) d 4Matic 7G-TRONIC AMG Line",
+    "price": 63900,
+    "year": 2016,
+    "mileage": 189000,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Pojazd świeżo sprowadzony ze Szwajcarii, jeszcze niezarejestrowany w Polsce",
+      "Sprzedaż prywatna bez faktury VAT 23%"
+    ],
+    "summary": "Bogato wyposażona wersja AMG Line z napędem 4Matic i deklarowaną historią serwisową w ASO. Przed zakupem warto sprawdzić powód szybkiej odsprzedaży auta świeżo po sprowadzeniu oraz zweryfikować historię szkód.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T13:59:06"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6In5Uc.html",
     "source": "otomoto",
     "title": "Audi A4 Allroad 2.0 TDI Quattro S tronic",
