@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-sq5-ID6In5B1.html",
+    "source": "otomoto",
+    "title": "Audi SQ5 3.0 TFSI Quattro Tiptronic",
+    "price": 95000,
+    "year": 2017,
+    "mileage": 168000,
+    "power_hp": 354,
+    "score": 80,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi SQ5 pochodzi z polskiego salonu, jest bezwypadkowe i serwisowane w ASO, co czyni tę ofertę bardzo atrakcyjną. Sprzedający wystawia pełną fakturę VAT 23%, a samochód nie posiada ukrytych wad w opisie.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T10:48:36"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In3jp.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TDI mHEV Advanced S tronic",
@@ -707,85 +725,5 @@
     "summary": "Dobrze wyposażony egzemplarz w wersji R-Design od prywatnego właściciela użytkującego auto od 3 lat. Ze względu na przebieg przekraczający 250 tys. km konieczna jest weryfikacja stanu technicznego silnika D5 oraz napędu AWD.",
     "added_at": "2026-12-22",
     "last_seen": "2026-12-22T11:42:43"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImZcx.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 530d xDrive Luxury Line",
-    "price": 78000,
-    "year": 2016,
-    "mileage": 247147,
-    "power_hp": 258,
-    "score": 42,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "BMW Seria 5 530d xDrive z bogatym wyposażeniem i przejrzystą historią serwisową. Samochód sprowadzony z Niemiec, regularnie serwisowany, z wymienionym rozrządem i turbosprężarką.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T10:47:35"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6HNm5V.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLE 250 d 4-Matic",
-    "price": 83000,
-    "year": 2018,
-    "mileage": 188000,
-    "power_hp": 204,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o rodzaju wystawianego dokumentu sprzedaży (brak wzmianki o FV 23% lub FV-marża)"
-    ],
-    "summary": "Mercedes GLE 250 d z polskiego salonu z bogatym wyposażeniem i potwierdzonym przebiegiem. Oferta wygląda wiarygodnie, jednak przed zakupem warto zweryfikować stan techniczny oraz dopytać o szczegóły transakcji.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T10:47:35"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6In0qe.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz CLA 250 7G-DCT AMG Line",
-    "price": 59900,
-    "year": 2016,
-    "mileage": 162202,
-    "power_hp": 211,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnej faktury 23%",
-      "Pojazd sprowadzony z Niemiec (brak polskiego salonu)"
-    ],
-    "summary": "Mercedes CLA 250 z pakietem AMG Line oferuje bogate wyposażenie oraz mocny silnik benzynowy o mocy 211 KM. Oferta pochodzi od autoryzowanego dealera, jednak pojazd sprzedawany jest na podstawie faktury VAT marża.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T10:47:35"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc60-2016-d4-2-0-diesel-CID5-ID1dj3FQ.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 54000,
-    "year": 2016,
-    "mileage": 195000,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Import z Niemiec",
-      "Brak jasnych informacji o pełnej historii ASO w Polsce"
-    ],
-    "summary": "Volvo XC60 z 2016 roku z silnikiem 2.0 D4 o mocy 190 KM i bogatym wyposażeniem. Auto sprowadzone z Niemiec, oferowane przez osobę prywatną z dodatkowym zestawem kół letnich.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T10:47:35"
   }
 ]
