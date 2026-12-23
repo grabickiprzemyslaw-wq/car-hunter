@@ -696,26 +696,5 @@
     "summary": "Pojazd z deklarowaną bezwypadkowością i serwisem ASO, jednak w ogłoszeniu występuje rażący błąd w przebiegu (12 tys. km w nagłówku vs 120 tys. km w opisie). Sprzedaż realizowana jest przez komis na fakturę VAT-marża.",
     "added_at": "2026-12-22",
     "last_seen": "2026-12-22T18:49:19"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6In1wS.html",
-    "source": "otomoto",
-    "title": "Audi Q7 50 TDI Quattro Tiptr",
-    "price": 87900,
-    "year": 2015,
-    "mileage": 199000,
-    "power_hp": 286,
-    "score": 28,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "brak numeru VIN w ogłoszeniu",
-      "sprzedaż przez osobę prywatną bez podanej formy faktury"
-    ],
-    "summary": "Audi Q7 z polskiego salonu, bezwypadkowe i z pełną historią serwisową w ASO, co jest dużym plusem. Atrakcyjna specyfikacja z bogatym wyposażeniem, jednak przed zakupem warto zweryfikować brakujący numer VIN oraz stan techniczny u niezależnego specjalisty.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T17:44:05"
   }
 ]
