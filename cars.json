@@ -1,5 +1,43 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6In5Uc.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad 2.0 TDI Quattro S tronic",
+    "price": 7890,
+    "year": 2018,
+    "mileage": 202700,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Audi A4 Allroad z 2018 roku z bogatym wyposażeniem, oferowane przez autoryzowanego dealera z możliwością finansowania. Pojazd jest bezwypadkowy i zarejestrowany w kraju, choć sprzedawany jest na fakturę VAT marża.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T12:55:14"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In6o5.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E",
+    "price": 99000,
+    "year": 2018,
+    "mileage": 141000,
+    "power_hp": 258,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T12:55:14"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImZvH.html",
     "source": "otomoto",
     "title": "BMW Seria 5 520d",
@@ -662,68 +700,5 @@
     "summary": "Audi A8 z 2015 roku oferuje bardzo bogate wyposażenie oraz udokumentowany serwis w ASO przy zachowaniu statusu auta bezwypadkowego. Należy jednak pamiętać o zagranicznym pochodzeniu pojazdu (Niemcy) oraz sprzedaży na podstawie faktury VAT marża.",
     "added_at": "2026-12-22",
     "last_seen": "2026-12-22T14:00:09"
-  },
-  {
-    "url": "https://www.superauto.pl/samochody-uzywane/osobowe/toyota-rav4-hybrid-selection-4x4-2-5-222km-350195",
-    "source": "Superauto",
-    "title": "Toyota RAV4\n\nHybrid Selection 4x4",
-    "price": 738,
-    "year": 2019,
-    "mileage": 105849,
-    "power_hp": 849,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak konkretnych informacji o historii pojazdu",
-      "Opis zdominowany przez politykę prywatności i pliki cookies"
-    ],
-    "summary": "Ogłoszenie nie zawiera szczegółowych danych technicznych ani informacji o stanie technicznym pojazdu. Przed zakupem konieczna jest weryfikacja historii auta oraz dokładnego wyposażenia u sprzedawcy.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T12:54:18"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6In13V.html",
-    "source": "otomoto",
-    "title": "Audi Q5",
-    "price": 19000,
-    "year": 2014,
-    "mileage": 102777,
-    "power_hp": 243,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi Q5 z 2014 roku z bogatym wyposażeniem i potwierdzoną historią serwisową w ASO. Oferta jest atrakcyjna, jednak sprzedaż odbywa się w oparciu o procedurę VAT marża, a ogłoszenie nie zawiera numeru VIN.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T12:54:18"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6ImXUh.html",
-    "source": "otomoto",
-    "title": "Audi Q5 2.0 TFSI quattro tiptronic",
-    "price": 56900,
-    "year": 2015,
-    "mileage": 146700,
-    "power_hp": 225,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Kraj pochodzenia Stany Zjednoczone",
-      "Brak jasnej informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Audi Q5 z 2015 roku sprowadzone ze Stanów Zjednoczonych, z deklarowanym bezwypadkowym stanem i bogatym wyposażeniem. Przed zakupem warto dokładnie zweryfikować historię pojazdu z rynku amerykańskiego po numerze VIN.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T12:54:18"
   }
 ]
