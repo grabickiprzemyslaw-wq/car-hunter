@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In3jp.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI mHEV Advanced S tronic",
+    "price": 9590,
+    "year": 2023,
+    "mileage": 147306,
+    "power_hp": 204,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak informacji o pełnej fakturze VAT 23%",
+      "duży przebieg jak na rocznik 2023 (ponad 147 tys. km)"
+    ],
+    "summary": "Audi A4 Avant z 2023 roku z mocnym silnikiem diesla i bogatym wyposażeniem, sprowadzone z Niemiec. Atrakcyjna cena może budzić czujność, dlatego warto dokładnie zweryfikować stan techniczny i historię pojazdu przed zakupem.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T02:52:32"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In3Ix.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 300 d 9G-TRONIC AMG Line",
@@ -869,46 +890,5 @@
     "summary": "Audi Q5 z 2015 roku ma mocny silnik 190 KM, napęd Quattro oraz udokumentowaną historię serwisową w ASO z Niemiec. Atrakcyjna oferta z możliwością zakupu gwarancji, choć sprzedaż odbywa się na zasadzie VAT marża.",
     "added_at": "2026-12-22",
     "last_seen": "2026-12-22T03:49:55"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6ImYzg.html",
-    "source": "otomoto",
-    "title": "Audi Q7 3.0 TDI Quattro Tiptr",
-    "price": 80000,
-    "year": 2016,
-    "mileage": 233000,
-    "power_hp": 272,
-    "score": 38,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak widocznego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi Q7 z polskiego salonu, bezwypadkowe i serwisowane w ASO, co jest dużym atutem. Cena 80 000 zł przy tym przebiegu i wyposażeniu wydaje się atrakcyjna, jednak przed zakupem warto zweryfikować stan techniczny pojazdu.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T02:01:27"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6ImXVI.html",
-    "source": "otomoto",
-    "title": "Volvo V90 T5 Momentum",
-    "price": 69999,
-    "year": 2017,
-    "mileage": 220000,
-    "power_hp": 254,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o pełnej fakturze VAT 23%",
-      "Konieczność potwierdzania lokalizacji pojazdu telefonicznie przed przyjazdem"
-    ],
-    "summary": "Volvo V90 z 2017 roku oferowane jest z przebiegiem 220 000 km oraz 15-miesięczną gwarancją techniczną w cenie. Sprzedający deklaruje bezwypadkowość pojazdu i udostępnia numer VIN do weryfikacji.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T02:01:27"
   }
 ]
