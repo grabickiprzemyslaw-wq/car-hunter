@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImZvH.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d",
+    "price": 73900,
+    "year": 2019,
+    "mileage": 159000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżność w roczniku produkcji (2018 w opisie vs 2019 w nagłówku)",
+      "Sprzedaż na fakturę VAT-marża"
+    ],
+    "summary": "Zarejestrowane w Polsce kombi z udokumentowaną historią i serwisem w ASO, sprzedawane na fakturę VAT-marża. Warto przed zakupem zweryfikować faktyczny rok produkcji ze względu na rozbieżność między nagłówkiem a danymi w opisie.",
+    "added_at": "2026-12-23",
+    "last_seen": "2026-12-23T11:42:39"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-sq5-ID6In5B1.html",
     "source": "otomoto",
     "title": "Audi SQ5 3.0 TFSI Quattro Tiptronic",
@@ -704,26 +725,5 @@
     "summary": "Audi Q5 z 2015 roku sprowadzone ze Stanów Zjednoczonych, z deklarowanym bezwypadkowym stanem i bogatym wyposażeniem. Przed zakupem warto dokładnie zweryfikować historię pojazdu z rynku amerykańskiego po numerze VIN.",
     "added_at": "2026-12-22",
     "last_seen": "2026-12-22T12:54:18"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-d5-awd-r-design-235-km-7-miejsc-panorama-hud-kamera-360-harman-kardon-CID5-ID1dOLyY.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 98500,
-    "year": 2017,
-    "mileage": 252354,
-    "power_hp": 235,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Sprzedaż na umowę kupna-sprzedaży (brak FV 23%)",
-      "Wysoki przebieg (ponad 250 tys. km)"
-    ],
-    "summary": "Dobrze wyposażony egzemplarz w wersji R-Design od prywatnego właściciela użytkującego auto od 3 lat. Ze względu na przebieg przekraczający 250 tys. km konieczna jest weryfikacja stanu technicznego silnika D5 oraz napędu AWD.",
-    "added_at": "2026-12-22",
-    "last_seen": "2026-12-22T11:42:43"
   }
 ]
