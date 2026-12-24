@@ -1,5 +1,86 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvvo-s90-inscription-235km-stan-idealny-full-opcja-auto-prywatne-faktura-vat-zamiana-CID5-ID1dLpNY.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 79000,
+    "year": 2017,
+    "mileage": 198000,
+    "power_hp": 235,
+    "score": 47,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Kwota netto w ogłoszeniu (konieczność doliczenia VAT)",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Volvo S90 pochodzi z polskiej dystrybucji i jest bogato wyposażone, a sprzedający wystawia fakturę VAT. Warto jednak zweryfikować stan techniczny oraz dopytać o podaną kwotę netto.",
+    "added_at": "2026-12-24",
+    "last_seen": "2026-12-24T12:53:44"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In91m.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI S tronic quattro",
+    "price": 41900,
+    "year": 2016,
+    "mileage": 315000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Wysoki przebieg (315 000 km)"
+    ],
+    "summary": "Audi A4 Avant z 2016 roku z silnikiem 2.0 TDI o mocy 190 KM i napędem quattro. Oferta wygląda wiarygodnie dzięki deklaracji o bezwypadkowości i serwisowaniu, jednak wysoki przebieg wymaga dokładnej weryfikacji stanu technicznego.",
+    "added_at": "2026-12-24",
+    "last_seen": "2026-12-24T12:53:44"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In942.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI DPF clean diesel quattro S tronic S line Sportpaket",
+    "price": 6000,
+    "year": 2017,
+    "mileage": 225000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura marża zamiast pełnego VAT 23%",
+      "Podejrzanie niska cena (6000 zł) w stosunku do rocznika i wyposażenia"
+    ],
+    "summary": "Audi A4 Avant z bogatym wyposażeniem S line i deklarowanym bezwypadkowym stanem. Niska cena i faktura marża wymagają jednak dokładnej weryfikacji stanu technicznego i historii pojazdu.",
+    "added_at": "2026-12-24",
+    "last_seen": "2026-12-24T12:53:44"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-t6-306-km-2015-121-000-km-platinium-panorama-CID5-ID1caXMC.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 55999,
+    "year": 2015,
+    "mileage": 121000,
+    "power_hp": 306,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-24",
+    "last_seen": "2026-12-24T12:53:44"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In8cC.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Avantgarde",
