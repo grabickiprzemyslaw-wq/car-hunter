@@ -1,5 +1,83 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6In9rS.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant",
+    "price": 61500,
+    "year": 2015,
+    "mileage": 196131,
+    "power_hp": 272,
+    "score": 18,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak pełnej informacji o fakturze VAT 23%",
+      "brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A6 Avant z 2015 roku oferuje mocny silnik 3.0 TDI oraz bogate wyposażenie komfortowe i bezpieczeństwa. Przed zakupem warto jednak zweryfikować stan techniczny pojazdu oraz historię serwisową u pośrednika.",
+    "added_at": "2026-12-24",
+    "last_seen": "2026-12-24T23:39:07"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-f11-525d-03-2014-po-lci-z-niemiec-2-wlasciciel-CID5-ID1dPXO8.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 30000,
+    "year": 2014,
+    "mileage": 370000,
+    "power_hp": 218,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak numeru VIN w ogłoszeniu",
+      "samochód wciąż zarejestrowany w Niemczech"
+    ],
+    "summary": "BMW F11 525d z 2014 roku z przebiegiem 370 tys. km od drugiego właściciela, który posiada auto od 9 lat. Pojazd ma wymienionych wiele kosztownych elementów, takich jak DPF, sprzęgło czy zawieszenie.",
+    "added_at": "2026-12-24",
+    "last_seen": "2026-12-24T23:39:07"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v60-2021r-2-0-197-14km-fv-vat-23-CID5-ID1dPXEd.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 61900,
+    "year": 2021,
+    "mileage": 184000,
+    "power_hp": 197,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-24",
+    "last_seen": "2026-12-24T23:39:07"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc-60-3-2-2014-benzyna-CID5-ID1cwUoM.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 56000,
+    "year": 2014,
+    "mileage": 216000,
+    "power_hp": 243,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-24",
+    "last_seen": "2026-12-24T23:39:07"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In92Q.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TFSI mHEV Advanced S tronic",
@@ -458,47 +536,5 @@
     "summary": "BMW Seria 5 520d z 2016 roku z przebiegiem ponad 281 tys. km jest oferowane przez osobę prywatną sprowadzoną z Niemiec. Samochód posiada bogate wyposażenie, jednak przed zakupem warto dokładnie zweryfikować jego stan techniczny oraz historię pojazdu.",
     "added_at": "2026-12-24",
     "last_seen": "2026-12-24T01:59:58"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-slk-ID6In8cD.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz SLK",
-    "price": 27900,
-    "year": 0,
-    "mileage": 105000,
-    "power_hp": 193,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Wyjątkowo niski przebieg jak na niemal 30-letnie auto",
-      "Auto sprowadzone z Niemiec, przygotowane do rejestracji"
-    ],
-    "summary": "Atrakcyjnie prezentujący się roadster ze sztywnym dachem i deklarowanym serwisem w ASO, sprzedawany na fakturę VAT marża. Przed zakupem kluczowa jest dokładna weryfikacja autentyczności przebiegu oraz sprawności mechanizmu składania dachu.",
-    "added_at": "2026-12-23",
-    "last_seen": "2026-12-23T23:38:13"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In83C.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 4-Matic AMG",
-    "price": 9990,
-    "year": 2018,
-    "mileage": 131094,
-    "power_hp": 195,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Rozbieżność ceny w tytule (9 990 zł) i opisie (99 900 zł)",
-      "Cena wyższa o 2% przy zakupie za gotówkę lub z zewnętrznym finansowaniem"
-    ],
-    "summary": "Pojazd z polskiego salonu, oferowany przez autoryzowanego dealera Mercedes-Benz z bogatym wyposażeniem (m.in. Burmester, kamery 360°, Multibeam LED). Warto zweryfikować ostateczną cenę zakupu oraz formę faktury ze względu na dopłatę przy płatności gotówką.",
-    "added_at": "2026-12-23",
-    "last_seen": "2026-12-23T23:38:13"
   }
 ]
