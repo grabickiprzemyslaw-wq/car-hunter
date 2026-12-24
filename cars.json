@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In8cC.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Avantgarde",
+    "price": 97900,
+    "year": 2019,
+    "mileage": 182000,
+    "power_hp": 194,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Mercedes E 220d z polskiego salonu, bezwypadkowy i z pełną historią ASO. Oferuje bogate wyposażenie oraz pewne źródło pochodzenia z fakturą VAT 23%.",
+    "added_at": "2026-12-24",
+    "last_seen": "2026-12-24T11:45:50"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/volvo-xc90-2016r-2-0-t6-320km-4wd-CID5-ID1dclvf.html?search_reason=search%7Cpromoted",
     "source": "olx",
     "title": "Powiadomienia",
@@ -964,26 +982,5 @@
     "summary": "",
     "added_at": "2026-12-23",
     "last_seen": "2026-12-23T12:55:14"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImZvH.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 520d",
-    "price": 73900,
-    "year": 2019,
-    "mileage": 159000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Rozbieżność w roczniku produkcji (2018 w opisie vs 2019 w nagłówku)",
-      "Sprzedaż na fakturę VAT-marża"
-    ],
-    "summary": "Zarejestrowane w Polsce kombi z udokumentowaną historią i serwisem w ASO, sprzedawane na fakturę VAT-marża. Warto przed zakupem zweryfikować faktyczny rok produkcji ze względu na rozbieżność między nagłówkiem a danymi w opisie.",
-    "added_at": "2026-12-23",
-    "last_seen": "2026-12-23T11:42:39"
   }
 ]
