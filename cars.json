@@ -1025,43 +1025,5 @@
     "summary": "Bogato wyposażona wersja AMG Line z napędem 4Matic i deklarowaną historią serwisową w ASO. Przed zakupem warto sprawdzić powód szybkiej odsprzedaży auta świeżo po sprowadzeniu oraz zweryfikować historię szkód.",
     "added_at": "2026-12-23",
     "last_seen": "2026-12-23T13:59:06"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6In5Uc.html",
-    "source": "otomoto",
-    "title": "Audi A4 Allroad 2.0 TDI Quattro S tronic",
-    "price": 7890,
-    "year": 2018,
-    "mileage": 202700,
-    "power_hp": 190,
-    "score": 25,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Audi A4 Allroad z 2018 roku z bogatym wyposażeniem, oferowane przez autoryzowanego dealera z możliwością finansowania. Pojazd jest bezwypadkowy i zarejestrowany w kraju, choć sprzedawany jest na fakturę VAT marża.",
-    "added_at": "2026-12-23",
-    "last_seen": "2026-12-23T12:55:14"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In6o5.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E",
-    "price": 99000,
-    "year": 2018,
-    "mileage": 141000,
-    "power_hp": 258,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-23",
-    "last_seen": "2026-12-23T12:55:14"
   }
 ]
