@@ -828,26 +828,5 @@
     "summary": "Audi SQ5 pochodzi z polskiego salonu, jest bezwypadkowe i serwisowane w ASO, co czyni tę ofertę bardzo atrakcyjną. Sprzedający wystawia pełną fakturę VAT 23%, a samochód nie posiada ukrytych wad w opisie.",
     "added_at": "2026-12-23",
     "last_seen": "2026-12-23T10:48:36"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In3jp.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TDI mHEV Advanced S tronic",
-    "price": 9590,
-    "year": 2023,
-    "mileage": 147306,
-    "power_hp": 204,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "brak informacji o pełnej fakturze VAT 23%",
-      "duży przebieg jak na rocznik 2023 (ponad 147 tys. km)"
-    ],
-    "summary": "Audi A4 Avant z 2023 roku z mocnym silnikiem diesla i bogatym wyposażeniem, sprowadzone z Niemiec. Atrakcyjna cena może budzić czujność, dlatego warto dokładnie zweryfikować stan techniczny i historię pojazdu przed zakupem.",
-    "added_at": "2026-12-23",
-    "last_seen": "2026-12-23T02:52:32"
   }
 ]
