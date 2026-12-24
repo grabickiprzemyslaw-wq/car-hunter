@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc-60-2015-d5-220-km-CID5-ID1beY6w.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 47900,
+    "year": 2015,
+    "mileage": 278000,
+    "power_hp": 220,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Umowa kupna-sprzedaży (brak FV23)",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Volvo XC60 z polskiego salonu, od drugiego właściciela, w bardzo dobrym stanie technicznym. Oferta prywatna bez możliwości odliczenia podatku VAT.",
+    "added_at": "2026-12-24",
+    "last_seen": "2026-12-24T06:59:46"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6In8gf.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 250 4-Matic AMG Line",
+    "price": 59900,
+    "year": 2015,
+    "mileage": 181000,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżność w opisie (ogłoszenie wspomina o klasie A i Szwajcarii, a w parametrach jest CLA)",
+      "Brak jawnego numeru VIN w treści ogłoszenia"
+    ],
+    "summary": "Samochód ma bogate wyposażenie, atrakcyjną cenę oraz potwierdzoną historię serwisową w ASO i pochodzenie ze Szwajcarii. Należy jednak dokładnie zweryfikować stan techniczny oraz rozbieżności pomiędzy tytułem a treścią opisu.",
+    "added_at": "2026-12-24",
+    "last_seen": "2026-12-24T06:59:46"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-sq5-ID6In7T5.html",
     "source": "otomoto",
     "title": "Audi SQ5 3.0 TDI Quattro Tiptronic",
