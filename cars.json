@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6InaBi.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
+    "price": 94999,
+    "year": 2024,
+    "mileage": 149500,
+    "power_hp": 204,
+    "score": 30,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Kontakt wyłącznie telefoniczny i brak odpowiedzi na wiadomości z otomoto",
+      "Brak jawnie podanego numeru VIN w treści ogłoszenia"
+    ],
+    "summary": "Audi A4 Avant z 2024 roku prezentuje bardzo bogate wyposażenie z pakietem S-line i napędem quattro. Oferta zawiera fakturę VAT 23%, jednak przed zakupem warto zweryfikować historię pojazdu po numerze VIN.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T15:41:29"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Inar4.html",
+    "source": "otomoto",
+    "title": "Audi Q5 45 TFSI quattro S tronic S line",
+    "price": 99700,
+    "year": 2021,
+    "mileage": 170100,
+    "power_hp": 265,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Sprzedaż przez osobę prywatną bez jasnej informacji o fakturze"
+    ],
+    "summary": "Audi Q5 z 2021 roku z bogatym wyposażeniem S-line i napędem quattro w rozsądnej cenie. Pojazd jest zarejestrowany w Polsce, serwisowany w ASO i deklarowany jako bezwypadkowy.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T15:41:29"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a7-ID6InaJ2.html",
     "source": "otomoto",
     "title": "Audi A7 Sportback 2.0 TFSI Quattro S tronic",
