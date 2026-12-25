@@ -1,5 +1,67 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a7-ID6InaJ2.html",
+    "source": "otomoto",
+    "title": "Audi A7 Sportback 2.0 TFSI Quattro S tronic",
+    "price": 80000,
+    "year": 2017,
+    "mileage": 167911,
+    "power_hp": 252,
+    "score": 57,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A7 z polskiego salonu, serwisowane w ASO do 2023 roku, oferowane na pełną fakturę VAT 23%. Pojazd bezwypadkowy z pewną historią i bogatym wyposażeniem.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T14:46:02"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6InafF.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5",
+    "price": 77000,
+    "year": 2017,
+    "mileage": 173135,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o rodzaju wystawianej faktury (prawdopodobnie komis/dealer)",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "BMW Seria 5 z polskiego salonu z napędem xDrive i bogatym wyposażeniem, oferowane przez duży salon aut używanych. Warto zweryfikować stan techniczny pojazdu na niezależnej stacji kontroli oraz sprawdzić historię serwisową.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T14:46:02"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-f11-kombi-diesel-hak-CID5-ID1dQdtK.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 49700,
+    "year": 2015,
+    "mileage": 272000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Umowa kupna-sprzedaży (brak faktury VAT)",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "BMW F11 z 2015 roku w wersji kombi z silnikiem diesla o mocy 190 KM i przebiegiem 272 000 km. Oferta prywatna, sprzedający posiada auto od 6 lat i deklaruje bieżący serwis.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T14:46:02"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6InasF.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa C 220 d 4MATIC 9G-TRONIC",
