@@ -1,5 +1,110 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc90-2-0-d5-inscription-CID5-ID1bqAcA.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 55900,
+    "year": 2015,
+    "mileage": 298000,
+    "power_hp": 224,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Do wymiany pokrywa zaworów wraz z uszczelkami",
+      "Sprzedaż przez osobę prywatną na umowę"
+    ],
+    "summary": "Volvo XC90 z polskiego salonu z bogatym wyposażeniem i niedawno zrobionym rozrządem. Wymaga jednak drobnych napraw mechanicznych, takich jak wymiana pokrywy zaworów.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T22:40:13"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Inb0t.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant",
+    "price": 94900,
+    "year": 2019,
+    "mileage": 181615,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Auto sprowadzone z Niemiec (wymaga dokładnej weryfikacji historii zagranicznej)"
+    ],
+    "summary": "Audi A6 Avant z 2019 roku z silnikiem 2.0 TDI o mocy 204 KM prezentuje się jako zadbany egzemplarz z bogatym wyposażeniem S line i potwierdzonym przebiegiem. Sprzedaż na fakturę VAT-marża oznacza jednak brak możliwości odliczenia pełnego podatku VAT przez firmy.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T22:40:13"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Inb8f.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI S tronic quattro sport",
+    "price": 61900,
+    "year": 2016,
+    "mileage": 257200,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Wysoki przebieg (257 200 km)"
+    ],
+    "summary": "Audi A4 Avant z 2016 roku z silnikiem 2.0 TDI o mocy 190 KM oferuje bogate wyposażenie S-line i napęd quattro. Auto jest bezwypadkowe, sprowadzone z Niemiec i serwisowane, jednak sprzedawane jest na fakturę VAT-marża.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T22:40:13"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Inb87.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4Matic All-Terrain 9G-TRONIC Avantgarde",
+    "price": 81500,
+    "year": 2017,
+    "mileage": 266300,
+    "power_hp": 194,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Wysoki przebieg (266 300 km)"
+    ],
+    "summary": "Mercedes E 220d All-Terrain z 2017 roku jest bogato wyposażony i posiada pełną historię serwisową w ASO z Niemiec. Oferta jest atrakcyjna, jednak wymaga dokładnego sprawdzenia stanu technicznego ze względu na wysoki przebieg.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T22:40:13"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6InaTN.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa E 220 d 4Matic 9G-TRONIC Avantgarde",
+    "price": 70000,
+    "year": 2016,
+    "mileage": 185000,
+    "power_hp": 194,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o pełnej fakturze VAT 23%",
+      "Pochodzenie z Danii (wymaga weryfikacji historii zagranicznej)"
+    ],
+    "summary": "Mercedes E 220 d z 2016 roku oferowany jest przez osobę prywatną z przebiegiem 185 000 km i historią serwisową w ASO. Pojazd sprowadzony z Danii, bezwypadkowy, z bogatym wyposażeniem i napędem 4Matic.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T22:40:13"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6In9J0.html",
     "source": "otomoto",
     "title": "Audi Q3 45 TFSIe S tronic S line",
