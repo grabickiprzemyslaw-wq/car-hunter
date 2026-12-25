@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/bmw-520d-g31-dobra-opcja-kamery-360-xenon-tempomat-duza-navi-zamiana-CID5-ID1clsw0.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 57800,
+    "year": 2017,
+    "mileage": 333200,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Programowo wyłączony system AdBlue",
+      "Bardzo wysoki przebieg (333 200 km)",
+      "Brak numeru VIN w treści ogłoszenia"
+    ],
+    "summary": "Egzemplarz z polskiego salonu o bogatym wyposażeniu, oferowany w niskiej cenie ze względu na wysoki przebieg. Poważnym minusem prawnym i technicznym jest wykastrowany system oczyszczania spalin (wyłączony AdBlue).",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T20:38:09"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6InaPs.html",
     "source": "otomoto",
     "title": "Volvo V90",
