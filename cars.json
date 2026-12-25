@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6In9J0.html",
+    "source": "otomoto",
+    "title": "Audi Q3 45 TFSIe S tronic S line",
+    "price": 99000,
+    "year": 2023,
+    "mileage": 142000,
+    "power_hp": 245,
+    "score": 47,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Bardzo wysoki przebieg jak na rocznik 2023 (142 tys. km)",
+      "Pochodzenie: import z Danii"
+    ],
+    "summary": "Atrakcyjna cenowo oferta z pełną fakturą VAT 23% i historią serwisową w ASO. Należy jednak wziąć pod uwagę ponadprzeciętnie wysoki przebieg jak na roczne auto.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T21:36:37"
+  },
+  {
     "url": "https://www.olx.pl/d/oferta/bmw-520d-g31-dobra-opcja-kamery-360-xenon-tempomat-duza-navi-zamiana-CID5-ID1clsw0.html?search_reason=search%7Corganic",
     "source": "olx",
     "title": "Powiadomienia",
@@ -404,149 +425,5 @@
     "summary": "",
     "added_at": "2026-12-24",
     "last_seen": "2026-12-24T23:39:07"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6In92Q.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 40 TFSI mHEV Advanced S tronic",
-    "price": 87900,
-    "year": 2023,
-    "mileage": 137000,
-    "power_hp": 204,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Oferowane Audi A4 Avant z 2023 roku ma bogate wyposażenie, krajowe pochodzenie oraz serwis w ASO, a sprzedawca oferuje pełną fakturę VAT 23%. Przebieg 137 000 km jest stosunkowo wysoki jak na rocznik 2023, ale auto wygląda na zadbane i gotowe do jazdy.",
-    "added_at": "2026-12-24",
-    "last_seen": "2026-12-24T21:37:10"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc-60-d5-inscription-CID5-ID1dPLlc.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 87000,
-    "year": 2018,
-    "mileage": 194000,
-    "power_hp": 235,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Samochód sprowadzony z Włoch",
-      "Brak pełnej faktury VAT 23%"
-    ],
-    "summary": "Volvo XC60 z 2018 roku z silnikiem D5 o mocy 235 KM jest oferowane przez prywatnego sprzedającego. Auto ma bogate wyposażenie, jest bezwypadkowe i serwisowane na bieżąco, jednak pochodzi z importu.",
-    "added_at": "2026-12-24",
-    "last_seen": "2026-12-24T21:37:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q7-ID6In9dn.html",
-    "source": "otomoto",
-    "title": "Audi Q7 3.0 TDI ultra Quattro Tiptr",
-    "price": 65000,
-    "year": 2016,
-    "mileage": 231960,
-    "power_hp": 218,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena za Audi Q7 z 2016 roku w porównaniu do rynkowych średnich",
-      "Brak widocznego numeru VIN w treści ogłoszenia"
-    ],
-    "summary": "Oferta dotyczy Audi Q7 z polskiego salonu z bogatym wyposażeniem i deklarowanym bezwypadkowym stanem. Ze względu na bardzo atrakcyjną cenę warto jednak dokładnie zweryfikować stan techniczny oraz historię pojazdu przed zakupem.",
-    "added_at": "2026-12-24",
-    "last_seen": "2026-12-24T21:37:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6ImNpo.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5",
-    "price": 46900,
-    "year": 2015,
-    "mileage": 213000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jawnie podanego numeru VIN w treści ogłoszenia",
-      "Auto sprowadzone z zagranicy (Niemcy)"
-    ],
-    "summary": "BMW Seria 5 z 2015 roku ma udokumentowany przebieg w ASO oraz bogate wyposażenie, co czyni ofertę interesującą. Należy jednak dokładnie zweryfikować stan techniczny i historię pojazdu na podstawie numeru VIN przed ostatecznym zakupem.",
-    "added_at": "2026-12-24",
-    "last_seen": "2026-12-24T21:37:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In8Wi.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Avantgarde",
-    "price": 72500,
-    "year": 2016,
-    "mileage": 215100,
-    "power_hp": 194,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Mercedes E 220d z 2016 roku z polskiego/zagranicznego ASO i z deklarowanym bezwypadkowym stanem. Oferta wygląda obiecująco, jednak wymaga weryfikacji braku numeru VIN przed zakupem.",
-    "added_at": "2026-12-24",
-    "last_seen": "2026-12-24T21:37:10"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-f11-525d-03-2014-po-lci-z-niemiec-2-wlasciciel-CID5-ID1dPXO8.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 30000,
-    "year": 2014,
-    "mileage": 370000,
-    "power_hp": 218,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Wysoki przebieg (370 000 km)",
-      "Samochód sprowadzony z Niemiec, zarejestrowany tamże"
-    ],
-    "summary": "BMW F11 525d z poliftowego rocznika 2014 ma spory, ale udokumentowany przebieg i wielu wymienionych podzespołów. Oferta od drugiego właściciela, który posiadał auto przez 9 lat, co budzi pewne zaufanie.",
-    "added_at": "2026-12-24",
-    "last_seen": "2026-12-24T21:37:10"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-sq5-ID6In9jL.html",
-    "source": "otomoto",
-    "title": "Audi SQ5 3.0 TDI Quattro Competition",
-    "price": 73000,
-    "year": 2016,
-    "mileage": 181000,
-    "power_hp": 326,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podejrzanie niska cena jak na SQ5 Competition z 2016 roku",
-      "Status osoby prywatnej przy deklaracji pełnej faktury VAT"
-    ],
-    "summary": "Oferta wygląda bardzo atrakcyjnie ze względu na polski salon, bezwypadkowość i pełną fakturę VAT. Nienaturalnie niska cena sugeruje jednak konieczność wzmożonej ostrożności przed ewentualną próbą wyłudzenia zadatku.",
-    "added_at": "2026-12-24",
-    "last_seen": "2026-12-24T20:52:25"
   }
 ]
