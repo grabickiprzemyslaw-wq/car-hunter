@@ -1,5 +1,48 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6InaPs.html",
+    "source": "otomoto",
+    "title": "Volvo V90",
+    "price": 72000,
+    "year": 2018,
+    "mileage": 200400,
+    "power_hp": 235,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak informacji o pełnej fakturze VAT 23%",
+      "duży przebieg (ponad 200 tys. km)"
+    ],
+    "summary": "Volvo V90 z 2018 roku pochodzi z polskiego salonu i posiada bogate wyposażenie, w tym panoramiczny dach oraz wentylowane fotele z masazem. Oferta jest atrakcyjna cenowo, jednak warto dokładnie zweryfikować stan techniczny ze względu na przebieg przekraczający 200 tysięcy kilometrów.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T19:42:36"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6Inb7l.html",
+    "source": "otomoto",
+    "title": "Audi Q3 40 TFSI Quattro S tronic advanced",
+    "price": 78900,
+    "year": 2019,
+    "mileage": 159985,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Import z Luksemburga"
+    ],
+    "summary": "Audi Q3 z 2019 roku prezentuje się atrakcyjnie pod względem bogatego wyposażenia i pewnego napędu quattro. Oferta jest jednak sprzedawana na zasadzie VAT marża z zagranicznym pochodzeniem, co wymaga dokładnego zweryfikowania historii pojazdu przed zakupem.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T19:42:36"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6InaWn.html",
     "source": "otomoto",
     "title": "Audi Q5",
