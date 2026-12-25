@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6InasF.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 220 d 4MATIC 9G-TRONIC",
+    "price": 65900,
+    "year": 2020,
+    "mileage": 233000,
+    "power_hp": 194,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Używany Mercedes Klasa C z 2020 roku z polskiego salonu lub regularnie serwisowany w ASO, oferowany przez osobę prywatną na umowę kupna-sprzedaży. Bogate wyposażenie i dodatkowy komplet kół letnich zwiększają atrakcyjność tej oferty.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T12:49:35"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v90-2017r-niski-przebieg-serwisowane-polecam-CID5-ID1dQaZ1.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 89999,
+    "year": 2017,
+    "mileage": 165000,
+    "power_hp": 235,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak numeru VIN w ogłoszeniu",
+      "sprzedaż na umowę lub brak jasnej informacji o fakturze"
+    ],
+    "summary": "Volvo V90 z 2017 roku w bogatej wersji R-Design z udokumentowaną historią serwisową w ASO. Oferta wydaje się atrakcyjna, jednak przed zakupem warto zweryfikować stan techniczny oraz numer VIN pojazdu.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T12:49:35"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6InahC.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
@@ -403,23 +442,5 @@
     "summary": "",
     "added_at": "2026-12-24",
     "last_seen": "2026-12-24T12:53:44"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In8cC.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Avantgarde",
-    "price": 97900,
-    "year": 2019,
-    "mileage": 182000,
-    "power_hp": 194,
-    "score": 60,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [],
-    "summary": "Mercedes E 220d z polskiego salonu, bezwypadkowy i z pełną historią ASO. Oferuje bogate wyposażenie oraz pewne źródło pochodzenia z fakturą VAT 23%.",
-    "added_at": "2026-12-24",
-    "last_seen": "2026-12-24T11:45:50"
   }
 ]
