@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6InaWn.html",
+    "source": "otomoto",
+    "title": "Audi Q5",
+    "price": 88500,
+    "year": 2018,
+    "mileage": 123000,
+    "power_hp": 252,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T17:38:14"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6InaBi.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
