@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Iklsl.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI quattro S tronic S line",
+    "price": 88700,
+    "year": 2020,
+    "mileage": 219000,
+    "power_hp": 204,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi A4 Avant z bogatym wyposażeniem S-line, napędem quattro oraz pełną historią serwisową w ASO. Oferta jest atrakcyjna dzięki wystawieniu faktury VAT 23% oraz bezwypadkowej historii pojazdu.",
+    "added_at": "2026-12-25",
+    "last_seen": "2026-12-25T10:44:27"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6In7Yg.html",
     "source": "otomoto",
     "title": "Audi A5 Sportback 2.0 TDI clean diesel",
@@ -382,23 +400,5 @@
     "summary": "Mercedes E 220d z polskiego salonu, bezwypadkowy i z pełną historią ASO. Oferuje bogate wyposażenie oraz pewne źródło pochodzenia z fakturą VAT 23%.",
     "added_at": "2026-12-24",
     "last_seen": "2026-12-24T11:45:50"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-2016r-2-0-t6-320km-4wd-CID5-ID1dclvf.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 79001,
-    "year": 2016,
-    "mileage": 209000,
-    "power_hp": 320,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-24",
-    "last_seen": "2026-12-24T09:51:38"
   }
 ]
