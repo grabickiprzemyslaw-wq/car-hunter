@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-v40-2-0-d4-190km-alum-skora-navi-full-CID5-ID1dG4KP.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 32500,
+    "year": 2014,
+    "mileage": 201213,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Auto sprowadzone z zagranicy (brak pełnej historii ASO w Polsce)"
+    ],
+    "summary": "Volvo V40 z mocnym silnikiem D4 oferuje bogate wyposażenie i jest gotowe do rejestracji. Należy jednak pamiętać, że pojazd pochodzi z importu i jest sprzedawany na fakturę VAT-marża.",
+    "added_at": "2026-12-26",
+    "last_seen": "2026-12-26T12:44:46"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-sportback-ID6InbpD.html",
     "source": "otomoto",
     "title": "Audi Q5 Sportback 40 TFSI mHEV Quattro S Line S tronic",
@@ -489,26 +510,5 @@
     "summary": "Volvo V90 z 2017 roku w bogatej wersji R-Design z udokumentowaną historią serwisową w ASO. Oferta wydaje się atrakcyjna, jednak przed zakupem warto zweryfikować stan techniczny oraz numer VIN pojazdu.",
     "added_at": "2026-12-25",
     "last_seen": "2026-12-25T12:49:35"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6InahC.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
-    "price": 67500,
-    "year": 2015,
-    "mileage": 248000,
-    "power_hp": 315,
-    "score": 60,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Podniesiona moc (chiptuning do 315 KM)",
-      "Samochód sprowadzony z Belgii w przeszłości"
-    ],
-    "summary": "Audi A6 Avant z bogatym wyposażeniem, pneumatyką i udokumentowanym serwisem w ASO. Oferuje moc podniesioną do 315 KM, jednak wymaga dokładnej weryfikacji stanu technicznego modyfikowanego silnika i skrzyni.",
-    "added_at": "2026-12-25",
-    "last_seen": "2026-12-25T11:40:00"
   }
 ]
