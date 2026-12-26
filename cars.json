@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6InaKe.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 2.0 TDI DPF clean diesel quattro S line Sportpaket",
+    "price": 45500,
+    "year": 2015,
+    "mileage": 233000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Brak pełnej faktury VAT 23%"
+    ],
+    "summary": "Audi A4 Avant z 2015 roku z oszczędnym silnikiem 2.0 TDI i napędem Quattro prezentuje się atrakcyjnie dzięki bogatemu wyposażeniu S-line oraz świeżo po wymianie rozrządu. Oferta nie zawiera jednak pełnej faktury VAT 23% i wymaga weryfikacji numeru VIN przed zakupem.",
+    "added_at": "2026-12-26",
+    "last_seen": "2026-12-26T01:55:51"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-allroad-ID6Inbd3.html",
     "source": "otomoto",
     "title": "Audi A6 Allroad 3.0 TDI Quattro Tiptr",
@@ -449,68 +470,5 @@
     "summary": "Audi A4 Avant z bogatym wyposażeniem S-line, napędem quattro oraz pełną historią serwisową w ASO. Oferta jest atrakcyjna dzięki wystawieniu faktury VAT 23% oraz bezwypadkowej historii pojazdu.",
     "added_at": "2026-12-25",
     "last_seen": "2026-12-25T10:44:27"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6In7Yg.html",
-    "source": "otomoto",
-    "title": "Audi A5 Sportback 2.0 TDI clean diesel",
-    "price": 36900,
-    "year": 2016,
-    "mileage": 357340,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Bardzo wysoki przebieg (ponad 357 tys. km)"
-    ],
-    "summary": "Audi A5 z 2016 roku z silnikiem 2.0 TDI o mocy 190 KM oferowane jest przez komis z polskiej rejestracji. Pojazd ma jednak bardzo duży przebieg wynoszący ponad 357 000 km i sprzedawany jest na podstawie faktury VAT marża.",
-    "added_at": "2026-12-25",
-    "last_seen": "2026-12-25T01:59:47"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6In9S1.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
-    "price": 64900,
-    "year": 2016,
-    "mileage": 227000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A6 Avant z 2016 roku z przebiegiem 227 tys. km prezentuje się bardzo dobrze i posiada bogate wyposażenie oraz historię serwisową w ASO. Oferta sprzedawana jest jednak na fakturę VAT-marża, a w ogłoszeniu pominięto numer VIN, co wymaga dokładniejszego sprawdzenia pojazdu przed zakupem.",
-    "added_at": "2026-12-25",
-    "last_seen": "2026-12-25T01:59:47"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6In9nb.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E",
-    "price": 76000,
-    "year": 2016,
-    "mileage": 169563,
-    "power_hp": 194,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o pełnej fakturze VAT 23%",
-      "Oferta od komisu (AAA AUTO), a nie salonu ASO"
-    ],
-    "summary": "Mercedes Klasa E z polskiego salonu z oszczędnym silnikiem diesla i bogatym wyposażeniem. Oferta pochodzi jednak od dużego dealera aut używanych, co wiąże się z koniecznością dokładnej weryfikacji stanu technicznego pojazdu.",
-    "added_at": "2026-12-25",
-    "last_seen": "2026-12-25T01:59:47"
   }
 ]
