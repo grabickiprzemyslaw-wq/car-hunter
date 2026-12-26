@@ -445,26 +445,5 @@
     "summary": "Mercedes E 220 d z 2016 roku oferowany jest przez osobę prywatną z przebiegiem 185 000 km i historią serwisową w ASO. Pojazd sprowadzony z Danii, bezwypadkowy, z bogatym wyposażeniem i napędem 4Matic.",
     "added_at": "2026-12-25",
     "last_seen": "2026-12-25T22:40:13"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q3-ID6In9J0.html",
-    "source": "otomoto",
-    "title": "Audi Q3 45 TFSIe S tronic S line",
-    "price": 99000,
-    "year": 2023,
-    "mileage": 142000,
-    "power_hp": 245,
-    "score": 47,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Bardzo wysoki przebieg jak na rocznik 2023 (142 tys. km)",
-      "Pochodzenie: import z Danii"
-    ],
-    "summary": "Atrakcyjna cenowo oferta z pełną fakturą VAT 23% i historią serwisową w ASO. Należy jednak wziąć pod uwagę ponadprzeciętnie wysoki przebieg jak na roczne auto.",
-    "added_at": "2026-12-25",
-    "last_seen": "2026-12-25T21:36:37"
   }
 ]
