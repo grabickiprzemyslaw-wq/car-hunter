@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-sportback-ID6InbpD.html",
+    "source": "otomoto",
+    "title": "Audi Q5 Sportback 40 TFSI mHEV Quattro S Line S tronic",
+    "price": 92900,
+    "year": 2022,
+    "mileage": 189000,
+    "power_hp": 204,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi Q5 Sportback z polskiego salonu i serwisu ASO, oferowane z pełną fakturą VAT 23%. Wysoki przebieg 189 tys. km w 4 lata może jednak wymagać dokładniejszej weryfikacji stanu technicznego.",
+    "added_at": "2026-12-26",
+    "last_seen": "2026-12-26T08:43:16"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6InbqJ.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA",
+    "price": 79900,
+    "year": 2014,
+    "mileage": 195000,
+    "power_hp": 360,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Komis samochodowy jako sprzedawca",
+      "Przebieg 195 000 km jak na mocne auto sportowe (wymaga weryfikacji historii)"
+    ],
+    "summary": "Mercedes-Benz CLA 45 AMG z 2014 roku oferuje moc 360 KM i bogate wyposażenie, w tym dach panoramiczny oraz napęd 4x4. Samochód jest sprzedawany na podstawie faktury VAT-marża przez komis, ale posiada deklarację o bezwypadkowości i zarejestrowaniu w Polsce.",
+    "added_at": "2026-12-26",
+    "last_seen": "2026-12-26T08:43:16"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-rs-q3-ID6InbdV.html",
     "source": "otomoto",
     "title": "Audi RS Q3 2.5 TFSI quattro S tronic",
