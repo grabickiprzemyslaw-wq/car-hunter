@@ -1,5 +1,89 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Incqg.html",
+    "source": "otomoto",
+    "title": "Volvo V90 B5 D AWD Inscription",
+    "price": 73170,
+    "year": 2022,
+    "mileage": 186000,
+    "power_hp": 235,
+    "score": 47,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Cena w nagłówku to kwota netto (cena brutto wynosi 89 999 zł)",
+      "Bardzo wysoki przebieg (186 000 km) jak na rocznik 2022"
+    ],
+    "summary": "Pojazd z polskiego salonu od pierwszego właściciela z pełną historią ASO i fakturą VAT 23%. Mimo wysokiego przebiegu autostradowego oferta jest przejrzysta i zawiera roczną gwarancję w cenie.",
+    "added_at": "2026-12-26",
+    "last_seen": "2026-12-26T20:32:37"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6Inal4.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 2.0 TFSI quattro S tronic sport",
+    "price": 86900,
+    "year": 2018,
+    "mileage": 108000,
+    "power_hp": 252,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Data pierwszej rejestracji 1 stycznia może wskazywać na import z USA",
+      "Brak informacji o fakturze VAT (prawdopodobnie umowa K/S)"
+    ],
+    "summary": "Bogato wyposażona wersja Sportback z napędem quattro oraz deklarowanym serwisem w ASO. Przed zakupem zaleca się weryfikację historii pojazdu pod kątem potencjalnego importu zza oceanu.",
+    "added_at": "2026-12-26",
+    "last_seen": "2026-12-26T20:32:37"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6Inc8E.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa A 250 7G-DCT AMG Line",
+    "price": 73999,
+    "year": 2020,
+    "mileage": 200000,
+    "power_hp": 224,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT marża",
+      "Wysoki przebieg (200 000 km) jak na 4-letnie auto"
+    ],
+    "summary": "Bogato wyposażony egzemplarz z deklarowaną bezwypadkowością i udokumentowaną historią ASO, świeżo sprowadzony z Niemiec. Przed zakupem warto zweryfikować stan podzespołów z racji sporego przebiegu oraz formę sprzedaży na VAT marżę.",
+    "added_at": "2026-12-26",
+    "last_seen": "2026-12-26T20:32:37"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Inc8l.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 1.8 TFSI ultra S tronic",
+    "price": 52900,
+    "year": 2016,
+    "mileage": 219000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%",
+      "Status osoby prywatnej przy jednoczesnym wystawianiu faktury VAT-marża (niezarejestrowany handel)"
+    ],
+    "summary": "Pojazd z holenderskiego importu z deklarowaną bezwypadkowością, serwisem ASO i dobrym wyposażeniem, m.in. nagłośnieniem Bose i dachem panoramicznym. Warto zweryfikować historię zagraniczną pojazdu oraz status prawny sprzedawcy.",
+    "added_at": "2026-12-26",
+    "last_seen": "2026-12-26T20:32:37"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6ImvgE.html",
     "source": "otomoto",
     "title": "Audi A5 Sportback 40 TDI quattro S tronic S line",
@@ -382,27 +466,5 @@
     "summary": "Atrakcyjna cenowo oferta z pełną fakturą VAT 23% i historią serwisową w ASO. Należy jednak wziąć pod uwagę ponadprzeciętnie wysoki przebieg jak na roczne auto.",
     "added_at": "2026-12-25",
     "last_seen": "2026-12-25T21:36:37"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-520d-g31-dobra-opcja-kamery-360-xenon-tempomat-duza-navi-zamiana-CID5-ID1clsw0.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 57800,
-    "year": 2017,
-    "mileage": 333200,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Programowo wyłączony system AdBlue",
-      "Bardzo wysoki przebieg (333 200 km)",
-      "Brak numeru VIN w treści ogłoszenia"
-    ],
-    "summary": "Egzemplarz z polskiego salonu o bogatym wyposażeniu, oferowany w niskiej cenie ze względu na wysoki przebieg. Poważnym minusem prawnym i technicznym jest wykastrowany system oczyszczania spalin (wyłączony AdBlue).",
-    "added_at": "2026-12-25",
-    "last_seen": "2026-12-25T20:38:09"
   }
 ]
