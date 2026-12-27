@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc90-d5-awd-r-design-CID5-ID19CZxa.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 77000,
+    "year": 2015,
+    "mileage": 178000,
+    "power_hp": 225,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak informacji o pełnej fakturze VAT 23%",
+      "Oferta od osoby prywatnej na umowę kupna-sprzedaży"
+    ],
+    "summary": "Volvo XC90 z polskiej sieci dealerskiej od drugiego właściciela. Oferta nie zawiera widocznych czerwonych flag, ale przed zakupem warto zweryfikować historię pojazdu w ASO.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T07:53:10"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6IncNn.html",
     "source": "otomoto",
     "title": "Mercedes-Benz GLA",
