@@ -1,5 +1,69 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Indtk.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra DPF S tronic",
+    "price": 70900,
+    "year": 2018,
+    "mileage": 213000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Sprzedaż na fakturę VAT-marża",
+      "Pojazd świeżo sprowadzony z Niemiec przez pośrednika"
+    ],
+    "summary": "Pojazd z udokumentowanym serwisem, bogatym wyposażeniem (Matrix, ACC, Webasto) oraz deklarowaną bezwypadkowością. Oferta warta rozważenia po weryfikacji historii zagranicznej i stanu technicznego.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T16:36:25"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IndPn.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI Ultra S tronic",
+    "price": 59900,
+    "year": 2017,
+    "mileage": 229000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża przy profilu osoby prywatnej",
+      "Brak widocznego numeru VIN w treści ogłoszenia"
+    ],
+    "summary": "Zadbane, bezwypadkowe Audi A6 z polską rejestracją i deklarowaną historią serwisową w ASO. Oferta warta rozważenia po weryfikacji numeru VIN i historii importu z Niemiec.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T16:36:25"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Inejl.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant 40 TDI S tronic S line",
+    "price": 7190,
+    "year": 2020,
+    "mileage": 244000,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżność ceny w nagłówku (7 190 zł) względem opisu (71 900 zł)",
+      "Sprzedaż na fakturę VAT-Marża",
+      "Stosunkowo wysoki przebieg (ponad 244 tys. km)"
+    ],
+    "summary": "Bardzo bogato wyposażony egzemplarz z udokumentowaną historią w ASO i wykonanym kluczowym serwisem rozrządu oraz skrzyni. Zakup odbywa się na fakturę VAT-Marża, a cena w nagłówku zawiera ewidentną pomyłkę (powinno być 71 900 zł).",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T16:36:25"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6Ind2g.html",
     "source": "otomoto",
     "title": "Jaguar XF 25d AWD R-Sport",
