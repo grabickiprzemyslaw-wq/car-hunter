@@ -1,5 +1,89 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6IncNn.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLA",
+    "price": 81900,
+    "year": 2014,
+    "mileage": 103000,
+    "power_hp": 360,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżność ceny między nagłówkiem (81 900 zł) a treścią opisu (83 900 zł)",
+      "Nierealne daty serwisów i opłat w treści ogłoszenia (daty z przyszłości)"
+    ],
+    "summary": "Bardzo atrakcyjna oferta rzadkiej wersji Edition 1 z polskiego salonu, sprzedawana z pełną fakturą VAT 23% i bogatą historią serwisową. Przed zakupem należy jednak wyjaśnić rozbieżność w cenie oraz skorygować mylne daty wpisów serwisowych.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T05:43:07"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6InbIw.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 530e",
+    "price": 87000,
+    "year": 2020,
+    "mileage": 173000,
+    "power_hp": 292,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak faktury VAT 23% (sprzedaż przez osobę prywatną)",
+      "Pojazd sprowadzony ze Szwecji (warto sprawdzić historię w szwedzkiej bazie Transportstyrelsen)"
+    ],
+    "summary": "Prywatna, dobrze wyposażona hybryda plug-in ze świeżym serwisem w polskim ASO BMW. Samochód bezwypadkowy i zarejestrowany w Polsce, stanowiący atrakcyjną ofertę dla klienta indywidualnego.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T05:43:07"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Incyv.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 3.0 TDI DPF quattro S tronic",
+    "price": 56900,
+    "year": 2014,
+    "mileage": 265500,
+    "power_hp": 245,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak numeru VIN bezpośrednio w treści ogłoszenia"
+    ],
+    "summary": "Prywatna oferta z bogatym wyposażeniem oraz informacją o bieżącym serwisie olejowym skrzyni i dyferencjałów. Przy przebiegu ponad 265 tys. km w silniku 3.0 TDI i skrzyni S tronic kluczowa będzie weryfikacja stanu rozrządu oraz historii pojazdu z Niemiec.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T05:43:07"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6In9Jj.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d xDrive Sport Line sport",
+    "price": 64900,
+    "year": 2018,
+    "mileage": 269950,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wymieniona skrzynia biegów i regenerowany reduktor VTG przy ~260 tys. km",
+      "Wysoki przebieg (blisko 270 tys. km)",
+      "Brak faktury VAT 23% (sprzedaż od osoby prywatnej)"
+    ],
+    "summary": "Pojazd z bogatym wyposażeniem i po kosztownych naprawach układu napędowego, jednak z dużym przebiegiem. Dobra propozycja dla szukających G31 z udokumentowanym serwisem, o ile potwierdzone zostaną faktury za wymianę skrzyni i VTG.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T05:43:07"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6Inc7K.html",
     "source": "otomoto",
     "title": "Audi Q5 2.0 TDI Quattro Sport S tronic",
