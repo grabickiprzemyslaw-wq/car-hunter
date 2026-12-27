@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6Incfj.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLA 45 AMG 4-Matic Edition 1",
+    "price": 74000,
+    "year": 2014,
+    "mileage": 199000,
+    "power_hp": 360,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes GLA 45 AMG w bogatej wersji Edition 1 i z deklarowanym bezwypadkowym stanem. Oferta jest atrakcyjna wizualnie, jednak brak pełnej faktury VAT 23% oraz ukryty numer VIN wymagają dokładnej weryfikacji historii pojazdu.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T00:53:53"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6InclW.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 530e xDrive Luxury Line sport",
+    "price": 85900,
+    "year": 2021,
+    "mileage": 268,
+    "power_hp": 292,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Rozbieżność w przebiegu pomiędzy nagłówkiem (268 km) a opisem (268 000 km)",
+      "Brak faktury VAT 23% (sprzedaż prywatna / umowa)"
+    ],
+    "summary": "BMW 530e z 2021 roku oferowane jest przez osobę prywatną w atrakcyjnej cenie, jednak wymaga wyjaśnienia kwestia przebiegu (w ogłoszeniu podano błędnie 268 km zamiast rzeczywistych 268 tys. km). Samochód posiada bogate wyposażenie i historię serwisową w ASO.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T00:53:53"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6InbHU.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 40 TDI Quattro Advanced S tronic",
+    "price": 9860,
+    "year": 2020,
+    "mileage": 140432,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o pełnej fakturze VAT 23%",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A5 Sportback z polskiego salonu, z potwierdzonym przebiegiem 140 432 km i napędem Quattro. Pojazd oferowany przez autoryzowanego partnera marek z dodatkową roczną gwarancją na najważniejsze podzespoły.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T00:53:53"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Incqg.html",
     "source": "otomoto",
     "title": "Volvo V90 B5 D AWD Inscription",
