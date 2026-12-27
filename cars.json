@@ -1,5 +1,109 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6Ine7K.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 250 4-Matic",
+    "price": 89900,
+    "year": 2019,
+    "mileage": 158800,
+    "power_hp": 211,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Mercedes GLC 250 4-Matic z polskiego salonu, od pierwszego właściciela i z pełną historią ASO. Oferta wydaje się bardzo atrakcyjna, choć sprzedający wystawia fakturę VAT-marża.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T20:33:42"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/zadbane-volvo-xc60-CID5-ID1cVkCc.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 90000,
+    "year": 2018,
+    "mileage": 154000,
+    "power_hp": 250,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "brak numeru VIN w ogłoszeniu",
+      "umowa kupna-sprzedaży (brak faktury VAT 23%)"
+    ],
+    "summary": "Volvo XC60 w poszukiwanej wersji R-Design z polskiego salonu prezentuje się bardzo atrakcyjnie pod względem historii serwisowej i stanu wizualnego. Brak faktury VAT 23% oznacza zakup na umowę kupna-sprzedaży od osoby prywatnej.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T20:33:42"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6Ind25.html",
+    "source": "otomoto",
+    "title": "Audi A4 Avant",
+    "price": 59900,
+    "year": 2018,
+    "mileage": 182000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Import z Danii"
+    ],
+    "summary": "Audi A4 Avant z 2018 roku z silnikiem benzynowym o mocy 190 KM oferowane jest na fakturę VAT-marża. Samochód pochodzi z Danii, ale sprzedający deklaruje bezwypadkowość i możliwość sprawdzenia historii pojazdu.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T20:33:42"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6Ind3b.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 250 4Matic 7G-DCT Sport",
+    "price": 61999,
+    "year": 2015,
+    "mileage": 159999,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak pełnej informacji o rodzaju wystawianej faktury",
+      "Pełny numer VIN ukryty w ogłoszeniu"
+    ],
+    "summary": "Mercedes CLA 250 4Matic z bogatym wyposażeniem AMG i potwierdzonym przebiegiem z Niemiec. Auto prezentuje się atrakcyjnie, jednak przed zakupem warto zweryfikować stan techniczny oraz pełną historię pojazdu po numerze VIN.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T20:33:42"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/sprzedam-bmw-f11-520d-CID5-ID1aBx6c.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 48500,
+    "year": 2016,
+    "mileage": 236,
+    "power_hp": 192,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Bardzo niski przebieg w ogłoszeniu (236 km) wydaje się błędem wpisania",
+      "Brak informacji o pełnej historii serwisowej ASO w opisie"
+    ],
+    "summary": "BMW 520d F11 z 2016 roku oferowane jest przez osobę prywatną w rozsądnej cenie. Pojazd posiada bogate wyposażenie, jednak przed zakupem warto zweryfikować poprawność przebiegu oraz stan techniczny.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T20:33:42"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Inc55.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 50 TFSI e Quattro S tronic",
@@ -636,89 +740,5 @@
     "summary": "Audi A5 Sportback z polskiego salonu, z potwierdzonym przebiegiem 140 432 km i napędem Quattro. Pojazd oferowany przez autoryzowanego partnera marek z dodatkową roczną gwarancją na najważniejsze podzespoły.",
     "added_at": "2026-12-27",
     "last_seen": "2026-12-27T00:53:53"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Incqg.html",
-    "source": "otomoto",
-    "title": "Volvo V90 B5 D AWD Inscription",
-    "price": 73170,
-    "year": 2022,
-    "mileage": 186000,
-    "power_hp": 235,
-    "score": 47,
-    "fv23": true,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena w nagłówku to kwota netto (cena brutto wynosi 89 999 zł)",
-      "Bardzo wysoki przebieg (186 000 km) jak na rocznik 2022"
-    ],
-    "summary": "Pojazd z polskiego salonu od pierwszego właściciela z pełną historią ASO i fakturą VAT 23%. Mimo wysokiego przebiegu autostradowego oferta jest przejrzysta i zawiera roczną gwarancję w cenie.",
-    "added_at": "2026-12-26",
-    "last_seen": "2026-12-26T20:32:37"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6Inal4.html",
-    "source": "otomoto",
-    "title": "Audi A5 Sportback 2.0 TFSI quattro S tronic sport",
-    "price": 86900,
-    "year": 2018,
-    "mileage": 108000,
-    "power_hp": 252,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Data pierwszej rejestracji 1 stycznia może wskazywać na import z USA",
-      "Brak informacji o fakturze VAT (prawdopodobnie umowa K/S)"
-    ],
-    "summary": "Bogato wyposażona wersja Sportback z napędem quattro oraz deklarowanym serwisem w ASO. Przed zakupem zaleca się weryfikację historii pojazdu pod kątem potencjalnego importu zza oceanu.",
-    "added_at": "2026-12-26",
-    "last_seen": "2026-12-26T20:32:37"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6Inc8E.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa A 250 7G-DCT AMG Line",
-    "price": 73999,
-    "year": 2020,
-    "mileage": 200000,
-    "power_hp": 224,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT marża",
-      "Wysoki przebieg (200 000 km) jak na 4-letnie auto"
-    ],
-    "summary": "Bogato wyposażony egzemplarz z deklarowaną bezwypadkowością i udokumentowaną historią ASO, świeżo sprowadzony z Niemiec. Przed zakupem warto zweryfikować stan podzespołów z racji sporego przebiegu oraz formę sprzedaży na VAT marżę.",
-    "added_at": "2026-12-26",
-    "last_seen": "2026-12-26T20:32:37"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Inc8l.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 1.8 TFSI ultra S tronic",
-    "price": 52900,
-    "year": 2016,
-    "mileage": 219000,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%",
-      "Status osoby prywatnej przy jednoczesnym wystawianiu faktury VAT-marża (niezarejestrowany handel)"
-    ],
-    "summary": "Pojazd z holenderskiego importu z deklarowaną bezwypadkowością, serwisem ASO i dobrym wyposażeniem, m.in. nagłośnieniem Bose i dachem panoramicznym. Warto zweryfikować historię zagraniczną pojazdu oraz status prawny sprzedawcy.",
-    "added_at": "2026-12-26",
-    "last_seen": "2026-12-26T20:32:37"
   }
 ]
