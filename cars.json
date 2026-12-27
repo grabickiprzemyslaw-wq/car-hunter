@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/bmw-f11-3-0-individual-CID5-ID1dRj0t.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 40999,
+    "year": 2014,
+    "mileage": 316000,
+    "power_hp": 258,
+    "score": 2,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "brak numeru VIN",
+      "bardzo lakoniczny opis bez historii serwisowej",
+      "wysoki przebieg (316 000 km)"
+    ],
+    "summary": "Pojazd pochodzi z importu z Niemiec i posiada dość wysoki przebieg, typowy dla 10-letniego diesla. Ogłoszenie zawiera znikomy opis bez wzmianki o historii serwisowej i stanie kluczowych podzespołów.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T18:40:35"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc90-2016r-2-0-t6-320km-4wd-CID5-ID1dclvf.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 79001,
+    "year": 2016,
+    "mileage": 209000,
+    "power_hp": 320,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T18:40:35"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IndxE.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
