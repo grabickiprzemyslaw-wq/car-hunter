@@ -1,5 +1,107 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6Ind2g.html",
+    "source": "otomoto",
+    "title": "Jaguar XF 25d AWD R-Sport",
+    "price": 49900,
+    "year": 2018,
+    "mileage": 90226,
+    "power_hp": 240,
+    "score": 47,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Jaguar XF Sportbrake w wersji R-Sport z napędem AWD i bogatym wyposażeniem prezentuje się atrakcyjnie wizualnie. Sprzedaż na podstawie faktury VAT-marża oznacza jednak brak możliwości odliczenia pełnego podatku VAT.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T15:39:12"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-f11-3-0-individual-CID5-ID1dRj0t.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 40999,
+    "year": 2014,
+    "mileage": 316000,
+    "power_hp": 258,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak informacji o pełnej fakturze VAT 23%",
+      "Oferta od osoby prywatnej, brak szczegółowej historii ASO w opisie"
+    ],
+    "summary": "Oferta dotyczy BMW F11 3.0 z 2014 roku o mocy 258 KM sprowadzonego z Niemiec. Samochód oznaczony jest jako nieuszkodzony, jednak przed zakupem warto dokładnie zweryfikować jego stan techniczny i historię pojazdu.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T15:39:12"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6InbpM.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 40 TDI mHEV S tronic",
+    "price": 98999,
+    "year": 2020,
+    "mileage": 99500,
+    "power_hp": 204,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Samochód sprowadzony z Niemiec przez osobę prywatną",
+      "Brak jasnej informacji o pełnej fakturze VAT 23%"
+    ],
+    "summary": "Audi A6 Avant z 2020 roku z niskim przebiegiem i dieslem o mocy 204 KM prezentuje się atrakcyjnie wizualnie. Pojazd jest zarejestrowany w Polsce, bezwypadkowy i nie wymaga wkładu finansowego według opisu sprzedającego.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T15:39:12"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6IndO4.html",
+    "source": "otomoto",
+    "title": "Jaguar XF 2.2 D Premium Luxury",
+    "price": 24800,
+    "year": 2014,
+    "mileage": 260000,
+    "power_hp": 200,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Samochód sprowadzony z Niemiec - do rejestracji",
+      "Brak widocznego numeru VIN w ogłoszeniu",
+      "Brak pełnej faktury VAT 23%"
+    ],
+    "summary": "Atrakcyjnie wyceniony Jaguar XF z 2014 roku w wersji kombi i z bogatym wyposażeniem. Auto jest świeżo sprowadzone z Niemiec, co wiąże się z koniecznością opłacenia rejestracji i zweryfikowania historii pojazdu.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T15:39:12"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc90-t6-momentum-2020-r-7-osobowe-CID5-ID1dDtvr.html?search_reason=search%7Cpromoted",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 89600,
+    "year": 2020,
+    "mileage": 200000,
+    "power_hp": 316,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T15:39:12"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IncY3.html",
     "source": "otomoto",
     "title": "Audi A4 Avant 2.0 TDI Quattro S tronic",
@@ -469,26 +571,5 @@
     "summary": "",
     "added_at": "2026-12-26",
     "last_seen": "2026-12-26T19:45:08"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-v40-2-0-d4-190km-alum-skora-navi-full-CID5-ID1dG4KP.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 32500,
-    "year": 2014,
-    "mileage": 201213,
-    "power_hp": 190,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Auto sprowadzone z zagranicy (brak pełnej historii ASO w Polsce)"
-    ],
-    "summary": "Volvo V40 z mocnym silnikiem D4 oferuje bogate wyposażenie i jest gotowe do rejestracji. Należy jednak pamiętać, że pojazd pochodzi z importu i jest sprzedawany na fakturę VAT-marża.",
-    "added_at": "2026-12-26",
-    "last_seen": "2026-12-26T12:44:46"
   }
 ]
