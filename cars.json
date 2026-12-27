@@ -1,5 +1,88 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6Infjm.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 250 e 8G-DCT Progressive Line Advanced",
+    "price": 89900,
+    "year": 2022,
+    "mileage": 158220,
+    "power_hp": 218,
+    "score": 40,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Oferta finansowania bez BIK i KRD",
+      "Brak numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes CLA 250e z polskiego serwisu w bogatej wersji wyposażenia i z pełną fakturą VAT 23%. Atrakcyjna oferta, jednak nietypowe opcje finansowania bez BIK wymagają ostrożności i weryfikacji historii pojazdu.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T21:32:36"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Ine9Q.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 3.0 TDI quattro S tronic",
+    "price": 75000,
+    "year": 2016,
+    "mileage": 184020,
+    "power_hp": 272,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Sprzedaż przez osobę prywatną (brak pełnej faktury VAT 23%)"
+    ],
+    "summary": "Audi A6 Avant z 2016 roku z mocnym silnikiem 3.0 TDI i napędem quattro prezentuje się jako ciekawa oferta z bogatym wyposażeniem. Samochód jest zarejestrowany w Polsce i ma deklarowany bezwypadkowy stan, jednak przed zakupem warto dokładnie zweryfikować jego historię oraz stan techniczny.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T21:32:36"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6IneP2.html",
+    "source": "otomoto",
+    "title": "Volvo V90",
+    "price": 59500,
+    "year": 2017,
+    "mileage": 232230,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Volvo V90 z 2017 roku z polskiego rejestru ma udokumentowany przebieg oraz bogate wyposażenie, w tym systemy bezpieczeństwa i Full LED. Oferta jest ciekawa, jednak sprzedaż odbywa się na zasadzie VAT marża.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T21:32:36"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6InbQj.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 250 4-Matic",
+    "price": 54900,
+    "year": 2018,
+    "mileage": 328100,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Bardzo wysoki przebieg jak na rocznik (ponad 328 tys. km)",
+      "Błędna data pierwszej rejestracji w opisie sprzedającego (rok 2027)"
+    ],
+    "summary": "Mercedes GLC 250 z polskiego salonu i od pierwszego właściciela z pełną historią w ASO. Oferta wydaje się ciekawa ze względu na bezwypadkowość i krajowe pochodzenie, jednak wymaga dokładnej weryfikacji stanu technicznego przy tak dużym przebiegu.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T21:32:36"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6Ine7K.html",
     "source": "otomoto",
     "title": "Mercedes-Benz GLC 250 4-Matic",
