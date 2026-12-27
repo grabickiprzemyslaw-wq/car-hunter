@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a3-sportback-ID6Indso.html",
+    "source": "otomoto",
+    "title": "Audi A3 Sportback 1.4 TFSI e-tron",
+    "price": 46900,
+    "year": 2016,
+    "mileage": 177000,
+    "power_hp": 204,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Pojazd sprowadzony, jeszcze niezarejestrowany w Polsce",
+      "Sprzedaż na fakturę VAT-Marża",
+      "Brak bezpośrednio podanego numeru VIN w treści ogłoszenia"
+    ],
+    "summary": "Zadbane Audi A3 e-tron deklarowane jako bezwypadkowe z historią serwisową w ASO. Samochód pochodzi z importu i jest sprzedawany na fakturę VAT-Marża, dlatego warto zweryfikować jego historię zagraniczną przed zakupem.",
+    "added_at": "2026-12-27",
+    "last_seen": "2026-12-27T22:35:44"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6Infjm.html",
     "source": "otomoto",
     "title": "Mercedes-Benz CLA 250 e 8G-DCT Progressive Line Advanced",
