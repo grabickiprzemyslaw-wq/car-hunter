@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc90-momentum-7-osobowa-CID5-ID1dNSXz.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 77500,
+    "year": 2016,
+    "mileage": 221500,
+    "power_hp": 320,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Import z Kanady",
+      "Brak pełnej faktury VAT 23%"
+    ],
+    "summary": "Volvo XC90 z 2016 roku z silnikiem benzynowym o mocy 320 KM w wersji 7-osobowej Momentum. Pojazd sprowadzony z Kanady jako nieuszkodzony, sprzedawany przez osobę prywatną.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T17:46:28"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6InhM8.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback",
+    "price": 39900,
+    "year": 2015,
+    "mileage": 207000,
+    "power_hp": 190,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T17:46:28"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-allroad-ID6IniI5.html",
     "source": "otomoto",
     "title": "Audi A6 Allroad 3.0 TDI Quattro Tiptr",
@@ -965,108 +1004,5 @@
     "summary": "",
     "added_at": "2026-12-27",
     "last_seen": "2026-12-27T18:40:35"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6IndxE.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
-    "price": 74900,
-    "year": 2015,
-    "mileage": 230000,
-    "power_hp": 272,
-    "score": 43,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Błędne daty w ogłoszeniu (rok 2026)",
-      "Rozbieżność: sprzedawca to firma leasingowa, a opis mówi o użytkowaniu prywatnym",
-      "Brak wyraźnego potwierdzenia faktury VAT 23% przy sprzedaży przez firmę"
-    ],
-    "summary": "Bardzo atrakcyjna oferta Audi z polskiego salonu, z udokumentowaną historią i częstymi wymianami oleju co 7 tys. km. Samochód posiada bogate wyposażenie S-line, reflektory Matrix oraz deklarowany oryginalny lakier.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T17:31:44"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-rdesign-CID5-ID1dN7q7.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 99999,
-    "year": 2017,
-    "mileage": 203000,
-    "power_hp": 225,
-    "score": 32,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Cena wydaje się niska jak na model XC90 z 2017 roku w wersji R-Design"
-    ],
-    "summary": "Samochód z polskiego salonu, regularnie serwisowany w ASO Volvo, co jest dużym atutem. Oferta od osoby prywatnej z kompletną historią serwisową i ważnymi opłatami.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T17:31:44"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Ineoi.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 530d Modern Line",
-    "price": 47900,
-    "year": 2015,
-    "mileage": 300000,
-    "power_hp": 258,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Bardzo wysoki przebieg (300 000 km)",
-      "Błędna data dołączenia sprzedawcy do serwisu (2026)",
-      "Brak informacji o pełnej fakturze VAT 23% przy ofercie firmowej"
-    ],
-    "summary": "Bogato wyposażony egzemplarz z udokumentowaną wymianą rozrządu, co jest kluczowe przy tym przebiegu. Samochód pochodzi z importu, ale posiada historię serwisową w ASO i jest zarejestrowany w kraju.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T17:31:44"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6Inebo.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz Klasa E 220 d 9G-TRONIC Avantgarde",
-    "price": 59500,
-    "year": 2016,
-    "mileage": 273200,
-    "power_hp": 194,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Wysoki przebieg (273 200 km)",
-      "Brak informacji o udokumentowanej historii serwisowej w ASO"
-    ],
-    "summary": "Zadbany Mercedes W213 z deklarowanym oryginalnym lakierem i bogatym wyposażeniem Avantgarde. Cena adekwatna do wysokiego przebiegu, auto zarejestrowane w Polsce od prywatnego właściciela.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T17:31:44"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/2-0t5-245km-inscription-long-4x4-z-malym-przebiegiem-60-000km-CID5-ID1dMMeb.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 61500,
-    "year": 2018,
-    "mileage": 60800,
-    "power_hp": 245,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T17:31:44"
   }
 ]
