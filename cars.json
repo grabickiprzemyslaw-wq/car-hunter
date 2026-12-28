@@ -1,5 +1,85 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IncQP.html",
+    "source": "otomoto",
+    "title": "Audi Q5",
+    "price": 85854,
+    "year": 2018,
+    "mileage": 216000,
+    "power_hp": 252,
+    "score": 67,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi Q5 w bogatej wersji S-Line z pełną historią serwisową w ASO oraz fakturą VAT 23%. Atrakcyjna oferta dla osób szukających bezwypadkowego egzemplarza z pewnego źródła.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T00:58:13"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IneX6.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 300 d 9G-TRONIC AMG Line",
+    "price": 75900,
+    "year": 2019,
+    "mileage": 187500,
+    "power_hp": 245,
+    "score": 57,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura marża zamiast pełnego VAT 23%"
+    ],
+    "summary": "Mercedes C 300 d z bogatym wyposażeniem AMG Line i nagłośnieniem Burmester prezentuje się jako atrakcyjna oferta. Atutem jest pełna historia z ASO MB oraz fakt, że samochód jest bezwypadkowy i zarejestrowany w Polsce.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T00:58:13"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v60-2-4-d6-hybrid-283km-awd-led-xenon-kamera-cofania-zarejestrowane-CID5-ID1dME8W.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 33999,
+    "year": 2014,
+    "mileage": 221000,
+    "power_hp": 283,
+    "score": 18,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Auto świeżo sprowadzone i zarejestrowane w Polsce (brak dłuższej historii krajowej)"
+    ],
+    "summary": "Volvo V60 z oszczędnym napędem hybrydowym i bogatym wyposażeniem Summum prezentuje się dobrze i ma jawny numer VIN. Sprzedaż odbywa się jednak na podstawie faktury VAT-marża, a auto zostało dopiero co sprowadzone.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T00:58:13"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IncXW.html",
+    "source": "otomoto",
+    "title": "Audi Q5 2.0 TDI clean diesel Quattro",
+    "price": 62700,
+    "year": 2014,
+    "mileage": 168325,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak jawnego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi Q5 z 2014 roku oferuje bogate wyposażenie oraz napęd Quattro i moc 190 KM. Należy jednak pamiętać, że pojazd sprzedawany jest w formule VAT marża i wymaga dokładnego sprawdzenia stanu technicznego oraz historii pojazdu.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T00:58:13"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a3-sportback-ID6Indso.html",
     "source": "otomoto",
     "title": "Audi A3 Sportback 1.4 TFSI e-tron",
@@ -782,68 +862,5 @@
     "summary": "Audi A6 Avant z mocnym silnikiem 3.0 BiTDI i bogatym wyposażeniem S-line, zarejestrowane w Polsce z przebiegiem 309 tys. km. Oferta wydaje się interesująca dla szukających dynamicznego kombi klasy premium.",
     "added_at": "2026-12-27",
     "last_seen": "2026-12-27T02:48:18"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6Incfj.html",
-    "source": "otomoto",
-    "title": "Mercedes-Benz GLA 45 AMG 4-Matic Edition 1",
-    "price": 74000,
-    "year": 2014,
-    "mileage": 199000,
-    "power_hp": 360,
-    "score": 35,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "VAT marża zamiast pełnej faktury VAT 23%",
-      "Brak jawnego numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Mercedes GLA 45 AMG w bogatej wersji Edition 1 i z deklarowanym bezwypadkowym stanem. Oferta jest atrakcyjna wizualnie, jednak brak pełnej faktury VAT 23% oraz ukryty numer VIN wymagają dokładnej weryfikacji historii pojazdu.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T00:53:53"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6InclW.html",
-    "source": "otomoto",
-    "title": "BMW Seria 5 530e xDrive Luxury Line sport",
-    "price": 85900,
-    "year": 2021,
-    "mileage": 268,
-    "power_hp": 292,
-    "score": 28,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Rozbieżność w przebiegu pomiędzy nagłówkiem (268 km) a opisem (268 000 km)",
-      "Brak faktury VAT 23% (sprzedaż prywatna / umowa)"
-    ],
-    "summary": "BMW 530e z 2021 roku oferowane jest przez osobę prywatną w atrakcyjnej cenie, jednak wymaga wyjaśnienia kwestia przebiegu (w ogłoszeniu podano błędnie 268 km zamiast rzeczywistych 268 tys. km). Samochód posiada bogate wyposażenie i historię serwisową w ASO.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T00:53:53"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6InbHU.html",
-    "source": "otomoto",
-    "title": "Audi A5 Sportback 40 TDI Quattro Advanced S tronic",
-    "price": 9860,
-    "year": 2020,
-    "mileage": 140432,
-    "power_hp": 190,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak jasnej informacji o pełnej fakturze VAT 23%",
-      "Brak numeru VIN w ogłoszeniu"
-    ],
-    "summary": "Audi A5 Sportback z polskiego salonu, z potwierdzonym przebiegiem 140 432 km i napędem Quattro. Pojazd oferowany przez autoryzowanego partnera marek z dodatkową roczną gwarancją na najważniejsze podzespoły.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T00:53:53"
   }
 ]
