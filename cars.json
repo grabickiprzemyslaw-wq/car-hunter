@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Ind04.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d",
+    "price": 64900,
+    "year": 2018,
+    "mileage": 204563,
+    "power_hp": 190,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Import z Danii (brak polskiego salonu)",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Używane BMW Seria 5 (G31) z 2018 roku z oszczędnym silnikiem diesla i przebiegiem ponad 200 tys. km. Oferta wystawiona na fakturę VAT marża, co oznacza brak możliwości odliczenia pełnego VAT-u przez firmy.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T02:05:47"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6IncQP.html",
     "source": "otomoto",
     "title": "Audi Q5",
