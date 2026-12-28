@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6InhfI.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 1.8 TFSI ultra S tronic",
+    "price": 54900,
+    "year": 2016,
+    "mileage": 258100,
+    "power_hp": 190,
+    "score": 35,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi A6 Avant z 2016 roku z silnikiem 1.8 TFSI o mocy 190 KM oferuje bogate wyposażenie, w tym nagłośnienie BOSE, kamerę cofania i fotele elektryczne z pamięcią. Pojazd ma udokumentowaną historię (serwisowany w ASO, bezwypadkowy) oraz dodatkową gwarancję do kwietnia 2027 roku.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T14:03:36"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-a-ID6Iniap.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa A 250 7G-DCT",
+    "price": 7350,
+    "year": 2018,
+    "mileage": 153965,
+    "power_hp": 224,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak informacji o pełnej fakturze VAT 23%",
+      "Import z Niemiec"
+    ],
+    "summary": "Mercedes-Benz Klasa A 250 z 2018 roku oferuje bogate wyposażenie oraz deklarowany bezwypadkowy stan. Przed zakupem warto zweryfikować historię pojazdu oraz stan techniczny.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T14:03:36"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-s-ID6InhfL.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa S",
+    "price": 49900,
+    "year": 0,
+    "mileage": 111500,
+    "power_hp": 224,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Sprowadzony ze Stanów Zjednoczonych",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Klasyczny Mercedes S420 SEL (W126) z 1989 roku sprowadzony ze USA, z przebiegiem 111 500 km. Oferta nie zawiera informacji o pełnej fakturze VAT 23%, a auto wymaga dokładnego sprawdzenia stanu technicznego przed zakupem.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T14:03:36"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6Inhad.html",
     "source": "otomoto",
     "title": "Audi A5 Sportback",
