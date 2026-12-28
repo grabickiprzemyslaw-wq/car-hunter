@@ -1,5 +1,150 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-q5-ID6InhFX.html",
+    "source": "otomoto",
+    "title": "Audi Q5 40 TDI Quattro S tronic",
+    "price": 81300,
+    "year": 2020,
+    "mileage": 145000,
+    "power_hp": 190,
+    "score": 60,
+    "fv23": true,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Audi Q5 z polskiego salonu od pierwszego właściciela z pełną historią serwisową i fakturą VAT 23%. Atrakcyjna oferta z pewnego źródła bez widocznych zastrzeżeń w ogłoszeniu.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T15:50:09"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6InhnP.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 50 TFSI e Quattro S tronic",
+    "price": 95000,
+    "year": 2021,
+    "mileage": 213000,
+    "power_hp": 299,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jawnego numeru VIN w ogłoszeniu",
+      "Brak informacji o wystawianiu faktury VAT 23%"
+    ],
+    "summary": "Audi A6 Avant z bogatym wyposażeniem (fotele z masażem, Matrix LED, Head-Up) oraz potwierdzoną historią serwisową w ASO. Oferta wydaje się interesująca, jednak przed zakupem warto zweryfikować stan techniczny napędu hybrydowego oraz sprawdzić pełną historię pojazdu po numerze VIN.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T15:50:09"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6IngfW.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa C 220 d mHEV Avantgarde",
+    "price": 78666,
+    "year": 2023,
+    "mileage": 190000,
+    "power_hp": 200,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Faktura VAT-marża zamiast pełnej faktury 23%",
+      "Import z Danii przy wysokim przebiegu (190 000 km)"
+    ],
+    "summary": "Mercedes klasy C z rocznika 2023 ma wysoki jak na swój wiek przebieg 190 tys. km, ale jest serwisowany w ASO i bezwypadkowy. Oferta wiąże się jednak z fakturą VAT-marża oraz pochodzeniem z Danii.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T15:50:09"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-seria-5-f10-f11-lift-lci-2-0d-520d-xdrive-b47-190-km-sporty-automat-4x4-panorama-webasto-keyless-hifi-zamiana-CID5-ID1dNJTM.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 44900,
+    "year": 2015,
+    "mileage": 307000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury 23%",
+      "wysoki przebieg (307 000 km)"
+    ],
+    "summary": "BMW 520d z popularnym silnikiem B47 i bogatym wyposażeniem, sprowadzone z Niemiec. Samochód posiada potwierdzony przebieg oraz historię serwisową, jednak sprzedawany jest na fakturę VAT-marża.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T15:50:09"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/bmw-525d-touring-lci-luxury-salonpl-bezwypadkowy-adaptive-led-hak-CID5-ID1d7oQr.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 48900,
+    "year": 2014,
+    "mileage": 308000,
+    "power_hp": 250,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Oferta od osoby prywatnej (brak faktury VAT 23% / umowa kupna-sprzedaży)",
+      "Modyfikacja mocy (chiptuning)",
+      "Wysoki przebieg (ponad 300 tys. km)"
+    ],
+    "summary": "BMW 525d Touring LCI to zadbany egzemplarz z polskiego salonu i po chiptuningu na 250 KM, wyposażony w bogaty pakiet dodatków. Wysoki przebieg oraz modyfikacje oprogramowania wymagają jednak dokładnej weryfikacji stanu technicznego przed zakupem.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T15:50:09"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6InhzD.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad 2.0 TDI Quattro S tronic",
+    "price": 79999,
+    "year": 2018,
+    "mileage": 166910,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Faktura VAT marża zamiast pełnego VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A4 Allroad z 2018 roku z bogatym wyposażeniem (Webasto, Matrix/Full LED, Virtual Cockpit) i pewnym napędem Quattro. Oferta pochodzi od komisu, a auto zostało świeżo sprowadzone z Niemiec i zarejestrowane w kraju.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T15:50:09"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc60-summum-CID5-ID1dNKzI.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 46900,
+    "year": 2015,
+    "mileage": 248,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Sprzedaż na umowę (brak FV)",
+      "Brak historii ASO w opisie"
+    ],
+    "summary": "Volvo XC60 z 2015 roku w wersji Summum z bogatym wyposażeniem i nowym rozrządem. Pojazd sprzedawany jest przez osobę prywatną na umowę kupna-sprzedaży.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T15:50:09"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6InhfI.html",
     "source": "otomoto",
     "title": "Audi A6 Avant 1.8 TFSI ultra S tronic",
@@ -924,107 +1069,5 @@
     "summary": "Bardzo bogato wyposażony egzemplarz z udokumentowaną historią w ASO i wykonanym kluczowym serwisem rozrządu oraz skrzyni. Zakup odbywa się na fakturę VAT-Marża, a cena w nagłówku zawiera ewidentną pomyłkę (powinno być 71 900 zł).",
     "added_at": "2026-12-27",
     "last_seen": "2026-12-27T16:36:25"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6Ind2g.html",
-    "source": "otomoto",
-    "title": "Jaguar XF 25d AWD R-Sport",
-    "price": 49900,
-    "year": 2018,
-    "mileage": 90226,
-    "power_hp": 240,
-    "score": 47,
-    "fv23": false,
-    "acoustic_glass": true,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Faktura VAT-marża zamiast pełnego VAT 23%"
-    ],
-    "summary": "Jaguar XF Sportbrake w wersji R-Sport z napędem AWD i bogatym wyposażeniem prezentuje się atrakcyjnie wizualnie. Sprzedaż na podstawie faktury VAT-marża oznacza jednak brak możliwości odliczenia pełnego podatku VAT.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T15:39:12"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/bmw-f11-3-0-individual-CID5-ID1dRj0t.html?search_reason=search%7Corganic",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 40999,
-    "year": 2014,
-    "mileage": 316000,
-    "power_hp": 258,
-    "score": 12,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Brak informacji o pełnej fakturze VAT 23%",
-      "Oferta od osoby prywatnej, brak szczegółowej historii ASO w opisie"
-    ],
-    "summary": "Oferta dotyczy BMW F11 3.0 z 2014 roku o mocy 258 KM sprowadzonego z Niemiec. Samochód oznaczony jest jako nieuszkodzony, jednak przed zakupem warto dokładnie zweryfikować jego stan techniczny i historię pojazdu.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T15:39:12"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6InbpM.html",
-    "source": "otomoto",
-    "title": "Audi A6 Avant 40 TDI mHEV S tronic",
-    "price": 98999,
-    "year": 2020,
-    "mileage": 99500,
-    "power_hp": 204,
-    "score": 5,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Samochód sprowadzony z Niemiec przez osobę prywatną",
-      "Brak jasnej informacji o pełnej fakturze VAT 23%"
-    ],
-    "summary": "Audi A6 Avant z 2020 roku z niskim przebiegiem i dieslem o mocy 204 KM prezentuje się atrakcyjnie wizualnie. Pojazd jest zarejestrowany w Polsce, bezwypadkowy i nie wymaga wkładu finansowego według opisu sprzedającego.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T15:39:12"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6IndO4.html",
-    "source": "otomoto",
-    "title": "Jaguar XF 2.2 D Premium Luxury",
-    "price": 24800,
-    "year": 2014,
-    "mileage": 260000,
-    "power_hp": 200,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Samochód sprowadzony z Niemiec - do rejestracji",
-      "Brak widocznego numeru VIN w ogłoszeniu",
-      "Brak pełnej faktury VAT 23%"
-    ],
-    "summary": "Atrakcyjnie wyceniony Jaguar XF z 2014 roku w wersji kombi i z bogatym wyposażeniem. Auto jest świeżo sprowadzone z Niemiec, co wiąże się z koniecznością opłacenia rejestracji i zweryfikowania historii pojazdu.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T15:39:12"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-t6-momentum-2020-r-7-osobowe-CID5-ID1dDtvr.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 89600,
-    "year": 2020,
-    "mileage": 200000,
-    "power_hp": 316,
-    "score": -1,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [],
-    "summary": "",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T15:39:12"
   }
 ]
