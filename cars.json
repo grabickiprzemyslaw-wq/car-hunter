@@ -1,5 +1,69 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-s-ID6InepN.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz Klasa S 350 d 4-Matic L 9G-TRONIC",
+    "price": 93900,
+    "year": 2016,
+    "mileage": 284119,
+    "power_hp": 286,
+    "score": 28,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Wysoki przebieg (ponad 284 tys. km)"
+    ],
+    "summary": "Mercedes klasy S z polskiego salonu z bogatym wyposażeniem, w tym ogrzewanymi i wentylowanymi fotelami z masażem oraz zawieszeniem pneumatycznym. Oferta wymaga jednak akceptacji wysokiego przebiegu oraz zakupu na podstawie faktury VAT marża.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T10:57:20"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6In0kh.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz CLA 220 4-Matic AMG Line 7G-DCT",
+    "price": 9900,
+    "year": 2019,
+    "mileage": 84160,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Podejrzanie niska cena (9900 zł) w stosunku do rynkowej wartości rocznika i wersji",
+      "Brak jasnej informacji o rodzaju wystawianej faktury"
+    ],
+    "summary": "Oferowany Mercedes-Benz CLA 220 4-Matic AMG Line z 2019 roku pochodzi z polskiego salonu i ma bogate wyposażenie oraz udokumentowany przebieg. Należy jednak zachować szczególną ostrożność ze względu na bardzo niską cenę w ogłoszeniu.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T10:57:20"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volbo-v40-d4-2-0-bi-turbo-CID5-ID1dOhgy.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 33500,
+    "year": 2014,
+    "mileage": 290000,
+    "power_hp": 220,
+    "score": 2,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Zmodyfikowane oprogramowanie silnika (chiptuning)",
+      "Wyprogramowany układ EGR",
+      "Umowa kupna-sprzedaży od osoby prywatnej (brak Faktury VAT)"
+    ],
+    "summary": "Volvo V40 w bogatej wersji Summum z mocniejszym silnikiem i wymienionym rozrządem, sprzedawane przez osobę prywatną. Modyfikacje oprogramowania (chip i usunięty EGR) mogą jednak wymagać dokładniejszej weryfikacji stanu technicznego.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T10:57:20"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a8-ID6IndvS.html",
     "source": "otomoto",
     "title": "Audi A8 3.0 TDI DPF clean quattro tiptronic",
