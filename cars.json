@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IndXn.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLC 250 d 4-Matic",
+    "price": 80000,
+    "year": 2015,
+    "mileage": 306000,
+    "power_hp": 204,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Umowa kupna-sprzedaży (brak faktury)",
+      "Wysoki przebieg (306 000 km)"
+    ],
+    "summary": "Mercedes GLC pochodzi z polskiego salonu i jest bezwypadkowy, co jest dużym plusem. Niemniej jednak, wysoki przebieg rzędu 306 000 km wymaga dokładnego sprawdzenia stanu technicznego przed zakupem.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T09:00:03"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-v60-r-design-d4-rica-250ps-automat-po-duzym-serwisie-CID5-ID1dwAgi.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 43900,
+    "year": 2018,
+    "mileage": 272000,
+    "power_hp": 252,
+    "score": 12,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Umowa kupna-sprzedaży (brak faktury VAT)",
+      "Modyfikacja oprogramowania silnika i skrzyni biegów (chiptuning)"
+    ],
+    "summary": "Volvo V60 R-Design z mocno doinwestowanym serwisem i podniesioną mocą do 252 KM. Sprzedawane przez osobę prywatną z kompletem kół letnich i zimowych.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T09:00:03"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a3-sportback-ID6Inc68.html",
     "source": "otomoto",
     "title": "Audi A3 Sportback 2.0 TFSI quattro S tronic sport",
@@ -699,48 +741,5 @@
     "summary": "",
     "added_at": "2026-12-27",
     "last_seen": "2026-12-27T15:39:12"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IncY3.html",
-    "source": "otomoto",
-    "title": "Audi A4 Avant 2.0 TDI Quattro S tronic",
-    "price": 69700,
-    "year": 2017,
-    "mileage": 211589,
-    "power_hp": 190,
-    "score": 0,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "Sprzedaż na fakturę VAT marża",
-      "Brak bezpośrednio podanego numeru VIN w treści",
-      "Brak informacji o salonowym pochodzeniu z Polski"
-    ],
-    "summary": "Audi A4 B9 z poszukiwanym napędem Quattro, automatyczną skrzynią i bogatym wyposażeniem (w tym Webasto i reflektory Full LED). Samochód jest zarejestrowany w Polsce i sprzedawany przez komis z gwarancją w cenie, jednak na fakturę VAT marża.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T08:43:26"
-  },
-  {
-    "url": "https://www.olx.pl/d/oferta/volvo-xc90-d5-awd-r-design-CID5-ID19CZxa.html?search_reason=search%7Cpromoted",
-    "source": "olx",
-    "title": "Powiadomienia",
-    "price": 77000,
-    "year": 2015,
-    "mileage": 178000,
-    "power_hp": 225,
-    "score": 22,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": true,
-    "red_flags": [
-      "Brak informacji o pełnej fakturze VAT 23%",
-      "Oferta od osoby prywatnej na umowę kupna-sprzedaży"
-    ],
-    "summary": "Volvo XC90 z polskiej sieci dealerskiej od drugiego właściciela. Oferta nie zawiera widocznych czerwonych flag, ale przed zakupem warto zweryfikować historię pojazdu w ASO.",
-    "added_at": "2026-12-27",
-    "last_seen": "2026-12-27T07:53:10"
   }
 ]
