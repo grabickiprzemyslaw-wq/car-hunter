@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6IngPU.html",
+    "source": "otomoto",
+    "title": "Jaguar XF 2.0 i4D AWD Portfolio",
+    "price": 44500,
+    "year": 2018,
+    "mileage": 239000,
+    "power_hp": 241,
+    "score": 42,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [],
+    "summary": "Atrakcyjna oferta Jaguara XF Sportbrake po wymianie rozrządu i z bogatym wyposażeniem Portfolio. Pojazd sprowadzony z Holandii, z potwierdzoną historią serwisową w ASO.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T11:47:52"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6Ing4t.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 3.0 TDI Quattro S tronic",
+    "price": 64900,
+    "year": 2016,
+    "mileage": 161103,
+    "power_hp": 218,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Samochód od handlarza (autokomis)"
+    ],
+    "summary": "Audi A6 Avant z 2016 roku z silnikiem 3.0 TDI i napędem Quattro prezentuje się jako zadbana oferta z przebiegiem 161 tys. km. Sprzedawca deklaruje bezwypadkowość i oryginalny lakier, jednak pojazd sprzedawany jest w formule VAT marża.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T11:47:52"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-s-ID6InepN.html",
     "source": "otomoto",
     "title": "Mercedes-Benz Klasa S 350 d 4-Matic L 9G-TRONIC",
