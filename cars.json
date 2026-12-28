@@ -1,5 +1,84 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6Inhad.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback",
+    "price": 69900,
+    "year": 2018,
+    "mileage": 200000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%"
+    ],
+    "summary": "Audi A5 Sportback z 2018 roku z silnikiem 2.0 TDI o mocy 190 KM wystawione jest w atrakcyjnej cenie. Sprzedawca deklaruje bezwypadkowość i oryginalny lakier, jednak auto sprzedawane jest na fakturę VAT-marża.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T12:56:05"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/volvo-v90-ID6Ing3s.html",
+    "source": "otomoto",
+    "title": "Volvo V90 D4 Geartronic Inscription",
+    "price": 64900,
+    "year": 2016,
+    "mileage": 207000,
+    "power_hp": 190,
+    "score": 25,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o formie sprzedaży (brak wzmianki o FV23 lub FV-Marża)"
+    ],
+    "summary": "Volvo V90 z 2016 roku w bogatej wersji Inscription, z udokumentowanym przebiegiem i bezwypadkową historią sprowadzoną z Belgii. Oferta wygląda obiecująco, jednak przed zakupem warto zweryfikować stan techniczny w niezależnej stacji diagnostycznej.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T12:56:05"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6InhHc.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback 2.0 TFSI quattro S tronic sport",
+    "price": 33500,
+    "year": 2019,
+    "mileage": 112294,
+    "power_hp": 252,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnych informacji o pełnej fakturze VAT 23%",
+      "Ukryty numer VIN w ogłoszeniu"
+    ],
+    "summary": "Audi A5 Sportback z 2019 roku prezentuje się atrakcyjnie dzięki bogatemu wyposażeniu, napędowi quattro oraz polskiemu pochodzeniu i serwisowaniu. Oferta wydaje się interesująca, jednak przed zakupem warto dokładnie zweryfikować stan techniczny oraz historię pojazdu.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T12:56:05"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/volvo-xc40-r-desing-polestar-CID5-ID1d6RbR.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 72900,
+    "year": 2019,
+    "mileage": 245000,
+    "power_hp": 250,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T12:56:05"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/jaguar-xf-ID6IngPU.html",
     "source": "otomoto",
     "title": "Jaguar XF 2.0 i4D AWD Portfolio",
