@@ -1,5 +1,48 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a8-ID6IndvS.html",
+    "source": "otomoto",
+    "title": "Audi A8 3.0 TDI DPF clean quattro tiptronic",
+    "price": 66900,
+    "year": 2014,
+    "mileage": 366000,
+    "power_hp": 258,
+    "score": 47,
+    "fv23": false,
+    "acoustic_glass": true,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wysoki przebieg (366 000 km)",
+      "Brak bezpośrednio podanego numeru VIN w treści"
+    ],
+    "summary": "Bardzo bogato skonfigurowany egzemplarz po liftingu z pakietem Audi Design Selection i deklarowaną historią serwisową ASO. Ze względu na duży przebieg 366 tys. km kluczowa będzie szczegółowa weryfikacja stanu pneumatyki, wtrysków i skrzyni Tiptronic.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T10:01:46"
+  },
+  {
+    "url": "https://www.olx.pl/d/oferta/luksusowe-volvo-v90-inscription-100-bezwypadkowe-oryginalny-lakier-CID5-ID1cXsSF.html?search_reason=search%7Corganic",
+    "source": "olx",
+    "title": "Powiadomienia",
+    "price": 54900,
+    "year": 2019,
+    "mileage": 285000,
+    "power_hp": 190,
+    "score": 0,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "rozbieżność w podanym przebiegu (285 tys. km w parametrach vs 280 tys. km w opisie)",
+      "brak numeru VIN w ogłoszeniu",
+      "wysoki przebieg (285 000 km)"
+    ],
+    "summary": "Pojazd pochodzi z importu z Holandii i charakteryzuje się wysokim, typowo autostradowym przebiegiem w relatywnie niskiej cenie jak na wersję Inscription z 2019 roku. Wymaga dokładnej weryfikacji stanu osprzętu silnika oraz skrzyni biegów przed zakupem.",
+    "added_at": "2026-12-28",
+    "last_seen": "2026-12-28T10:01:46"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6IndXn.html",
     "source": "otomoto",
     "title": "Mercedes-Benz GLC 250 d 4-Matic",
