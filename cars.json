@@ -1,5 +1,149 @@
 [
   {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a5-sportback-ID6InpPX.html",
+    "source": "otomoto",
+    "title": "Audi A5 Sportback",
+    "price": 64000,
+    "year": 2016,
+    "mileage": 135514,
+    "power_hp": 230,
+    "score": 22,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Brak jasnej informacji o pełnej fakturze VAT 23%",
+      "Oferta pochodzi od dużego komisowego pośrednika (AAA AUTO)"
+    ],
+    "summary": "Audi A5 Sportback z polskiego salonu oferuje bogate wyposażenie, napęd 4x4 oraz mocny silnik benzynowy 2.0 TFSI. Samochód ma udokumentowaną historię, co czyni tę ofertę godną uwagi dla poszukujących dynamicznego sedana.",
+    "added_at": "2027-01-01",
+    "last_seen": "2027-01-01T08:02:56"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6InsD4.html",
+    "source": "otomoto",
+    "title": "Audi A6 Avant 2.0 TDI ultra S tronic",
+    "price": 60000,
+    "year": 2016,
+    "mileage": 199710,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "Wymieniony kompletny silnik rok temu",
+      "Oferta od osoby prywatnej bez faktury VAT 23%"
+    ],
+    "summary": "Audi A6 Avant z bogatym wyposażeniem S line i deklarowaną historią ASO. Należy jednak zwrócić uwagę na fakt, że rok temu wymieniono kompletny silnik.",
+    "added_at": "2027-01-01",
+    "last_seen": "2027-01-01T08:02:56"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Inq6D.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d Luxury Line sport",
+    "price": 98900,
+    "year": 2021,
+    "mileage": 149000,
+    "power_hp": 190,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Import z Belgii"
+    ],
+    "summary": "BMW Seria 5 z 2021 roku oferowane jest z pewnego źródła z regularnym serwisem w ASO i deklarowaną bezwypadkowością. Oferta jest atrakcyjna, jednak sprzedaż odbywa się na bazie faktury VAT marża.",
+    "added_at": "2027-01-01",
+    "last_seen": "2027-01-01T08:02:56"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gla-ID6InlWR.html",
+    "source": "otomoto",
+    "title": "Mercedes-Benz GLA 250 UrbanStyle Edition",
+    "price": 63900,
+    "year": 2016,
+    "mileage": 133000,
+    "power_hp": 211,
+    "score": 15,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": true,
+    "red_flags": [
+      "VAT marża zamiast pełnej faktury VAT 23%",
+      "Brak widocznego numeru VIN w ogłoszeniu"
+    ],
+    "summary": "Mercedes-Benz GLA 250 w limitowanej wersji UrbanStyle z mocnym silnikiem benzynowym prezentuje się atrakcyjnie wizualnie i technicznie. Oferta zawiera serwis w ASO oraz bogate wyposażenie, jednak zakup odbywa się na podstawie faktury VAT marża.",
+    "added_at": "2027-01-01",
+    "last_seen": "2027-01-01T08:02:56"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6InsoV.html",
+    "source": "otomoto",
+    "title": "Audi A4 Allroad 40 TDI mHEV Quattro S tronic",
+    "price": 9180,
+    "year": 2023,
+    "mileage": 132192,
+    "power_hp": 204,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak wyraźnej informacji o pełnej fakturze VAT 23%",
+      "Import z Niemiec"
+    ],
+    "summary": "Audi A4 Allroad z 2023 roku z silnikiem 40 TDI i napędem quattro oferuje bogate wyposażenie oraz sprawdzoną historię. Pojazd pochodzi z importu, dlatego warto dokładnie zweryfikować jego stan techniczny i prawny przed zakupem.",
+    "added_at": "2027-01-01",
+    "last_seen": "2027-01-01T08:02:56"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6Inspa.html",
+    "source": "otomoto",
+    "title": "BMW Seria 5 520d mHEV",
+    "price": 7470,
+    "year": 2019,
+    "mileage": 130327,
+    "power_hp": 190,
+    "score": 5,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [
+      "Brak jasnej informacji o pełnej fakturze VAT 23%",
+      "Pojazd sprowadzony z Niemiec"
+    ],
+    "summary": "BMW Seria 5 520d z 2019 roku ma bogate wyposażenie oraz przebieg 130 327 km, a sprzedawca deklaruje bezwypadkowość pojazdu. Przed zakupem warto jednak dokładnie zweryfikować stan techniczny oraz historię sprowadzonego z Niemiec auta.",
+    "added_at": "2027-01-01",
+    "last_seen": "2027-01-01T08:02:56"
+  },
+  {
+    "url": "https://www.otomoto.pl/osobowe/oferta/audi-sq5-ID6InsYm.html",
+    "source": "otomoto",
+    "title": "Audi SQ5",
+    "price": 99000,
+    "year": 2019,
+    "mileage": 176000,
+    "power_hp": 353,
+    "score": -1,
+    "fv23": false,
+    "acoustic_glass": false,
+    "is_accident_free": true,
+    "polish_origin_or_aso": false,
+    "red_flags": [],
+    "summary": "",
+    "added_at": "2027-01-01",
+    "last_seen": "2027-01-01T08:02:56"
+  },
+  {
     "url": "https://www.otomoto.pl/osobowe/oferta/audi-a7-ID6InrLm.html",
     "source": "otomoto",
     "title": "Audi A7 Sportback 2.0 TFSI Quattro S tronic",
@@ -769,27 +913,5 @@
     "summary": "Atrakcyjna cena za rocznik 2019 z napędem 4x4, jednak wynika ona ze znacznego przebiegu i specyfiki oferty komisowej AAA Auto. Przed zakupem konieczna jest weryfikacja realnych kosztów transakcji oraz dokładna inspekcja mechaniczna skrzyni i napędu.",
     "added_at": "2026-12-31",
     "last_seen": "2026-12-31T10:34:02"
-  },
-  {
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a8-ID6Inpl2.html",
-    "source": "otomoto",
-    "title": "Audi A8 L 55 TFSI quattro tiptronic",
-    "price": 91500,
-    "year": 2016,
-    "mileage": 107300,
-    "power_hp": 340,
-    "score": 15,
-    "fv23": false,
-    "acoustic_glass": false,
-    "is_accident_free": true,
-    "polish_origin_or_aso": false,
-    "red_flags": [
-      "import z USA",
-      "brak faktury VAT 23%",
-      "brak bezpośrednio podanego numeru VIN"
-    ],
-    "summary": "Audi A8 w przedłużonej wersji z rynku amerykańskiego, sprzedawane przez osobę prywatną z deklaracją bezwypadkowości. Ze względu na pochodzenie z USA kluczowe jest sprawdzenie historii pojazdu w bazie Carfax/EpicVin przed zakupem.",
-    "added_at": "2026-12-31",
-    "last_seen": "2026-12-31T02:27:10"
   }
 ]
